@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T07:45:51Z",
- "count": 206,
+ "generated": "2026-12-20T01:30:31Z",
+ "count": 207,
  "checks": {
   "audible": true,
   "spotify": true,
@@ -801,7 +801,6 @@
     "storygraph"
    ],
    "audio": false,
-   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1393681882l/20940011.jpg",
    "sections": [
     "Fiction",
     "In Translation",
@@ -3618,6 +3617,26 @@
    }
   },
   {
+   "key": "monkeys-wrench",
+   "title": "The Monkey's Wrench: A Novel",
+   "author": "Primo Levi",
+   "isbn": "",
+   "gr": "415840",
+   "pages": null,
+   "year": null,
+   "added": "2026-12-20",
+   "on": [
+    "goodreads"
+   ],
+   "audio": false,
+   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1370738012l/415840.jpg",
+   "sections": [
+    "Miscellany"
+   ],
+   "audible": false,
+   "spotify": false
+  },
+  {
    "key": "leaves-of-grass-the-original-1855-edition",
    "title": "Leaves of Grass, The Original 1855 Edition",
    "author": "Walt Whitman",
@@ -3641,9 +3660,9 @@
    ],
    "jacket": "Leaves of Grass is a poetry collection by the American poet Walt Whitman (1819–1892).The poems of Leaves of Grass are loosely connected, with each representing Whitman's celebration of his philosophy of life and humanity.",
    "audible": {
-    "url": "https://www.audible.com/pd/B0727YTYJ1",
     "mins": 280,
-    "narrator": "Sam Torode"
+    "narrator": "Sam Torode",
+    "url": "https://www.audible.com/pd/B0727YTYJ1"
    }
   },
   {
