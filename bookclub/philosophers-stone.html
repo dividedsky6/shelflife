@@ -286,6 +286,48 @@ h1.title.gold{
 @media (prefers-reduced-motion: reduce){
   h1.title.gold, .news .star, .ink, .tome.show, .env.newly, .cake .fl{ animation:none !important; }
 }
+
+#gflash{ position:fixed; inset:0; z-index:39; pointer-events:none; opacity:0; mix-blend-mode:screen; background:radial-gradient(ellipse at 50% 40%, #B8FFD4, #2EE87A 45%, #0A6A34 80%); }
+.envs .part{ grid-column:1/-1; font:600 .6rem var(--sans); letter-spacing:.22em; text-transform:uppercase; color:var(--gold); margin:.6rem 0 -.2rem; display:flex; align-items:center; gap:.7rem; }
+.envs .part::after{ content:""; flex:1; height:1px; background:var(--line); }
+.stage.wall{ background:linear-gradient(180deg,#2A1E18,#1A120E); }
+.alley{ position:absolute; inset:0; background:linear-gradient(180deg,#1E2A50,#3A3060 60%,#5A3A30); opacity:0; transition:opacity .6s; }
+.stage.wall.open .alley{ opacity:1; }
+.shops{ position:absolute; left:28%; right:28%; bottom:0; display:flex; align-items:flex-end; gap:3px; }
+.shop{ flex:1; height:var(--h); background:#2A1E30; position:relative; clip-path:polygon(0 12%,50% 0,100% 12%,100% 100%,0 100%); }
+.shop i{ position:absolute; left:20%; right:20%; top:34%; height:30%; background:#FFC870; box-shadow:0 0 14px #FFC870; }
+.shop b{ position:absolute; left:0; right:0; bottom:3px; text-align:center; font:400 .5rem var(--display); color:#E8B98A; }
+.bricks{ position:absolute; inset:0; }
+.brick{ position:absolute; width:6.3%; height:10.4%; background:linear-gradient(180deg,#8A4A34,#6A3424); box-shadow:inset 0 0 0 1px rgba(0,0,0,.35), inset 0 2px 0 rgba(255,200,160,.12); border-radius:1px; }
+.brick.tap{ background:linear-gradient(180deg,#B8F0C8,#5ACF88); box-shadow:0 0 12px #2EE87A; }
+.stage.hall{ background:linear-gradient(180deg,#0A0E1E,#141830 70%,#2A2018); }
+.ceiling{ position:absolute; inset:0 0 40% 0; opacity:0; transition:opacity 1.2s;
+  background:radial-gradient(1px 1px at 10% 20%,#fff,transparent),radial-gradient(1px 1px at 30% 50%,#fff,transparent),radial-gradient(1.4px 1.4px at 50% 18%,#fff,transparent),radial-gradient(1px 1px at 70% 40%,#fff,transparent),radial-gradient(1px 1px at 88% 22%,#fff,transparent),radial-gradient(1px 1px at 22% 72%,#fff,transparent),radial-gradient(1.2px 1.2px at 62% 70%,#fff,transparent),radial-gradient(ellipse at 70% 30%,rgba(90,110,200,.35),transparent 60%); }
+.stage.hall.starry .ceiling{ opacity:1; }
+.candle{ position:absolute; top:var(--y); width:5px; height:20px; margin-left:-2px; background:linear-gradient(90deg,#D8D0B8,#F8F2E0,#C8C0A8); border-radius:1px; opacity:0; transform:translateY(16px); transition:opacity .6s, transform .9s cubic-bezier(.2,.9,.3,1.2); animation:bob 3.2s ease-in-out infinite; animation-delay:var(--d); }
+.candle.on{ opacity:1; transform:none; }
+.candle i{ position:absolute; left:-2px; top:-10px; width:9px; height:11px; border-radius:50% 50% 50% 50%/60% 60% 40% 40%; background:radial-gradient(circle at 50% 70%,#FFF4C8,#FFC850 50%,rgba(255,150,40,0) 72%); box-shadow:0 0 14px 4px rgba(255,190,90,.5); }
+@keyframes bob{ 50%{ margin-top:-5px; } }
+.tables{ position:absolute; left:6%; right:6%; bottom:10px; display:flex; gap:10%; }
+.tables span{ flex:1; height:8px; background:#4A3020; border-radius:2px; box-shadow:0 -6px 18px rgba(255,190,90,0); transition:box-shadow 1s; }
+.stage.hall.lit .tables span{ box-shadow:0 -6px 18px rgba(255,190,90,.35); }
+.stage.cauldron{ background:linear-gradient(180deg,#0E1410,#16201A 70%,#0A0E0C); }
+.dungeon{ position:absolute; inset:0; background:repeating-linear-gradient(0deg, transparent 0 22px, rgba(0,0,0,.25) 22px 24px), repeating-linear-gradient(90deg, transparent 0 46px, rgba(0,0,0,.18) 46px 48px); }
+.torch{ animation:flick .4s ease-in-out infinite alternate; transform-origin:50% 100%; transform-box:fill-box; }
+.brew{ animation:brew 1.2s ease-in-out infinite alternate; transform-box:fill-box; transform-origin:center; }
+@keyframes brew{ to{ transform:scaleY(1.25); fill:#5AFF9A; } }
+.stage.flight{ background:linear-gradient(180deg,#5A7AB0,#9AB4D8 60%,#C8D8E8); }
+.stage.troll{ background:#1A2420; }
+.pk{ animation:pk 2.8s ease-in-out infinite; }
+@keyframes pk{ 50%{ transform:translateY(-6px); } }
+.again{ font-family:var(--sans); }
+.again .inc{ font-style:italic; text-transform:none; letter-spacing:.02em; font-size:.72rem; }
+.words{ display:grid; gap:0; }
+.word{ display:grid; grid-template-columns:minmax(0,34%) 1fr; gap:1rem; padding:.75rem 0; border-bottom:1px dashed rgba(42,26,18,.22); align-items:baseline; }
+.word:last-child{ border-bottom:0; }
+.word dt{ font:400 1.35rem/1.05 var(--display); color:#14213F; }
+.word dd{ margin:0; font-size:.93rem; line-height:1.55; color:var(--parch-ink); }
+@media (max-width:620px){ .word{ grid-template-columns:1fr; gap:.2rem; } }
 </style>
 </head>
 <body>
@@ -293,6 +335,7 @@ h1.title.gold{
 <div class="glow"></div>
 <canvas id="fx" aria-hidden="true"></canvas>
 <div id="flash" aria-hidden="true"></div>
+<div id="gflash" aria-hidden="true"></div>
 
 <div class="wrap">
   <header class="hero">
@@ -330,12 +373,12 @@ h1.title.gold{
 
 
   <section class="block" id="deep">
-    <div class="eyebrow">The Deep Dive · Chapters One to Four</div>
-    <h2 class="gold">Four letters, by owl</h2>
-    <p class="lead">Privet Drive to the Hut-on-the-Rock: the ordinary world, just before it cracks open. Each chapter you've read arrives as a sealed letter. Break the seal for the full recap, a close reading, the secrets hiding in plain sight, how the 2001 film changed it, and the real history behind it.</p>
+    <div class="eyebrow">The Deep Dive · Chapters One to Ten</div>
+    <h2 class="gold">Ten letters, by owl</h2>
+    <p class="lead">From the cupboard under the stairs to a troll in the girls' bathroom. Each chapter you've read arrives as a sealed letter. Break the seal for the full recap, a close reading, the secrets hiding in plain sight, how the 2001 film changed it, the real history behind it, and a spellbook of every new word.</p>
     <div class="news" id="news" hidden><span class="star">&#10022;</span><span id="newsText"></span></div>
     <div class="envs" id="envs"></div>
-    <p class="env-hint" id="envHint">Tap a wax seal to break it.</p>
+    <p class="env-hint" id="envHint">Alohomora: tap a wax seal to break it.</p>
     <div class="tome" id="tome" aria-live="polite"></div>
   </section>
 
@@ -553,7 +596,7 @@ var PLACES = [
 ];
 
 /* ===================== DEEP DIVE: chapters 1–4 ===================== */
-var BASE_UPTO = 4;
+var BASE_UPTO = 10;
 var DEEP = [
  { n:1, title:"The Boy Who Lived", addr:"Number Four, Privet Drive", fx:"lamps",
    recap:[
@@ -754,6 +797,388 @@ var PROMPTS_DEEP = [
    a:"Read it slowly and it sounds like all three. She describes her parents' pride in Lily, her sister coming home with frogspawn and tricks, and then her death, all in one breath, with the word freak as a shield. The book plays her as a villain, but it gives you enough to wonder what it was like to be the ordinary sister in a family with a witch." }
 ];
 
+
+/* ===================== DEEP DIVE: chapters 5–10 ===================== */
+DEEP = DEEP.concat([
+ { n:5, title:"Diagon Alley", addr:"The Leaky Cauldron", fx:"wall", cast:"Tap the bricks",
+   recap:[
+    "Harry wakes up sure it was all a dream. Then an owl taps on the window with a newspaper, and Hagrid pays it in bronze coins from his coat. Harry has no money for school, but Hagrid says his parents left him some, in Gringotts, the wizarding bank run by goblins. Hagrid also has a secret job to do there for Dumbledore. They cross back to the mainland by boat, and Hagrid quietly speeds it up with a tap of his umbrella. On the train to London he explains the Ministry of Magic, which exists to keep magic hidden from Muggles, and a sport played on broomsticks called Quidditch. Harry reads his list of school supplies: a uniform, books, a wand, a cauldron, and an owl, cat or toad if he likes.",
+    "On Charing Cross Road they go into the Leaky Cauldron, a grubby pub that Muggles walk past without seeing. Everyone inside wants to shake Harry's hand, including a nervous young teacher with a stammer, Professor Quirrell, who teaches Defence Against the Dark Arts. In the yard behind the pub, Hagrid taps a brick in the wall, the bricks fold back, and an archway opens onto Diagon Alley: a crooked street of shops selling cauldrons, owls, broomsticks and spell books. At the snow-white Gringotts, a goblin takes them down in a rattling cart through underground tunnels. Harry's vault is piled with gold. Then they visit vault seven hundred and thirteen, which holds a single grubby little package. Hagrid pockets it and says it's Dumbledore's business, and secret.",
+    "At Madam Malkin's robe shop, Harry meets a pale, bored boy who drawls about Quidditch, about which house he'll be in, and about how only proper wizarding families should be let into Hogwarts. He sneers at Hagrid. Harry feels stupid for knowing nothing. Hagrid buys him an ice cream, then a snowy owl for his birthday. Last comes Ollivanders, a narrow shop stacked to the ceiling with wand boxes. The old wandmaker remembers every wand he has ever sold, including Harry's parents'. Box after box fails until a wand of holly and phoenix feather, eleven inches, sends out red and gold sparks. Ollivander says the phoenix that gave that feather gave just one other. Its wand gave Harry his scar. Hagrid sees Harry onto the train back to the Dursleys with a ticket for the first of September: platform nine and three-quarters."
+   ],
+   breakdown:[
+    { h:"From the cupboard to a vault of gold", p:"In one day Harry goes from owning nothing to owning a pile of gold. The book enjoys the fantasy, then keeps it in check: money buys Harry robes and sweets, but the chapter's real gifts are an owl, a wand and a friend who remembered his birthday." },
+    { h:"A world built out of shops", p:"Rowling introduces magic through shopping: robes, quills, dragon liver by the ounce. Wonder arrives through ordinary errands, which is why Diagon Alley feels lived in rather than invented." },
+    { h:"The first prejudice", p:"The pale boy at the robe shop is the first person to divide wizards into proper families and the rest. Harry doesn't understand it yet, but the reader recognises snobbery straight away. It's the theme the whole series is going to turn on." },
+    { h:"The wand chooses the wizard", p:"Harry doesn't pick his wand; it picks him. That's the chapter's quiet idea about destiny: some things recognise you before you recognise yourself. Then Ollivander adds that Harry's wand is linked to the one that scarred him, and the gift has a shadow." },
+    { h:"Fame without a map", p:"Strangers shake Harry's hand in tears, while he can't tell a Galleon from a Knut. Being famous and being lost at the same time is the feeling of the whole first half of the book." }
+   ],
+   secrets:[
+    { h:"Vault seven hundred and thirteen", p:"Hagrid empties it of one small package and won't say what it is. Hold on to that vault number. It comes back before the book is half over." },
+    { h:"Diagon Alley is a pun", p:"Say it fast: diagonally. A street running at a slant to the normal world." },
+    { h:"Three up, two across", p:"Hagrid counts the bricks from the dustbin before he taps. It's a small, ordinary-sounding instruction, which is exactly why it sticks." },
+    { h:"The umbrella again", p:"Hagrid isn't allowed to do magic, yet he speeds up the boat and later opens the wall. The pink umbrella is doing an awful lot of work." },
+    { h:"Wizarding money", p:"Seventeen silver Sickles to a gold Galleon, twenty-nine bronze Knuts to a Sickle. The awkward numbers are the joke: wizards never bothered with decimals." },
+    { h:"Professor Quirrell", p:"The first Hogwarts teacher Harry meets is the nervous, stammering one in the pub, who can barely finish a sentence. Notice him." },
+    { h:"His parents' wands", p:"Ollivander describes James's wand as good for transfiguration and Lily's as good for charms. It's the first hard detail Harry ever learns about either of them." }
+   ],
+   series:[
+    { h:"The twin wand", p:"The phoenix whose feather is in Harry's wand is Fawkes, Dumbledore's phoenix. In book four the twin wands meet in a duel and refuse to fight each other properly, and in book seven Harry's wand acts on its own." },
+    { h:"The pale boy", p:"He's Draco Malfoy. His father, Lucius, arrives in book two, and Draco's own story turns much darker in book six." },
+    { h:"Griphook", p:"The goblin who takes Harry down to his vault is Griphook. In book seven he guides Harry, Ron and Hermione back into Gringotts to rob it, and they escape on a dragon." },
+    { h:"Hedwig", p:"Harry's birthday owl is with him for six books. She dies in the first chapters of book seven." },
+    { h:"Ollivander", p:"He's kidnapped in book six and held prisoner in book seven, where he tells Harry the last secrets of wand lore." }
+   ],
+   film:{
+    rows:[
+     ["Harry meets the pale boy at Madam Malkin's while being fitted for robes.", "Cut. Harry and Draco first meet on the stairs at Hogwarts, just before the Sorting."],
+     ["Hagrid secretly speeds up the boat with his umbrella, and explains the Ministry and Quidditch on the train.", "Cut. The film goes from the hut to London."],
+     ["Wrong wands just don't work.", "Wrong wands wreck the shop, smashing boxes and a vase, before the right one lights up."],
+     ["Hagrid's own vault errand happens after Harry's, with a long cart ride.", "Kept, almost line for line, including the single grubby package."]
+    ],
+    notes:[
+     "The Leaky Cauldron's door was an empty shop in Bull's Head Passage, Leadenhall Market, in the City of London, painted black for the film. It later became an optician's.",
+     "Gringotts' marble banking hall is the Exhibition Hall of Australia House on the Strand, home of the Australian High Commission, which opened in 1918.",
+     "The Ollivanders set held 17,000 wand boxes, each labelled by hand.",
+     "Leadenhall Market's Victorian covered arcade also stood in for the streets around Diagon Alley."
+    ]
+   },
+   history:[
+    { h:"A street of bookshops", p:"Charing Cross Road really was London's street of bookshops. Hiding a wizards' pub among second-hand booksellers is a very Rowling joke." },
+    { h:"The phoenix", p:"The phoenix comes from ancient Egyptian and Greek legend: the Greek historian Herodotus described a sacred bird that returned to Egypt every five hundred years. It's the creature of rebirth, a good thing to have in a wand belonging to a boy who should have died." },
+    { h:"Holly", p:"Holly has long been a protective plant in British and Celtic folklore, hung in houses to keep evil out. Rowling has said she picked some characters' wand woods from the Celtic tree calendar." },
+    { h:"Owls as messengers", p:"Owls have stood for wisdom since the Greeks gave one to Athena. Rowling turned them into the postal service, which is wonderful and faintly ridiculous." }
+   ],
+   words:[
+    ["Muggle","A person with no magic. Hagrid explains the word at the hut. Rowling has said she built it from mug, British slang for someone easily fooled, and softened it to sound cuddlier."],
+    ["Gringotts","The wizarding bank, run by goblins, with vaults deep underground guarded by more than locks."],
+    ["Galleon, Sickle, Knut","Gold, silver and bronze coins. Seventeen Sickles to a Galleon; twenty-nine Knuts to a Sickle."],
+    ["Diagon Alley","The hidden shopping street behind the Leaky Cauldron, reached by tapping the right brick."],
+    ["Quidditch","The wizarding sport, played on broomsticks. Hagrid mentions it and the pale boy won't stop talking about it."],
+    ["Ministry of Magic","The wizarding government, whose main job, Hagrid says, is keeping Muggles from finding out."],
+    ["Wand core","The magical substance inside a wand: phoenix feather, unicorn hair or dragon heartstring."]
+   ]
+ },
+ { n:6, title:"The Journey from Platform Nine and Three-Quarters", addr:"Platform Nine and Three-Quarters", envAddr:"Platform 9¾", fx:"train", cast:"All aboard",
+   recap:[
+    "Harry's last month with the Dursleys is oddly peaceful: they're so frightened of him that they pretend he isn't there. He reads his new books and names his owl Hedwig, after a name in one of them. On the first of September Vernon drives him to King's Cross, laughs at the idea of a platform nine and three-quarters, and leaves him there. Harry is stranded between platforms nine and ten until he overhears a plump, kind woman talking about Muggles. She has a flock of red-haired children: the Weasleys. She tells him to walk straight at the barrier between the platforms. He does, and comes out beside a scarlet steam engine: the Hogwarts Express.",
+    "The Weasley twins, Fred and George, help with his trunk and spot his scar. Their youngest brother, Ron, ends up sharing Harry's compartment. Ron is the sixth boy in his family, with hand-me-down robes, a hand-me-down rat called Scabbers and squashed sandwiches. Harry, who has never had money to share, buys one of everything from the sweet trolley: Bertie Bott's Every Flavour Beans, pumpkin pasties, Chocolate Frogs. The first Chocolate Frog card he gets is Albus Dumbledore. A bossy girl with bushy hair, Hermione Granger, comes by looking for a lost toad, with a round-faced boy called Neville. She has learned all her set books by heart, and Harry's name is in several of them.",
+    "Then the pale boy from the robe shop arrives with two thick-set friends, Crabbe and Goyle, and introduces himself: Draco Malfoy. He offers Harry his hand and some advice about which wizarding families to avoid, starting with the Weasleys. Harry refuses. Scabbers bites Goyle. At Hogsmeade station Hagrid gathers the first-years, and they cross a black lake in little boats. Around a bend, the castle appears high on its cliff, every window lit."
+   ],
+   breakdown:[
+    { h:"A wall you have to believe in", p:"The barrier only opens if you walk at it without hesitating. That's the book's idea about the magical world in one image: you get in by trusting it." },
+    { h:"Two families, two offers", p:"The Weasleys are poor, loud and warm. Malfoy is rich, polished and cold. Both make Harry an offer of friendship in this chapter, and the one he refuses defines him as much as the one he accepts." },
+    { h:"The sweet trolley", p:"Harry buys everything because he has never been able to share anything. It's a funny scene and a quietly sad one: the first thing Harry does with money is give it away." },
+    { h:"First impressions are wrong", p:"Hermione is insufferable, Neville is hopeless, and Ron is a bit of a mess. The book lets you judge them all quickly, then spends seven books proving you wrong." },
+    { h:"The arrival", p:"The first sight of the castle across the water is a classic image of a threshold, held back to the last page of the chapter so it lands as a reward." }
+   ],
+   secrets:[
+    { h:"Keep that card", p:"Harry's first Chocolate Frog card describes Dumbledore's achievements, including work on alchemy with a partner. Harry glances at it and moves on. The book doesn't; remember it." },
+    { h:"Scabbers", p:"Ron's rat used to be his brother Percy's, and it sleeps through almost everything. It's comic background for now. Keep an eye on the rat." },
+    { h:"The little sister", p:"The smallest Weasley, Ginny, cries because she's too young to go, and asks to see Harry. One line. Note it." },
+    { h:"The wrong station", p:"Rowling has admitted she pictured the platforms wrongly: writing in Manchester, she was imagining Euston, not King's Cross, so the real platforms nine and ten don't match the book." },
+    { h:"Hermione's reading list", p:"She has read about Harry in Modern Magical History and The Rise and Fall of the Dark Arts. Harry learns he's in history books by being told so by a stranger on a train." },
+    { h:"The handshake", p:"Malfoy holds out his hand and Harry doesn't take it. Watch how often the series comes back to who shakes whose hand." }
+   ],
+   series:[
+    { h:"Scabbers is a man", p:"Book three reveals the rat is Peter Pettigrew, an Animagus, the friend who betrayed Harry's parents to Voldemort. He's been sleeping in the Weasleys' house for twelve years." },
+    { h:"Ginny", p:"The little girl waving at the train becomes a central character in book two, Harry's girlfriend in book six and his wife by the epilogue of book seven." },
+    { h:"Dumbledore's card", p:"The card says he defeated the dark wizard Grindelwald in 1945. Book seven reveals they were once close friends, and the story is far more painful than a trading card suggests." },
+    { h:"Neville", p:"The boy who keeps losing his toad turns out, in book five, to be the other child the prophecy could have meant. In book seven he kills Voldemort's snake." }
+   ],
+   film:{
+    rows:[
+     ["Harry finds the platform with help from Mrs Weasley.", "The same, after an unhelpful exchange with a Muggle station guard. Kept almost exactly."],
+     ["Hermione bursts in, bossy, looking for Trevor the toad.", "The same, but she also mends Harry's broken glasses with a spell: a film-only moment."],
+     ["Malfoy visits the compartment with Crabbe and Goyle, and Scabbers bites Goyle.", "Moved to the stairs at Hogwarts, just before the Sorting."],
+     ["Ron's spell on Scabbers fizzles.", "Kept, with the same rhyme."]
+    ],
+    notes:[
+     "Platform nine and three-quarters was filmed under the arch between platforms 4 and 5 at King's Cross, which had a suitable brick wall.",
+     "The very first shot of the whole film series was taken on the platform, beside the Hogwarts Express. Ten years later, the series' last shot was taken there too.",
+     "The engine is a real locomotive, GWR Olton Hall, repainted red. The West Highland Line in Scotland, with the curving Glenfinnan Viaduct, gave the films their journey north."
+    ]
+   },
+   history:[
+    { h:"Steam in 1991", p:"British mainline steam ended in 1968, so a steam train in 1991 is already a beautiful anachronism. The wizarding world runs on things the Muggle world has given up." },
+    { h:"Swap cards", p:"Chocolate Frog cards come from a real British craze: cigarette cards, then football stickers, collected and swapped in school playgrounds for over a century." },
+    { h:"Ron and Hermione's real roots", p:"Rowling has said Hermione is an exaggerated version of herself at eleven, and that something of Ron comes from her teenage best friend, Seán Harris, who drove a turquoise Ford Anglia." },
+    { h:"A train to school", p:"Boarding-school stories have always had the school train or the journey up from London. It's the line between home and term, and the Hogwarts Express makes it literal." }
+   ],
+   words:[
+    ["Platform Nine and Three-Quarters","The hidden platform at King's Cross, reached by walking through the barrier between platforms nine and ten."],
+    ["Hogwarts Express","The scarlet steam train that leaves King's Cross at eleven o'clock on the first of September."],
+    ["Chocolate Frog","A chocolate frog that hops, sold with a collectable card of a famous witch or wizard."],
+    ["Bertie Bott's Every Flavour Beans","Jelly beans in every flavour, which really does mean every flavour."],
+    ["Pumpkin pasty","A sweet pastry from the trolley. Pasties are a very British lunch."],
+    ["Prefect","A senior student given authority over others, with a badge. Ron's brother Percy has just been made one."],
+    ["Hogsmeade","The station, and the all-wizarding village, near the school."]
+   ]
+ },
+ { n:7, title:"The Sorting Hat", addr:"The Great Hall", fx:"hall", cast:"Light the candles",
+   recap:[
+    "Professor McGonagall meets the first-years and explains the four houses: Gryffindor, Hufflepuff, Ravenclaw and Slytherin. Your house is your family at school, and house points are won and lost all year. While they wait, about twenty ghosts drift through the wall, chatting. Ron has heard from Fred that the Sorting means wrestling a troll. Then they're led into the Great Hall: thousands of candles float in midair, and the ceiling looks exactly like the night sky. Hermione has read why, of course.",
+    "On a stool sits an old, patched, filthy wizard's hat. It sings about the four houses, then the Sorting begins: Hannah Abbott is sorted into Hufflepuff, Hermione into Gryffindor, Neville into Gryffindor, though he runs off still wearing the hat. Malfoy is sorted into Slytherin the moment the hat touches his head. When Harry's turn comes, the hat speaks in his ear. It finds courage, a good mind, talent and a thirst to prove himself, and it thinks Slytherin could help him to greatness. Harry silently begs: not Slytherin. The hat shouts Gryffindor, and the table erupts. Ron follows him.",
+    "Dumbledore says a few nonsense words and the feast appears on golden plates. Nearly Headless Nick, the Gryffindor ghost, demonstrates why he's nearly headless. The Slytherin ghost, the Bloody Baron, is covered in silver blood. Looking up at the staff table, Harry sees a teacher with greasy black hair and a hooked nose, Snape, who teaches Potions. When the man's eyes meet his, Harry's scar burns. Dumbledore's notices include one strange warning: the third-floor corridor on the right is out of bounds to anyone who doesn't want to die a painful death. That night Harry dreams that he's wearing Quirrell's turban, that it's talking to him, and that Malfoy turns into Snape. Then there's a burst of green light and a cold laugh. In the morning he can't remember the dream."
+   ],
+   breakdown:[
+    { h:"Who you are, or who you choose to be", p:"The hat reads Harry and offers him Slytherin. Harry chooses not to go. The scene asks whether character is something you're born with or something you decide, and it doesn't fully answer." },
+    { h:"Houses as belonging", p:"For a boy who has never belonged anywhere, a house means a table, a team and a cheer when his name is called. The Sorting is joyful, and it also shows how fast belonging turns into us against them." },
+    { h:"The first family dinner", p:"Harry has never eaten what he wanted at a table where people were glad to see him. The feast is pure abundance, and its point is emotional, not culinary." },
+    { h:"Wisdom dressed as nonsense", p:"Dumbledore greets the school with a string of silly words. The headmaster's eccentricity is a disguise, and it keeps the reader as off-balance as the students." },
+    { h:"Chekhov's corridor", p:"A painful death on the third floor, announced at a welcome feast. A school story would never put that in unless it was going to matter." }
+   ],
+   secrets:[
+    { h:"Where everyone is sitting", p:"When Harry's scar burns, read the sentence again. Notice exactly who is sitting next to the teacher Harry is looking at, and whose back is turned to him." },
+    { h:"The dream", p:"The turban that talks, the pull towards Slytherin, then green light and a cold laugh. Harry forgets it by morning. You shouldn't." },
+    { h:"The hat wanted Slytherin", p:"The hat doesn't refuse Slytherin; Harry does. That will matter later." },
+    { h:"The ceiling", p:"Hermione explains that the ceiling is enchanted to look like the sky outside, as she read in Hogwarts: A History. The book she keeps quoting becomes a running joke." },
+    { h:"Ravenclaw", p:"Your house. The hat's song gives it to the wise and the clever. In this book Ravenclaw stays in the background; its history comes out in book seven." },
+    { h:"The passwords", p:"The first password to Gryffindor Tower, which Percy gives them, is Latin for dragon's head. Hogwarts runs on bad Latin." }
+   ],
+   series:[
+    { h:"The sword in the hat", p:"In book two, Harry pulls the sword of Gryffindor out of the hat, proof he belongs, and Dumbledore tells him our choices matter far more than our abilities. In book seven Neville pulls the same sword from the same hat." },
+    { h:"The Bloody Baron", p:"Book seven reveals the silver blood: he killed Helena Ravenclaw, the Grey Lady, Ravenclaw's ghost, then himself. Her story leads Harry to her mother's lost diadem." },
+    { h:"Snape's look", p:"Snape's hatred of Harry is real, and so is something else. Book seven reveals he loved Lily Potter all his life." },
+    { h:"The scar", p:"The burn isn't really about Snape. The book itself explains it at the end." },
+    { h:"Albus Severus", p:"In the epilogue of book seven, Harry's younger son is afraid of being sorted into Slytherin. Harry tells him the hat takes your choice into account." }
+   ],
+   film:{
+    rows:[
+     ["The hat sings a song before the Sorting.", "The song is cut. The hat goes straight to work."],
+     ["Harry dreams of Quirrell's turban, then wakes and forgets.", "The dream is cut."],
+     ["Harry meets Malfoy on the train.", "Malfoy introduces himself on the stairs as the first-years wait, and the handshake is refused here."],
+     ["Peeves the poltergeist harasses the first-years on their way to the tower.", "Peeves is gone. Rik Mayall filmed scenes as Peeves, and all of them were cut."]
+    ],
+    notes:[
+     "The Great Hall set at Leavesden was modelled on the dining hall of Christ Church, Oxford. The real Christ Church staircase is where McGonagall welcomes the first-years.",
+     "The floating candles were at first real: candle-shaped tubes of spirit oil hung on wires. The heat burned through the wires and they fell onto the tables, so after that the candles were added digitally.",
+     "The hat was voiced by Leslie Phillips."
+    ]
+   },
+   history:[
+    { h:"The house system", p:"British boarding and grammar schools really are split into houses with points, cups and rivalries. Rowling gave the old system a magic hat, and made the house your character." },
+    { h:"Written on a sick bag", p:"Rowling has said she worked out the four house names on a plane, scribbled on the back of an airline sick bag." },
+    { h:"Fire, earth, air and water", p:"Rowling has linked the houses to the four classical elements: Gryffindor fire, Hufflepuff earth, Ravenclaw air, Slytherin water. That's why the Slytherin common room is under the lake." },
+    { h:"Golden griffin", p:"Gryffindor sounds like the French for golden griffin. The griffin, half eagle and half lion, has meant courage since the Middle Ages." }
+   ],
+   words:[
+    ["The Sorting Hat","The old hat that reads each first-year's mind and names their house."],
+    ["Gryffindor","The house of courage and daring. Ghost: Nearly Headless Nick."],
+    ["Hufflepuff","The house of loyalty, patience and hard work."],
+    ["Ravenclaw","The house of wit and learning. Yours."],
+    ["Slytherin","The house of ambition and cunning. Ghost: the Bloody Baron."],
+    ["House points","Won for good work and lost for breaking rules. The house with the most wins the House Cup at the end of the year."],
+    ["Nearly Headless Nick","The Gryffindor ghost, whose execution went slightly wrong and left his head barely attached."]
+   ]
+ },
+ { n:8, title:"The Potions Master", addr:"The Dungeons", fx:"cauldron", cast:"Stir the cauldron",
+   recap:[
+    "Everyone wants to see the boy with the scar, and Harry can't find his way to class. Hogwarts has one hundred and forty-two staircases. Some lead somewhere different on a Friday, some have a step that vanishes, and doors won't open unless you ask politely. There's Peeves the poltergeist, the caretaker Argus Filch, and his cat, Mrs Norris, who reports students to him. Lessons begin. Professor Sprout teaches Herbology in the greenhouses. Professor Binns teaches History of Magic: he got up one day, left his body behind in the staff room and carried on teaching as a ghost. Tiny Professor Flitwick stands on a pile of books to teach Charms, and squeaks when he reaches Harry's name. Professor McGonagall turns her desk into a pig and back, and warns them Transfiguration is dangerous. Quirrell's classroom smells of garlic, said to keep away a vampire.",
+    "On Friday comes Potions, in a cold dungeon, with the Slytherins. Snape pauses at Harry's name to call him the class's new celebrity, then gives a soft, menacing speech about the subtle art of potion-making. He fires questions at Harry that a first-year couldn't answer: what you get from powdered root of asphodel in an infusion of wormwood, where to look for a bezoar, the difference between monkshood and wolfsbane. Hermione's hand shoots up. Snape gives the answers, and takes a point from Gryffindor for Harry's cheek. When Neville melts Seamus's cauldron and breaks out in boils, Snape takes another point from Harry for not stopping him.",
+    "In the afternoon Harry and Ron go to tea at Hagrid's wooden hut at the edge of the Forbidden Forest. They meet Fang, an enormous and cowardly boarhound, and nearly break their teeth on Hagrid's rock cakes. Under the tea cosy, Harry finds a cutting from the Daily Prophet: someone broke into Gringotts on the thirty-first of July, the day Harry was there, and tried to rob a high-security vault that had been emptied the same day. Hagrid won't meet his eye. Harry walks back wondering about the package from vault seven hundred and thirteen, and why Snape hates him."
+   ],
+   breakdown:[
+    { h:"A school that's alive", p:"Stairs move, doors sulk, a teacher is dead and hasn't noticed. Hogwarts is a character, and getting lost in it is the first comic ordeal." },
+    { h:"Fame turned inside out", p:"For five chapters, Harry's name has opened every door. Snape is the first adult who dislikes him for it on sight. The book has just shown Harry how fame can work against him too." },
+    { h:"Good teaching, bad teaching", p:"McGonagall is strict but fair. Snape uses knowledge as a weapon: questions designed to humiliate, punishment for things Harry didn't do. Plenty of readers met a Snape at school." },
+    { h:"Hermione in the wrong", p:"Hermione knows every answer and isn't allowed to give it, which makes her look eager rather than kind. The book is still letting you misjudge her." },
+    { h:"The mystery starts ticking", p:"A newspaper cutting, a date, an empty vault, a nervous Hagrid. The school story becomes a detective story in the chapter's last pages." }
+   ],
+   secrets:[
+    { h:"The date of the break-in", p:"The thirty-first of July: Harry's birthday, the day he and Hagrid went to Gringotts. Vault seven hundred and thirteen was emptied that morning by Hagrid himself." },
+    { h:"The bezoar is real", p:"A bezoar is a hardened lump that forms in an animal's stomach. Goat bezoars were prized in medieval and Renaissance medicine as antidotes to poison." },
+    { h:"Monkshood and wolfsbane", p:"Snape's trick question: they're the same plant, aconite, which is real and very poisonous." },
+    { h:"The garlic", p:"Students say Quirrell's turban is stuffed with garlic too. Keep noticing the turban." },
+    { h:"Snape and Harry's father", p:"Snape singles Harry out on the very first roll call. Whatever his reason is, it started long before Harry arrived." },
+    { h:"Fang", p:"Hagrid's huge boarhound is a coward. Hagrid loves frightening animals and owns a frightened one." }
+   ],
+   series:[
+    { h:"Asphodel and wormwood", p:"In the Victorian language of flowers, asphodel means regret and wormwood means absence or bitter sorrow. Fans read Snape's first question to Lily's son as a hidden message of grief, and book seven makes it hard to read any other way." },
+    { h:"The bezoar saves a life", p:"In book six, Harry shoves a bezoar down Ron's throat when he's poisoned, the answer Snape mocked him for not knowing." },
+    { h:"Wolfsbane", p:"In book three, Snape brews a potion from it for Professor Lupin, a werewolf." },
+    { h:"The Draught of Living Death", p:"The potion asphodel and wormwood make. In book six Harry brews it perfectly, using notes in an old textbook left by the Half-Blood Prince. The Prince is Snape." },
+    { h:"Why Snape hates him", p:"Book five shows James Potter bullying the teenage Snape. Book seven shows the rest." }
+   ],
+   film:{
+    rows:[
+     ["McGonagall's Transfiguration lesson: a desk turned into a pig.", "McGonagall sits on her desk as a cat, then transforms when Harry and Ron arrive late: a film-only moment."],
+     ["Snape's opening speech and three questions.", "Kept almost word for word, with Alan Rickman's famous slow delivery."],
+     ["History of Magic, taught by the ghost of Professor Binns.", "Binns never appears in any of the films."],
+     ["Neville melts a cauldron and breaks out in boils.", "Cut."],
+     ["The Gringotts cutting at Hagrid's hut.", "Kept: Harry reads it in Hagrid's hut."]
+    ],
+    notes:[
+     "Snape's Potions classroom was filmed in the sacristy of Lacock Abbey in Wiltshire. The abbey's cloisters stood in for Hogwarts corridors.",
+     "Rowling told Alan Rickman something about Snape's past years before the last book came out, and he kept it secret for a decade."
+    ]
+   },
+   history:[
+    { h:"The language of flowers", p:"Victorian floriography gave every flower a meaning, so a bouquet could carry a secret message. It's the tradition the asphodel and wormwood reading comes from." },
+    { h:"Alchemy and potions", p:"Snape's subject descends from the alchemists' laboratories. That fits a book whose title comes from the alchemists' greatest goal." },
+    { h:"The school master", p:"Snape belongs to a long line of terrifying schoolmasters in British fiction, from Dickens's Mr Squeers to Dahl's Miss Trunchbull. The difference is that Snape has a secret." }
+   ],
+   words:[
+    ["Transfiguration","The magic of turning one thing into another. McGonagall's subject."],
+    ["Charms","Spells that add properties to things: making them float, glow or dance. Flitwick's subject."],
+    ["Herbology","Magical plants, taught in the greenhouses by Professor Sprout."],
+    ["Defence Against the Dark Arts","Protection against dark creatures and curses, taught this year by Quirrell."],
+    ["Bezoar","A stone from a goat's stomach that cures most poisons."],
+    ["Aconite","Monkshood or wolfsbane. One plant, two names, and Snape's trick question."],
+    ["Daily Prophet","The wizarding newspaper, delivered by owl and paid for in Knuts."]
+   ]
+ },
+ { n:9, title:"The Midnight Duel", addr:"The Trophy Room, at Midnight", envAddr:"The Trophy Room", fx:"flight", cast:"Mount your broom",
+   recap:[
+    "Flying lessons begin, shared with the Slytherins, and Malfoy won't stop bragging. At breakfast Neville receives a Remembrall from his gran: a glass ball that fills with red smoke when you've forgotten something. It turns red, and he can't remember what he's forgotten. On the lawn, Madam Hooch has them call their brooms up. Nervous Neville shoots into the air before the whistle, falls and breaks his wrist, and she takes him to the hospital wing. Malfoy picks up the Remembrall Neville dropped and flies off with it. Harry, who has never been on a broom, kicks off after him and finds he's a natural. Malfoy throws the ball, and Harry dives fifty feet and catches it just above the ground.",
+    "Then McGonagall arrives, and Harry thinks he's about to be expelled. Instead she borrows Oliver Wood, the Gryffindor Quidditch captain, from a lesson: Harry is their new Seeker, the youngest house player in a century, and his father would have been proud. Malfoy, furious, challenges Harry to a wizard's duel at midnight in the trophy room, with Ron as Harry's second. Hermione tells them off and ends up following them, and the portrait at the tower entrance has gone out, so she can't get back in. Neville, who has forgotten the password, comes too.",
+    "Malfoy never arrives. He has tipped off Filch, who comes looking. The four run, are spotted by Peeves, and are cornered at a locked door. Hermione unlocks it with a spell, Alohomora. They tumble inside and realise they're in the forbidden third-floor corridor, nose to nose with an enormous dog with three heads. They escape. Back in the tower, Hermione points out what Harry and Ron missed: the dog was standing on a trapdoor. It's guarding something. Harry thinks of a small, grubby package."
+   ],
+   breakdown:[
+    { h:"A gift he didn't know he had", p:"Harry has never flown and flies perfectly. Flying is the one thing in the book he's simply good at, with no fame or history attached. It's pure joy, and it came from his father." },
+    { h:"Breaking the rules the right way", p:"McGonagall catches Harry breaking a direct order, and rewards him. The book's moral world isn't about rules; it's about why you break them. Harry did it for Neville." },
+    { h:"A trap disguised as honour", p:"Malfoy's duel is a con: dare a boy to break the rules, then report him. It's the most realistic kind of cruelty in the book, and it backfires." },
+    { h:"Hermione's priorities", p:"After nearly being killed by a three-headed dog, Hermione is most upset about almost getting expelled. It's the funniest moment in the chapter, and it's also how she shows she's paying attention. She's the only one who noticed the trapdoor." },
+    { h:"The pieces connect", p:"A secret package taken from Gringotts, a break-in, and now a guarded trapdoor. Harry, and the reader, start to put it together." }
+   ],
+   secrets:[
+    { h:"The Remembrall", p:"It goes red but can't tell you what you've forgotten, which is a very Neville piece of magic. He's still the hero of the chapter: everything starts because Harry stands up for him." },
+    { h:"The youngest in a century", p:"First-years aren't normally allowed to play. McGonagall is a Quidditch fanatic, and she bends the rules to get her house a Seeker." },
+    { h:"The passwords", p:"The password to Gryffindor Tower has changed to pig snout. Hogwarts treats security as a kind of joke." },
+    { h:"The trophy room", p:"Harry and Ron hide among the cups and plaques awarded to old students. There's more history on those shelves than anyone notices." },
+    { h:"Alohomora", p:"The first time we see a spell work as a tool rather than a show-off, it's Hermione who knows it. The pattern of the next six books starts here." },
+    { h:"The dog's name", p:"Nobody knows the dog's name yet. Someone at the castle does, and he'll let it slip soon." }
+   ],
+   series:[
+    { h:"Tom Riddle's trophy", p:"Among the trophies is a Special Award for Services to the School given to Tom Riddle. In book two Ron polishes it in detention, and it turns out to matter a great deal." },
+    { h:"Filch is a Squib", p:"Filch, who loathes the students' magic, has none himself. Book two reveals him secretly taking a correspondence course in magic." },
+    { h:"Harry's father", p:"McGonagall says James was an excellent player. Rowling has said he was a Chaser; the films made him a Seeker like Harry." },
+    { h:"Neville's grandmother", p:"Neville lives with his gran. Book four reveals why: his parents were tortured into madness by Voldemort's followers." }
+   ],
+   film:{
+    rows:[
+     ["Malfoy's fake midnight duel lures Harry, Ron, Hermione and Neville out of bed.", "Cut. Harry, Ron and Hermione stumble onto the third floor when a moving staircase sends them the wrong way."],
+     ["Neville kicks off too early and falls.", "Neville's broom carries him off, he snags on a statue and hangs there before falling."],
+     ["McGonagall rushes onto the lawn after Harry's dive.", "She sees the catch through her window."],
+     ["Peeves gives them away to Filch.", "Peeves is cut, as in every film."]
+    ],
+    notes:[
+     "The flying lesson was filmed at Alnwick Castle in Northumberland, whose courtyards and walls also stood in for parts of Hogwarts in the first two films.",
+     "Oliver Wood was played by Sean Biggerstaff."
+    ]
+   },
+   history:[
+    { h:"Cerberus", p:"A three-headed dog guarding a gate to the underworld is Cerberus from Greek myth. The Greeks also knew a trick for getting past him. Remember that." },
+    { h:"Witches on brooms", p:"Some of the oldest surviving pictures of witches flying on brooms are in the margins of a French poem, Martin Le Franc's Le Champion des Dames, from 1451." },
+    { h:"Alohomora", p:"Rowling has said she took the word from a West African language and that it means friendly to thieves." },
+    { h:"Duels and seconds", p:"In a formal duel, each fighter brought a second to arrange the rules and take over if needed. Ron volunteering as Harry's second turns a bit of history into a school dare." }
+   ],
+   words:[
+    ["Remembrall","A glass ball that fills with red smoke when you've forgotten something, without telling you what."],
+    ["Seeker","The Quidditch player who chases the Golden Snitch. Harry's position."],
+    ["Wizard's duel","A formal fight with wands, with seconds to step in if a duellist dies, or doesn't turn up."],
+    ["Alohomora","The unlocking charm. Hermione's first rescue."],
+    ["The Fat Lady","The portrait that guards Gryffindor Tower and opens for the password."],
+    ["Hospital wing","The school's infirmary, run by Madam Pomfrey, who can mend a broken wrist in a moment."]
+   ]
+ },
+ { n:10, title:"Hallowe'en", addr:"The Girls' Bathroom", fx:"troll", cast:"Wingardium Leviosa",
+   recap:[
+    "Malfoy can't believe Harry is still at Hogwarts. Better: at breakfast six owls deliver a long parcel with a note from McGonagall. It's a Nimbus Two Thousand, the best broomstick there is. Malfoy tries to get him in trouble for it, and only makes it clear Harry is allowed one. That evening Oliver Wood explains Quidditch. Three Chasers score with the Quaffle through hoops. A Keeper guards the hoops. Two Beaters knock away the Bludgers, iron balls that try to knock players off their brooms. The Seeker has one job: catch the Golden Snitch, a tiny winged golden ball, worth a hundred and fifty points, which ends the game. Harry practises with golf balls and catches every one. Two months go by, and Hogwarts feels like home.",
+    "On Hallowe'en, Professor Flitwick teaches the class to make feathers fly: Wingardium Leviosa, with a swish and flick. Hermione corrects Ron's pronunciation, then floats her own feather perfectly. After class Ron mocks her within earshot: no wonder she hasn't got any friends. She spends the afternoon crying in the girls' bathroom. At the Hallowe'en feast, with live bats and floating pumpkins, Quirrell runs in shouting that there's a troll in the dungeons, then faints.",
+    "Dumbledore sends the students to their dormitories, and Harry realises Hermione doesn't know. Slipping away with Ron, he glimpses Snape crossing a corridor, nowhere near the dungeons where the other teachers have gone. Then they smell the troll: twelve feet tall, grey, with a club. They lock it in a room, then hear a scream. It's the girls' bathroom, and Hermione is inside. Harry jumps onto the troll's back and jams his wand up its nose. Ron tries the spell from class and gets it right: the club rises into the air and drops on the troll's head. McGonagall, Snape and Quirrell arrive. Hermione lies to protect the boys, saying she went looking for the troll herself and they saved her. After that, the three of them are friends."
+   ],
+   breakdown:[
+    { h:"Some things you can't share without becoming friends", p:"The book says it outright: you can't go through knocking out a twelve-foot troll together and not end up friends. The trio isn't formed by liking each other, but by facing something together." },
+    { h:"The rule-follower lies", p:"Hermione, who tells everyone off for breaking rules, lies to a teacher to protect two boys who were horrible to her. It's the moment her character turns: she knows when rules matter less than people." },
+    { h:"Ron gets it right", p:"The spell Ron couldn't say in class is the one that saves them. He learned it from listening to Hermione: an apology made through action." },
+    { h:"Hallowe'en", p:"This is the tenth anniversary of the night Harry's parents died, and the book says nothing about it. It's a striking silence: for Harry, Hallowe'en is just a feast, because nobody ever told him what the date means." },
+    { h:"Quidditch as freedom", p:"Wood's lecture is a lot of rules, but Harry loves it because it's his. For the first time, he's good at something everyone values." }
+   ],
+   secrets:[
+    { h:"Where Snape was going", p:"In the panic, every teacher heads for the dungeons except one. Harry and Ron see Snape crossing a corridor somewhere else entirely. Where was he going?" },
+    { h:"Quirrell faints", p:"The Defence teacher, of all people, announces the troll and collapses. Keep thinking about Quirrell." },
+    { h:"Who sent the broom", p:"First-years aren't allowed their own brooms. McGonagall sends one anyway, with a note telling him not to open it at the table." },
+    { h:"A hundred and fifty points", p:"The Snitch is worth fifteen goals, so the Seeker usually decides the match, which conveniently puts Harry at the centre of every game." },
+    { h:"Swish and flick", p:"Flitwick's instructions and Hermione's correction are now among the most quoted lines in the series. The scene works because Ron is a bit right: she is annoying. She's also right." }
+   ],
+   series:[
+    { h:"Hallowe'en keeps happening", p:"The Chamber of Secrets is opened on Hallowe'en in book two, and Harry's name comes out of the Goblet of Fire on Hallowe'en in book four. The date never stops being dangerous." },
+    { h:"The Nimbus", p:"In book three, Harry's Nimbus is blown into the Whomping Willow and smashed. Sirius sends him a Firebolt to replace it." },
+    { h:"Ron and Hermione", p:"The two who can't stand each other in this chapter are married by the epilogue of book seven." },
+    { h:"The Snitch remembers", p:"Snitches carry a memory of the first hand that touches them. In book seven Dumbledore leaves Harry a Snitch, and that memory unlocks it." },
+    { h:"Ron the Keeper", p:"Ron becomes Gryffindor's Keeper in book five, and inspires a terrible chant from the Slytherins." }
+   ],
+   film:{
+    rows:[
+     ["The Nimbus Two Thousand arrives at breakfast by six owls.", "Kept, almost shot for shot."],
+     ["Wood explains Quidditch at an evening practice and Harry catches golf balls.", "Wood opens the ball crate on the pitch and shows Harry each ball, the Snitch last."],
+     ["Hermione corrects Ron's pronunciation in Charms.", "Kept. It's one of the film's most quoted moments."],
+     ["Hermione lies to McGonagall to cover for them.", "Kept, and it starts the friendship in the film too."]
+    ],
+    notes:[
+     "Professor Flitwick was played by Warwick Davis, who also played Griphook in the later films.",
+     "The troll was computer-generated. Ron's flying club and the troll's bogey on Harry's wand both come straight from the book.",
+     "Gloucester Cathedral's fan-vaulted cloisters stood in for many of the first film's Hogwarts corridors."
+    ]
+   },
+   history:[
+    { h:"Quidditch, after a row", p:"Rowling has said she invented Quidditch in a Manchester hotel room after an argument with her boyfriend in 1991." },
+    { h:"A real sport", p:"Students at Middlebury College in Vermont started playing real Quidditch on the ground in 2005, running with brooms between their legs. In 2022 the sport renamed itself quadball." },
+    { h:"Trolls", p:"Trolls come from Scandinavian folklore: huge, dim creatures of mountains and caves, sometimes turned to stone by sunlight. Rowling kept the size and stupidity and added a very British smell." },
+    { h:"Wingardium Leviosa", p:"The incantation is a mix of English and Latin: wing, the Latin arduus for high or steep, and levo, to raise." }
+   ],
+   words:[
+    ["Wingardium Leviosa","The levitation charm. Swish and flick, and say it properly."],
+    ["Quaffle","The red ball the Chasers throw through the hoops for ten points."],
+    ["Bludger","One of two iron balls that fly around trying to unseat players. The Beaters knock them away."],
+    ["Golden Snitch","A walnut-sized golden ball with silver wings. Catching it is worth a hundred and fifty points and ends the game."],
+    ["Chaser, Keeper, Beater, Seeker","The four positions: three scorers, a goalkeeper, two defenders with bats, and Harry."],
+    ["Nimbus Two Thousand","The fastest broom on the market in 1991."],
+    ["Mountain troll","Twelve feet of grey, club-carrying stupidity. Smells like old socks and a public toilet."]
+   ]
+ }
+]);
+DEEP[0].cast = "Click the Put-Outer"; DEEP[1].cast = "Vanish the glass"; DEEP[2].cast = "More letters"; DEEP[3].cast = "Knock again";
+DEEP[0].words = [
+ ["The Boy Who Lived","What the wizarding world calls Harry, the only person known to have survived Voldemort's killing curse."],
+ ["You-Know-Who","How frightened wizards refer to Voldemort, so they don't have to say his name."],
+ ["Put-Outer","Dumbledore's silver gadget that pulls the light out of street lamps and puts it back."],
+ ["Sherbet lemon","A fizzy British boiled sweet, Dumbledore's favourite. Lemon drop in the US edition."],
+ ["Godric's Hollow","The village where the Potters lived and died."]
+];
+DEEP[1].words = [
+ ["Cupboard under the stairs","Harry's bedroom for ten years. A broom cupboard, really."],
+ ["Jumper","British for sweater. Harry's shrinks."],
+ ["Ice lolly","British for a popsicle."],
+ ["Knickerbocker glory","A tall layered ice-cream sundae in a glass. Harry gets the end of Dudley's."],
+ ["Boa constrictor","A large South American snake that kills by squeezing. Not venomous, despite Piers's yelling."]
+];
+DEEP[2].words = [
+ ["Smeltings","Vernon's old school and Dudley's new one: maroon tailcoats, straw boaters and sticks."],
+ ["Stonewall High","The local comprehensive, a free state school, where Harry was supposed to go."],
+ ["Boater","A flat-topped straw hat, the classic old English school and summer hat."],
+ ["Emerald ink","The colour every Hogwarts letter is written in."],
+ ["Hut-on-the-Rock","Vernon's last refuge: a damp shack on a rock in the sea."]
+];
+DEEP[3].words = [
+ ["Hogwarts School of Witchcraft and Wizardry","Britain's school of magic, in a hidden castle in Scotland. Ages eleven to seventeen."],
+ ["Keeper of Keys and Grounds","Hagrid's title: the school's gamekeeper and gatekeeper."],
+ ["Muggle","Hagrid's word for non-magic people like the Dursleys."],
+ ["Dark wizard","A wizard who uses magic to harm and dominate. Voldemort is the darkest of them."],
+ ["Head Boy, Head Girl","The two senior students chosen to lead the school. Harry's parents held the posts."]
+];
+PROMPTS_DEEP = PROMPTS_DEEP.concat([
+ { unlock:6, q:"Malfoy and Ron both offer Harry friendship within an hour of each other. What exactly is each of them offering, and what does Harry's choice tell you about him?",
+   a:"Malfoy offers status: the right families, the right connections, advice on who to avoid. Ron offers company: a squashed sandwich, honest stories about his brothers, no pretending. Harry has had neither, but he recognises Malfoy's offer as a version of the Dursleys' snobbery, with better manners. He chooses warmth over position, and it's the same choice he'll make under the hat a chapter later." },
+ { unlock:8, q:"Snape takes points from Harry before Harry has done anything wrong. Does the book want you to hate Snape, or to wonder about him?",
+   a:"Both, cleverly. Snape is given every villain's signal: a dungeon, a sneer, unfair punishments, a burning scar. But the dislike is so personal and so immediate that it raises a question. What did Harry do? Nothing. So it must be about someone else. The book plants that question on Snape's very first day and lets it sit there for seven books." },
+ { unlock:9, q:"McGonagall should have punished Harry for flying after being told not to. Instead she puts him on the team. Was she right?",
+   a:"She's being unfair in a very human way: she wants to win the Quidditch Cup, and she has just seen a natural Seeker. But there's a better reason. Harry broke the rule to get back something stolen from a boy who'd just been hurt. The book consistently judges rule-breaking by its motive, and Harry's motive here is the right one." },
+ { unlock:10, q:"Hermione lies to McGonagall to protect Ron and Harry. Why is that the moment they become friends, rather than the moment they save her?",
+   a:"Saving her is something they owe her, since they locked the troll in with her. The lie is a gift she chooses to give, at a real cost: points, her reputation with McGonagall, her own rules. It shows the boys she's on their side when it counts, and it shows the reader that her rule-following was never the most important thing about her." }
+]);
+
 /* ===================== MAGIC: particles, wand trail, chapter spells ===================== */
 var REDUCED = !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
 var fxc = document.getElementById("fx"), fx = fxc.getContext("2d"), FW = 0, FH = 0, FD = 1;
@@ -801,7 +1226,7 @@ function trail(x, y){
   if (lastTrail){ var dx = x - lastTrail[0], dy = y - lastTrail[1]; if (dx * dx + dy * dy < 49) return; }
   lastTrail = [x, y];
   spark(x, y, { speed:22, g:26, life:.75, size:1.3, stars:.35 });
-  if (Math.random() < .5) spark(x, y, { speed:14, g:18, life:.55, size:1, pal:"blue", stars:.2 });
+  if (Math.random() < .5) spark(x, y, { speed:14, g:18, life:.55, size:1, pal:Math.random() < .5 ? "emerald" : "blue", stars:.2 });
 }
 addEventListener("pointermove", function(e){ trail(e.clientX, e.clientY); }, { passive:true });
 addEventListener("touchmove", function(e){ var t = e.touches[0]; if (t) trail(t.clientX, t.clientY); }, { passive:true });
@@ -932,7 +1357,7 @@ var SPELLS = {
 var OPENED_KEY = "cr_hp1_seals";
 function getOpened(){ try { return JSON.parse(localStorage.getItem(OPENED_KEY) || "[]"); } catch(e){ return []; } }
 function addOpened(n){ var o = getOpened(); if (o.indexOf(n) < 0){ o.push(n); try { localStorage.setItem(OPENED_KEY, JSON.stringify(o)); } catch(e){} } }
-var WORDS = ["One","Two","Three","Four","Five","Six"];
+var WORDS = ["One","Two","Three","Four","Five","Six","Seven","Eight","Nine","Ten"];
 var STAGES = {
   lamps: function(){
     var h = '<svg viewBox="0 0 600 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true">' +
@@ -983,12 +1408,13 @@ function renderDeep(){
   var opened = getOpened();
   envsEl.innerHTML = "";
   DEEP.forEach(function(D){
+    if (D.n === 1 || D.n === 5){ var pt = document.createElement("div"); pt.className = "part"; pt.textContent = D.n === 1 ? "Part one · Privet Drive" : "Part two · Hogwarts"; envsEl.appendChild(pt); }
     var b = document.createElement("button"); b.type = "button"; b.className = "env"; b.setAttribute("data-n", D.n);
     var locked = D.n > upto;
     b.innerHTML = '<span class="paper"></span><span class="flap"></span>' +
       '<span class="addr"><span class="ch">Chapter ' + WORDS[D.n - 1] + '</span><span class="to"></span></span>' +
       '<span class="sealwax"><i class="l"></i><i class="r"></i><b>' + D.n + '</b></span>' + (locked ? '<span class="lockline">Sealed until chapter ' + D.n + '</span>' : '');
-    b.querySelector(".to").textContent = locked ? "Not yet delivered" : D.addr;
+    b.querySelector(".to").textContent = locked ? "Not yet delivered" : (D.envAddr || D.addr);
     b.setAttribute("aria-label", locked ? "Chapter " + D.n + ", sealed" : "Open chapter " + D.n + ": " + D.title);
     if (locked){ b.classList.add("locked"); b.disabled = true; }
     else {
@@ -1002,7 +1428,7 @@ function renderDeep(){
   var fresh = envsEl.querySelectorAll(".env.newly");
   if (fresh.length) setTimeout(function(){ [].forEach.call(fresh, function(e){ burstAt(e, 26, { speed:90, life:.9 }); }); }, 450);
   prevUpto = upto;
-  document.getElementById("envHint").textContent = upto < 1 ? "Your first letter arrives when you finish chapter one." : (getOpened().length ? "Broken seals stay broken. Tap any letter to read it again." : "Tap a wax seal to break it.");
+  document.getElementById("envHint").textContent = upto < 1 ? "Your first letter arrives when you finish chapter one." : (getOpened().length ? "Broken seals stay broken. Tap any letter to read it again." : "Alohomora: tap a wax seal to break it.");
   if (openN && openN > upto){ openN = null; tomeEl.classList.remove("show"); tomeEl.innerHTML = ""; }
 }
 
@@ -1011,9 +1437,9 @@ function openLetter(n, btn){
   [].forEach.call(envsEl.querySelectorAll(".env"), function(e){ e.classList.remove("active"); });
   btn.classList.add("active");
   if (first){
-    var s = btn.querySelector(".sealwax"); burstAt(s, 40, { speed:120, life:1, size:1.8 }); burstAt(s, 14, { speed:60, life:.7, pal:"ember" });
+    var s = btn.querySelector(".sealwax"); greenFlash(.6); boltBurst(s); burstAt(s, 40, { speed:120, life:1, size:1.8, pal:"emerald" }); burstAt(s, 18, { speed:70, life:.8 });
     btn.classList.add("opened"); addOpened(n);
-  } else burstAt(btn, 14, { speed:60, life:.6 });
+  } else burstAt(btn, 16, { speed:60, life:.6, pal:"emerald" });
   openN = n; tabNow = "recap";
   setTimeout(function(){ buildTome(n); }, first && !REDUCED ? 520 : 60);
 }
@@ -1023,15 +1449,15 @@ function buildTome(n){
   HOOKS.length = 0;
   tomeEl.classList.remove("show"); void tomeEl.offsetWidth;
   tomeEl.innerHTML = "";
-  var stage = document.createElement("div"); stage.className = "stage " + ({ glass:"zoo", letters:"room", storm:"sea" }[D.fx] || "");
+  var stage = document.createElement("div"); stage.className = "stage " + ({ glass:"zoo", letters:"room", storm:"sea" }[D.fx] || D.fx);
   stage.innerHTML = STAGES[D.fx]();
-  var again = document.createElement("button"); again.className = "again"; again.type = "button"; again.innerHTML = "&#10022; Cast it again";
+  var again = document.createElement("button"); again.className = "again"; again.type = "button"; again.innerHTML = "&#10022; " + (n === 10 ? '<span class="inc"></span>' : "<span></span>"); again.lastChild.textContent = D.cast || "Cast it again";
   stage.appendChild(again);
   var head = document.createElement("div"); head.className = "thead";
   head.innerHTML = '<div class="cn">Chapter ' + WORDS[n - 1] + '</div><h3></h3><div class="addr2"></div>';
   head.querySelector("h3").textContent = D.title; head.querySelector(".addr2").textContent = D.addr;
   var tabs = document.createElement("div"); tabs.className = "ttabs"; tabs.setAttribute("role", "tablist");
-  [["recap","The Recap"],["breakdown","Breakdown"],["secrets","Secrets"],["film","Book vs Film"],["history","History"]].forEach(function(t){
+  [["recap","The Recap"],["breakdown","Breakdown"],["secrets","Secrets"],["film","Book vs Film"],["history","History"],["words","Spellbook"]].forEach(function(t){
     var b = document.createElement("button"); b.type = "button"; b.className = "ttab" + (t[0] === tabNow ? " on" : ""); b.textContent = t[1]; b.setAttribute("role", "tab"); b.setAttribute("data-t", t[0]);
     b.addEventListener("click", function(){
       if (tabNow === t[0]) return; tabNow = t[0];
@@ -1047,7 +1473,7 @@ function buildTome(n){
   tomeEl.classList.add("show");
   var busy = false;
   function cast(){ if (busy) return; busy = true; again.disabled = true; SPELLS[D.fx](stage, function(){ busy = false; again.disabled = false; }); }
-  again.addEventListener("click", cast);
+  again.addEventListener("click", function(){ if (!busy){ burstAt(again, 14, { speed:60, life:.6, pal:"emerald" }); } cast(); });
   var r = tomeEl.getBoundingClientRect(), barH = document.querySelector(".bar").getBoundingClientRect().height + 12;
   if (Math.abs(r.top - barH) > 40) window.scrollTo({ top: scrollY + r.top - barH, behavior: REDUCED ? "auto" : "smooth" });
   setTimeout(cast, REDUCED ? 0 : 750);
@@ -1085,6 +1511,10 @@ function fillBody(body, D){
     var ul = el("ul"); D.film.notes.forEach(function(t){ ul.appendChild(el("li", null, t)); }); cam.appendChild(ul); body.appendChild(cam);
   } else if (tabNow === "history"){
     body.appendChild(items(D.history));
+  } else if (tabNow === "words"){
+    var dl = el("dl", "words");
+    (D.words || []).forEach(function(w, i){ var row = inked(el("div", "word"), i); row.appendChild(el("dt", null, w[0])); row.appendChild(el("dd", null, w[1])); dl.appendChild(row); });
+    body.appendChild(dl);
   }
 }
 
@@ -1095,6 +1525,187 @@ function fillBody(body, D){
   else if (now < fin) t = "<b>Now airing.</b> HBO's new <em>Philosopher's Stone</em> series has new episodes Sundays at 8 p.m. through the finale on 7 February. Read ahead, then watch what they keep.";
   if (t){ document.getElementById("newsText").innerHTML = t; document.getElementById("news").hidden = false; }
 })();
+
+
+/* ===================== MAGIC: green flashes and chapters 5–10 ===================== */
+function greenFlash(strength){
+  if (REDUCED) return;
+  var g = document.getElementById("gflash");
+  g.animate([{ opacity:0 }, { opacity:strength || .7, offset:.12 }, { opacity:.15, offset:.4 }, { opacity:(strength || .7) * .5, offset:.5 }, { opacity:0 }], { duration:1000, easing:"ease-out" });
+}
+PAL.steam = ["#FFFFFF","#E8ECF2","#CBD3DE"]; PAL.red = ["#FFB0A0","#FF5A4A","#E8343A"]; PAL.emerald = ["#E8FFF0","#7DFFB0","#2EE87A","#16C060"];
+function boltBurst(el){
+  if (REDUCED || !el) return;
+  var r = el.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+  var pts = [[0,-26],[-8,-4],[2,-4],[-6,24],[10,-8],[0,-8],[8,-26]];
+  hook(function(T){
+    if (T > .7) return false;
+    var a = 1 - T / .7;
+    fx.save(); fx.globalCompositeOperation = "lighter"; fx.globalAlpha = a; fx.shadowColor = "#2EE87A"; fx.shadowBlur = 24;
+    fx.fillStyle = "#C8FFE0"; fx.beginPath(); pts.forEach(function(p, i){ var x = cx + p[0] * 1.6, y = cy + p[1] * 1.6; i ? fx.lineTo(x, y) : fx.moveTo(x, y); }); fx.closePath(); fx.fill(); fx.restore();
+  });
+}
+function bump(stage, n){ for (var i = 0; i < (n || 1); i++) setTimeout(knock, i * 260); }
+
+STAGES.wall = function(){
+  var h = '<div class="alley"><div class="shops">' +
+    ['Cauldrons','Owls','Robes','Wands','Books','Brooms'].map(function(n, i){ return '<span class="shop" style="--h:' + (52 + (i * 37) % 30) + 'px"><i></i><b>' + n + '</b></span>'; }).join("") + '</div></div><div class="bricks">';
+  for (var r = 0; r < 9; r++) for (var c = 0; c < 15; c++){
+    var off = r % 2 ? -3.33 : 0;
+    h += '<span class="brick" style="left:' + (c * 6.66 + off) + '%;top:' + (r * 11.2) + '%" data-c="' + c + '" data-r="' + r + '"></span>';
+  }
+  return h + '</div>';
+};
+SPELLS.wall = function(stage, done){
+  var bricks = [].slice.call(stage.querySelectorAll(".brick")), sr = stage.getBoundingClientRect();
+  var taps = bricks.filter(function(b){ return (b.dataset.r === "6" && b.dataset.c === "10") || (b.dataset.r === "4" && b.dataset.c === "10") || (b.dataset.r === "4" && b.dataset.c === "8"); });
+  taps.forEach(function(b, i){ setTimeout(function(){ b.classList.add("tap"); burstAt(b, 12, { speed:50, life:.6, pal:"emerald" }); }, 200 + i * 380); });
+  var cx = sr.width / 2, cy = sr.height;
+  setTimeout(function(){
+    greenFlash(.35);
+    bricks.forEach(function(b){
+      var r = b.getBoundingClientRect(), x = r.left - sr.left + r.width / 2, y = r.top - sr.top + r.height / 2;
+      var dx = (x - cx) / (sr.width * .36), dy = (y - cy) / (sr.height * 1.0), d = Math.sqrt(dx * dx + dy * dy);
+      if (d > 1) return;
+      var ang = Math.atan2(y - cy, x - cx), push = 150 * (1 - d) + 30;
+      b.animate([{ transform:"none", opacity:1 }, { transform:"translate(" + (Math.cos(ang) * push).toFixed(0) + "px," + (Math.sin(ang) * push * .6).toFixed(0) + "px) rotate(" + ((x - cx) / 12).toFixed(0) + "deg) scale(.4)", opacity:0 }],
+        { duration: REDUCED ? 1 : 700, delay: REDUCED ? 0 : (1 - d) * 50 + d * 500, fill:"forwards", easing:"cubic-bezier(.5,0,.3,1)" });
+    });
+  }, REDUCED ? 0 : 1500);
+  setTimeout(function(){ stage.classList.add("open"); burst(sr.left + cx, sr.top + sr.height * .6, 40, { speed:110, life:1, pal:"gold" }); }, REDUCED ? 0 : 2100);
+  setTimeout(function(){
+    stage.classList.remove("open");
+    bricks.forEach(function(b){ b.getAnimations().forEach(function(a){ a.reverse(); }); b.classList.remove("tap"); });
+    setTimeout(function(){ bricks.forEach(function(b){ b.getAnimations().forEach(function(a){ a.cancel(); }); }); done && done(); }, 1300);
+  }, REDUCED ? 1500 : 5600);
+};
+
+STAGES.train = function(){
+  return '<svg viewBox="0 0 600 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true">' +
+    '<path d="M0,120 Q150,60 300,80 T600,70 V170 H0 Z" fill="#1A2A22"/><path d="M0,140 Q200,100 380,112 T600,104 V170 H0 Z" fill="#132019"/>' +
+    '<path d="M-10,118 Q300,96 610,118" stroke="#3A3226" stroke-width="7" fill="none"/>' +
+    '<g fill="#2E2820">' + [40,100,160,220,280,340,400,460,520,580].map(function(x){ var y = 118 - 22 * Math.sin(Math.PI * (x + 10) / 620); return '<path d="M' + (x - 24) + ',' + (y + 2) + ' L' + (x + 24) + ',' + (y + 2) + ' L' + (x + 20) + ',170 L' + (x + 12) + ',170 Q' + x + ',' + (y + 22) + ' ' + (x - 12) + ',170 L' + (x - 20) + ',170 Z"/>'; }).join("") + '</g>' +
+    '<g class="loco"><g transform="translate(0,0)">' +
+    '<rect x="0" y="-26" width="44" height="18" rx="2" fill="#7A1A1A"/><rect x="44" y="-30" width="58" height="22" rx="3" fill="#A82020"/><rect x="88" y="-40" width="8" height="12" fill="#1A1A1A"/><rect x="50" y="-36" width="18" height="8" fill="#7A1A1A"/>' +
+    '<rect x="2" y="-22" width="8" height="7" fill="#FFD98A"/><rect x="14" y="-22" width="8" height="7" fill="#FFD98A"/><rect x="26" y="-22" width="8" height="7" fill="#FFD98A"/>' +
+    '<rect x="-52" y="-26" width="48" height="18" rx="2" fill="#7A1A1A"/><rect x="-48" y="-22" width="8" height="7" fill="#FFD98A"/><rect x="-36" y="-22" width="8" height="7" fill="#FFD98A"/><rect x="-24" y="-22" width="8" height="7" fill="#FFD98A"/>' +
+    '<circle cx="60" cy="-6" r="6" fill="#1A1A1A"/><circle cx="80" cy="-6" r="6" fill="#1A1A1A"/><circle cx="12" cy="-6" r="4" fill="#1A1A1A"/><circle cx="32" cy="-6" r="4" fill="#1A1A1A"/><circle cx="-40" cy="-6" r="4" fill="#1A1A1A"/><circle cx="-16" cy="-6" r="4" fill="#1A1A1A"/>' +
+    '</g></g>' +
+    '<g fill="#F4F0FF" opacity=".75">' + [[60,22],[190,14],[330,30],[450,12],[560,26]].map(function(s){ return '<circle cx="' + s[0] + '" cy="' + s[1] + '" r="1"/>'; }).join("") + '</g>' +
+    '<path d="M470,58 L478,36 L486,52 L496,30 L506,50 L514,40 L520,58 Z" fill="#0E1612"/><rect x="484" y="44" width="3" height="4" fill="#FFD98A"/><rect x="500" y="42" width="3" height="4" fill="#FFD98A"/>' +
+    '</svg>';
+};
+SPELLS.train = function(stage, done){
+  var loco = stage.querySelector(".loco"), svg = stage.querySelector("svg");
+  if (REDUCED){ loco.setAttribute("transform", "translate(300,100)"); done && done(); return; }
+  hook(function(T){
+    var u = T / 5.5, x = -120 + u * 780, y = 116 - 22 * Math.sin(Math.PI * (x + 10) / 620);
+    loco.setAttribute("transform", "translate(" + x.toFixed(1) + "," + y.toFixed(1) + ")");
+    var m = loco.getScreenCTM && loco.getScreenCTM();
+    if (m && Math.random() < .55){ var p = svg.createSVGPoint(); p.x = 92; p.y = -42; p = p.matrixTransform(m); spark(p.x, p.y, { angle:-Math.PI / 2 - .5, spread:.8, speed:40, g:-14, life:1.6, size:3.4, pal:"steam", stars:0 }); }
+    if (u >= 1){ done && done(); return false; }
+  });
+};
+
+STAGES.hall = function(){
+  var h = '<div class="ceiling"></div>';
+  for (var i = 0; i < 16; i++) h += '<span class="candle" style="left:' + (4 + i * 6.1) + '%;--y:' + (20 + (i * 37) % 60) + 'px;--d:' + (i * .23).toFixed(2) + 's"><i></i></span>';
+  h += '<div class="tables"><span></span><span></span><span></span><span></span></div>';
+  return h;
+};
+SPELLS.hall = function(stage, done){
+  var c = [].slice.call(stage.querySelectorAll(".candle"));
+  stage.classList.remove("lit", "starry");
+  setTimeout(function(){ stage.classList.add("starry"); }, 200);
+  c.forEach(function(x, i){ setTimeout(function(){ x.classList.add("on"); burstAt(x.querySelector("i"), 6, { speed:30, life:.5, pal:"ember" }); }, 500 + i * 110); });
+  setTimeout(function(){ stage.classList.add("lit"); }, 500 + c.length * 110);
+  setTimeout(function(){ greenFlash(.55); burstAt(stage, 50, { speed:120, life:1, pal:"emerald" }); }, 1000 + c.length * 110 + 900);
+  setTimeout(function(){ done && done(); }, 1000 + c.length * 110 + 1900);
+  if (REDUCED){ c.forEach(function(x){ x.classList.add("on"); }); stage.classList.add("starry", "lit"); }
+};
+
+STAGES.cauldron = function(){
+  return '<div class="dungeon"></div><svg viewBox="0 0 600 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true">' +
+    '<g fill="#2A2A2A">' + [[90,90],[510,96]].map(function(p){ return '<rect x="' + (p[0] - 3) + '" y="' + (p[1] - 30) + '" width="6" height="30"/><path d="M' + (p[0] - 6) + ',' + (p[1] - 30) + ' q6,-16 12,0 z" fill="#5AFF9A" class="torch"/>'; }).join("") + '</g>' +
+    '<path d="M240,166 L250,150 M360,166 L350,150" stroke="#1A1A1A" stroke-width="6"/>' +
+    '<ellipse cx="300" cy="108" rx="78" ry="14" fill="#1A1A1A"/>' +
+    '<path d="M222,108 Q222,166 300,166 Q378,166 378,108 Z" fill="#202020"/>' +
+    '<ellipse class="brew" cx="300" cy="108" rx="70" ry="10" fill="#2EE87A"/>' +
+    '<path d="M234,124 Q300,140 366,124" stroke="#3A3A3A" stroke-width="2" fill="none"/>' +
+    '<path class="glowup" d="M240,108 Q300,40 360,108 Z" fill="url(#gg)" opacity=".5"/><defs><radialGradient id="gg" cx=".5" cy="1" r=".8"><stop offset="0" stop-color="#5AFF9A" stop-opacity=".7"/><stop offset="1" stop-color="#5AFF9A" stop-opacity="0"/></radialGradient></defs>' +
+    '</svg>';
+};
+SPELLS.cauldron = function(stage, done){
+  var brew = stage.querySelector(".brew");
+  if (REDUCED){ done && done(); return; }
+  hook(function(T){
+    var r = brew.getBoundingClientRect();
+    if (T < 3.2 && Math.random() < .5 + T * .15) spark(r.left + r.width * (.15 + Math.random() * .7), r.top + 2, { angle:-Math.PI / 2, spread:.5, speed:40 + T * 25, g:-10, life:1.1, size:2.2, pal:"emerald", stars:.1 });
+    if (T > 3.4){ done && done(); return false; }
+  });
+  setTimeout(function(){ greenFlash(.6); knock(); var r = brew.getBoundingClientRect(); burst(r.left + r.width / 2, r.top, 90, { angle:-Math.PI / 2, spread:2.4, speed:220, g:120, life:1.4, size:2.4, pal:"emerald" }); }, 3200);
+};
+
+STAGES.flight = function(){
+  return '<svg viewBox="0 0 600 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true">' +
+    '<defs><radialGradient id="rb" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset=".5" stop-color="#C8D8F0" stop-opacity=".35"/><stop offset="1" stop-color="#8090B0" stop-opacity=".2"/></radialGradient></defs>' +
+    '<path d="M0,150 Q300,130 600,148 V170 H0 Z" fill="#24402A"/>' +
+    '<path d="M430,150 V70 L450,58 L470,70 V150 Z M470,150 V90 H540 V150 Z M500,90 V62 L520,48 L540,62 V90" fill="#1A2238"/>' +
+    '<rect x="446" y="80" width="5" height="8" fill="#FFD98A"/><rect x="508" y="104" width="5" height="8" fill="#FFD98A"/>' +
+    '<g class="orb"><circle r="11" fill="url(#rb)" stroke="#D8E4F8" stroke-width="1"/><circle class="smoke" r="8" fill="#E8343A" opacity="0"/></g>' +
+    '<g class="rider"><path d="M-30,0 L22,-2" stroke="#8A5A2A" stroke-width="3" stroke-linecap="round"/><path d="M-30,0 l-12,-6 l2,6 l-2,6 z" fill="#C8A060"/><circle cx="4" cy="-14" r="5" fill="#1A1A22"/><path d="M0,-10 L8,-2 L-6,-2 Z" fill="#14213F"/></g>' +
+    '</svg>';
+};
+SPELLS.flight = function(stage, done){
+  var orb = stage.querySelector(".orb"), smoke = stage.querySelector(".smoke"), rider = stage.querySelector(".rider"), svg = stage.querySelector("svg");
+  orb.setAttribute("transform", "translate(300,40)"); rider.setAttribute("transform", "translate(-80,60)");
+  if (REDUCED){ smoke.setAttribute("opacity", ".7"); done && done(); return; }
+  hook(function(T){
+    smoke.setAttribute("opacity", Math.min(.85, T / 1.2).toFixed(2));
+    var ox = 300, oy = 40;
+    if (T > 1.4) oy = 40 + Math.pow(T - 1.4, 2) * 120;
+    var caught = T > 2.45; if (caught) { oy = Math.min(oy, 128); }
+    var rx, ry;
+    if (T < 1.4){ rx = -80 + T * 200; ry = 60 - Math.sin(T * 2) * 20; }
+    else if (T < 2.45){ var u = (T - 1.4) / 1.05; rx = 200 + u * 100; ry = 40 + u * u * 90; }
+    else { var v = T - 2.45; rx = 300 + v * 260; ry = 128 - v * 140; ox = rx + 16; oy = ry - 6; }
+    orb.setAttribute("transform", "translate(" + ox.toFixed(1) + "," + oy.toFixed(1) + ")");
+    rider.setAttribute("transform", "translate(" + rx.toFixed(1) + "," + ry.toFixed(1) + ") rotate(" + (T > 1.4 && T < 2.45 ? 28 : T >= 2.45 ? -24 : 0) + ")");
+    var m = rider.getScreenCTM && rider.getScreenCTM();
+    if (m){ var p = svg.createSVGPoint(); p.x = -36; p.y = 0; p = p.matrixTransform(m); spark(p.x, p.y, { speed:20, g:10, life:.6, size:1.3 }); }
+    if (caught && !this.c){ this.c = 1; var q = svg.createSVGPoint(); q.x = 0; q.y = 0; q = q.matrixTransform(orb.getScreenCTM()); burst(q.x, q.y, 40, { speed:120, life:.9, pal:"red" }); }
+    if (T > 4){ done && done(); return false; }
+  });
+};
+
+STAGES.troll = function(){
+  return '<svg viewBox="0 0 600 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true">' +
+    '<rect x="0" y="0" width="600" height="170" fill="url(#tile)"/><defs><pattern id="tile" width="30" height="30" patternUnits="userSpaceOnUse"><rect width="30" height="30" fill="#1A2420"/><path d="M0,0 H30 V30" stroke="#24302A" fill="none"/></pattern></defs>' +
+    '<g class="trollg"><path d="M380,170 C370,120 372,70 410,52 C420,30 450,26 462,44 C500,56 512,110 500,170 Z" fill="#3A4436"/><circle cx="440" cy="50" r="2.4" fill="#C8B040"/><circle cx="452" cy="50" r="2.4" fill="#C8B040"/></g>' +
+    '<g class="club"><path d="M0,0 L0,-70" stroke="#5A4030" stroke-width="10" stroke-linecap="round"/><ellipse cx="0" cy="-74" rx="13" ry="18" fill="#6A4A34"/></g>' +
+    '<g class="feather"><path d="M0,0 C6,-14 6,-30 0,-44 C-6,-30 -6,-14 0,0 Z" fill="#F2ECE0"/><path d="M0,4 L0,-40" stroke="#C8B8A0" stroke-width="1"/></g>' +
+    [[80,40],[170,24],[260,48],[560,30]].map(function(p, i){ return '<g class="pk" style="animation-delay:-' + i * .7 + 's"><g transform="translate(' + p[0] + ',' + p[1] + ')"><ellipse rx="14" ry="11" fill="#E87A1A"/><path d="M-6,-2 l3,-4 l3,4 z M3,-2 l3,-4 l3,4 z M-7,4 q7,5 14,0" fill="#FFE070"/><rect x="-1.5" y="-15" width="3" height="5" fill="#3A5A20"/></g></g>'; }).join("") +
+    '</svg>';
+};
+SPELLS.troll = function(stage, done){
+  var feather = stage.querySelector(".feather"), club = stage.querySelector(".club"), svg = stage.querySelector("svg");
+  feather.setAttribute("transform", "translate(150,150)"); club.setAttribute("transform", "translate(400,150) rotate(-20)");
+  if (REDUCED){ done && done(); return; }
+  hook(function(T){
+    var fy = 150 - Math.min(1, T / 1.6) * 80 + Math.sin(T * 4) * 4, fr = Math.sin(T * 3) * 14;
+    feather.setAttribute("transform", "translate(" + (150 + Math.sin(T * 2) * 10).toFixed(1) + "," + fy.toFixed(1) + ") rotate(" + fr.toFixed(1) + ")");
+    var m = feather.getScreenCTM(); if (m && Math.random() < .5){ var p = svg.createSVGPoint(); p.y = -20; p = p.matrixTransform(m); spark(p.x, p.y, { speed:18, g:6, life:.7, size:1.2, pal:"gold" }); }
+    var cy;
+    if (T < 1.8) cy = 150;
+    else if (T < 3.1) cy = 150 - ((T - 1.8) / 1.3) * 90 + Math.sin(T * 6) * 3;
+    else if (T < 3.4) cy = 60 + Math.pow((T - 3.1) / .3, 2) * 85;
+    else cy = 145;
+    club.setAttribute("transform", "translate(410," + cy.toFixed(1) + ") rotate(" + (T > 3.1 ? 180 : -20 + Math.min(1, Math.max(0, T - 1.8)) * 20) + ")");
+    if (T > 1.8 && T < 3.1 && Math.random() < .4){ var q = svg.createSVGPoint(); q.y = -70; q = q.matrixTransform(club.getScreenCTM()); spark(q.x, q.y, { speed:22, g:4, life:.7, size:1.3, pal:"gold" }); }
+    if (T > 3.4 && !this.b){ this.b = 1; knock(); greenFlash(.3); var r = stage.getBoundingClientRect(); burst(r.left + r.width * .72, r.top + r.height * .45, 60, { speed:150, g:80, life:1, pal:"gold" }); stage.querySelector(".trollg").animate([{ transform:"none" }, { transform:"translate(30px,40px) rotate(8deg)" }], { duration:600, fill:"forwards", easing:"ease-in" }); }
+    if (T > 5){ stage.querySelector(".trollg").getAnimations().forEach(function(a){ a.cancel(); }); done && done(); return false; }
+  });
+};
 
 PROMPTS = PROMPTS.concat(PROMPTS_DEEP).sort(function(a, b){ return a.unlock - b.unlock; });
 document.querySelectorAll(".lens-btn").forEach(function(b){ b.addEventListener("click", function(){ burstAt(b, 16, { speed:60, life:.6, g:20 }); }); });
