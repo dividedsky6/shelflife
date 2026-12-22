@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T01:30:31Z",
- "count": 207,
+ "generated": "2026-12-22T01:47:04Z",
+ "count": 208,
  "checks": {
   "audible": true,
   "spotify": true,
@@ -772,7 +772,7 @@
     "url": "https://open.spotify.com/show/3o7d1qyYVHPg6D2RfFbkHp",
     "saved": true
    },
-   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1347696322l/629429.jpg",
+   "cover": "https://i.scdn.co/image/ab676663000022a8466ae5a6cf982530adbc11d2",
    "sections": [
     "Memoir & Lives",
     "History & Politics",
@@ -3635,6 +3635,32 @@
    ],
    "audible": false,
    "spotify": false
+  },
+  {
+   "key": "how-it-feels-to-be-alive",
+   "title": "How It Feels to Be Alive: Encounters with Art and Our Selves",
+   "author": "Megan O'Grady",
+   "isbn": "",
+   "gr": "231126957",
+   "pages": null,
+   "year": null,
+   "added": "2026-12-22",
+   "on": [
+    "goodreads"
+   ],
+   "audio": false,
+   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1761796486l/231126957.jpg",
+   "sections": [
+    "Miscellany"
+   ],
+   "audible": {
+    "url": "https://www.audible.com/pd/B0GP89BWLV",
+    "mins": 475,
+    "narrator": "Megan O'Grady"
+   },
+   "spotify": {
+    "url": "https://open.spotify.com/show/3xcatOOwoMuNN9neUlKzBK"
+   }
   },
   {
    "key": "leaves-of-grass-the-original-1855-edition",
