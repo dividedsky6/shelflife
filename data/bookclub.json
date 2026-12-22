@@ -5,7 +5,7 @@
       "key": "harry-potter-and-the-sorcerers-stone",
       "title": "Harry Potter and the Philosopher's Stone",
       "author": "J.K. Rowling",
-      "status": "Reading",
+      "status": "Finished",
       "blurb": "Book one. A boy who lives in the cupboard under the stairs gets a letter, and a whole castle opens up.",
       "notes": [
         {
@@ -13,9 +13,9 @@
           "title": "The Boy Who Lived: a reading companion",
           "part": "Whole book",
           "kind": "Companion",
-          "about": "All seventeen chapters through three lenses: what happens, what it means, and what it's talking about. New: a deep dive on chapters one to ten, delivered as sealed letters with a spell for each chapter, with the full recap, the secrets hiding in plain sight, book versus film, the history behind it, and a spellbook of every new word. Plus a map, the book's lineage and discussion questions. Spoiler shield: everything past your chapter stays sealed.",
+          "about": "All seventeen chapters through three lenses: what happens, what it means, and what it's talking about. Plus the whole-book deep dive: seventeen sealed letters, each with its own spell, a full recap, the secrets hiding in plain sight, book versus film, the history behind it, and a spellbook of every new word. Also a map, the book's lineage and discussion questions.",
           "page": "bookclub/philosophers-stone.html",
-          "added": "2026-12-21"
+          "added": "2026-12-22"
         }
       ],
       "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1474154022l/3.jpg"

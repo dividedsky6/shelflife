@@ -328,6 +328,29 @@ h1.title.gold{
 .word dt{ font:400 1.35rem/1.05 var(--display); color:#14213F; }
 .word dd{ margin:0; font-size:.93rem; line-height:1.55; color:var(--parch-ink); }
 @media (max-width:620px){ .word{ grid-template-columns:1fr; gap:.2rem; } }
+
+.stage.quidditch{ background:linear-gradient(180deg,#6A8AC0,#A8C0E0 65%,#D8E4F0); }
+.stage.mirror{ background:linear-gradient(180deg,#140E0A,#24180F 70%,#0E0906); }
+.mroom{ position:absolute; inset:0; background:radial-gradient(ellipse at 50% 40%, rgba(255,210,150,.12), transparent 60%); }
+.stage.alchemy{ background:radial-gradient(ellipse at 50% 50%, #2A1A10, #0E0806 75%); }
+.stage.dragon{ background:linear-gradient(180deg,#2A1A10,#3A2414); }
+.hut-in{ position:absolute; inset:0; background:radial-gradient(ellipse at 50% 100%, rgba(255,140,60,.35), transparent 65%); }
+.fireg{ animation:flick .35s ease-in-out infinite alternate; transform-box:fill-box; transform-origin:50% 100%; }
+.stage.forest{ background:linear-gradient(180deg,#05080E,#0C1614 70%,#060A08); }
+.stage.keys{ background:#1A1628; }
+.stage.feast{ background:linear-gradient(180deg,#0A0E1E,#141830 70%,#2A2018); }
+.banners{ position:absolute; left:6%; right:6%; top:0; display:flex; justify-content:space-between; }
+.ban{ width:12%; height:74px; clip-path:polygon(0 0,100% 0,100% 100%,50% 84%,0 100%); background:linear-gradient(180deg,#1E6A3A,#0E4A26); transition:background .8s var(--d); box-shadow:inset 0 -2px 0 rgba(0,0,0,.3); }
+.stage.feast.won .ban{ background:linear-gradient(180deg,#B02A2A,#7A1414); }
+.ban::after{ content:""; position:absolute; }
+.hglass{ position:absolute; left:50%; top:34px; width:48px; height:92px; margin-left:-24px; display:flex; gap:6px; --r:18%; }
+.hglass i{ position:relative; flex:1; border:1.5px solid rgba(232,185,138,.7); border-radius:4px; background:rgba(255,255,255,.04); overflow:hidden; }
+.hglass i::after{ content:""; position:absolute; left:0; right:0; bottom:0; transition:height .6s cubic-bezier(.3,.8,.3,1); }
+.hglass .g::after{ height:96%; background:linear-gradient(180deg,#5AE890,#1E8A4A); }
+.hglass .r::after{ height:var(--r); background:linear-gradient(180deg,#FF7A6A,#B02A2A); }
+.stage.feast.won .hglass .r::after{ height:100%; box-shadow:0 0 14px #FF7A6A; }
+.stage.feast.starry .ceiling{ opacity:1; }
+.stage.feast.won .tables span{ box-shadow:0 -6px 18px rgba(255,190,90,.4); }
 </style>
 </head>
 <body>
@@ -373,9 +396,9 @@ h1.title.gold{
 
 
   <section class="block" id="deep">
-    <div class="eyebrow">The Deep Dive · Chapters One to Ten</div>
-    <h2 class="gold">Ten letters, by owl</h2>
-    <p class="lead">From the cupboard under the stairs to a troll in the girls' bathroom. Each chapter you've read arrives as a sealed letter. Break the seal for the full recap, a close reading, the secrets hiding in plain sight, how the 2001 film changed it, the real history behind it, and a spellbook of every new word.</p>
+    <div class="eyebrow">The Deep Dive · The Whole Book</div>
+    <h2 class="gold">Seventeen letters, by owl</h2>
+    <p class="lead">From the cupboard under the stairs to the last chamber and the House Cup. Each chapter you've read arrives as a sealed letter. Break the seal for the full recap, a close reading, the secrets hiding in plain sight, how the 2001 film changed it, the real history behind it, and a spellbook of every new word.</p>
     <div class="news" id="news" hidden><span class="star">&#10022;</span><span id="newsText"></span></div>
     <div class="envs" id="envs"></div>
     <p class="env-hint" id="envHint">Alohomora: tap a wax seal to break it.</p>
@@ -596,7 +619,7 @@ var PLACES = [
 ];
 
 /* ===================== DEEP DIVE: chapters 1–4 ===================== */
-var BASE_UPTO = 10;
+var BASE_UPTO = 17;
 var DEEP = [
  { n:1, title:"The Boy Who Lived", addr:"Number Four, Privet Drive", fx:"lamps",
    recap:[
@@ -1179,6 +1202,364 @@ PROMPTS_DEEP = PROMPTS_DEEP.concat([
    a:"Saving her is something they owe her, since they locked the troll in with her. The lie is a gift she chooses to give, at a real cost: points, her reputation with McGonagall, her own rules. It shows the boys she's on their side when it counts, and it shows the reader that her rule-following was never the most important thing about her." }
 ]);
 
+
+/* ===================== DEEP DIVE: chapters 11–17 ===================== */
+DEEP = DEEP.concat([
+ { n:11, title:"Quidditch", addr:"The Quidditch Pitch", fx:"quidditch", cast:"Release the Snitch",
+   recap:[
+    "November turns cold, and Harry's first match, Gryffindor against Slytherin, is coming. Snape confiscates Harry's library book, Quidditch Through the Ages, on a thin excuse. When Harry goes to the staff room to ask for it back, he finds Snape with his robe hitched up and Filch bandaging a bloody, mangled leg. Snape is complaining about how you're supposed to watch three heads at once. Harry backs out, sure now that Snape let the troll in at Hallowe'en as a distraction and tried to get past the three-headed dog.",
+    "The match is fierce and dirty, with Lee Jordan's wildly biased commentary and McGonagall reining him in. Then Harry's new broom starts to buck and roll, trying to throw him off far above the pitch. Hermione grabs Ron's binoculars and sees Snape in the stands, eyes fixed on Harry, muttering without blinking. She pushes through the crowd, knocking Professor Quirrell headfirst into the row in front on her way, and sets Snape's robes alight with a jar of portable blue flames. The moment Snape's gaze breaks, the broom settles.",
+    "Harry dives, lands on his hands and knees, coughs, and something gold falls into his hand: he has caught the Snitch, nearly swallowing it. Gryffindor wins a hundred and seventy to sixty. At Hagrid's hut afterwards, Harry tells him about Snape's leg and the jinx. Hagrid insists Snape is a Hogwarts teacher and would never do that. In the argument he lets slip the name of the three-headed dog, Fluffy, which he bought from a Greek man in a pub, and then says that what it guards is between Dumbledore and Nicolas Flamel. He's furious with himself the moment he says it."
+   ],
+   breakdown:[
+    { h:"The case against Snape", p:"Every clue points one way: a bitten leg, a staring jinx, a third-floor trip during the troll alarm. The book builds the case so neatly that you should start to wonder who benefits from it looking so neat." },
+    { h:"Hermione the arsonist", p:"The girl who was horrified at breaking rules two chapters ago sets a teacher on fire. Her friendship with the boys has already changed what she thinks rules are for." },
+    { h:"Who did she knock over?", p:"On her way to Snape, Hermione knocks Professor Quirrell flat. It's played as slapstick, and it's the single most important thing that happens in the match." },
+    { h:"Sport as release", p:"The match is pure fun until it's terrifying. Rowling writes Quidditch like a football match on the radio, with a commentator, a crowd and dirty play, which makes the danger arrive inside something familiar." },
+    { h:"Hagrid's loose tongue", p:"Hagrid can't keep a secret to save his life, and he keeps being trusted with them. In one conversation he hands the children a name and a clue." }
+   ],
+   secrets:[
+    { h:"Snape's leg", p:"Snape was bitten by the three-headed dog. Ask yourself whether he was trying to get past it, or trying to stop someone else." },
+    { h:"Unbroken eye contact", p:"Hermione says jinxing a broom needs constant eye contact. Two teachers in the stands might be staring at Harry. Only one gets set on fire." },
+    { h:"Nicolas Flamel", p:"Hagrid's slip gives them a name. The trio don't recognise it. Neither may you, but you've seen it before, on a Chocolate Frog card." },
+    { h:"Fluffy is Greek", p:"Hagrid bought the dog from a Greek chap he met in the pub. A three-headed guard dog from Greece is, of course, Cerberus." },
+    { h:"The book Snape took", p:"Quidditch Through the Ages is the library book Snape confiscates. Rowling later wrote it as a real book for Comic Relief in 2001, under the pen name Kennilworthy Whisp." }
+   ],
+   series:[
+    { h:"The Snitch in his mouth", p:"Snitches carry a memory of the first touch, and Harry's first Snitch touched his mouth. In book seven Dumbledore leaves him this Snitch, and it opens only when Harry presses it to his lips." },
+    { h:"Snape's counter-curse", p:"Snape was muttering a counter-curse to save Harry. Book seven explains why he would protect James Potter's son while loathing him: he loved Lily." }
+   ],
+   film:{
+    rows:[
+     ["Snape confiscates Harry's library book, and Harry later finds him with a bitten leg.", "Kept: Snape limps over to take the book, and Harry overhears him complaining while Filch dresses the wound."],
+     ["Hermione sets Snape's robes on fire and knocks Quirrell over.", "Kept, including the collision with Quirrell."],
+     ["Harry catches the Snitch in his mouth.", "Kept: he nearly swallows it."],
+     ["Hagrid lets slip Fluffy's name and Nicolas Flamel's.", "Kept, almost word for word."]
+    ],
+    notes:[
+     "The match combined Daniel Radcliffe on a broom rig against blue screen with digital players and a computer-generated pitch.",
+     "Lee Jordan's commentary was given to Luke Youngblood in the first two films."
+    ]
+   },
+   history:[
+    { h:"The big match", p:"Every British school story has its big match, from the rugby in Tom Brown's School Days onwards. Rowling's is the same scene with brooms and attempted murder." },
+    { h:"Radio commentary", p:"Lee Jordan's partisan play-by-play borrows from British football and cricket on the radio, where commentators are characters in their own right." },
+    { h:"Cerberus's origins", p:"In Greek myth Cerberus guards the gates of the underworld, letting the dead in and nobody out. A Greek origin for Fluffy is Rowling's wink to anyone who knows the myth." }
+   ],
+   words:[
+    ["Jinx","A minor curse, irritating or dangerous. Breaking eye contact can break it."],
+    ["Counter-curse","A spell that blocks or undoes another spell."],
+    ["Fluffy","The three-headed dog's real name. Only Hagrid could call a monster that."],
+    ["Nicolas Flamel","The name Hagrid lets slip. The trio spend weeks hunting for it in the library."],
+    ["Bluebell flames","Hermione's portable, waterproof blue fire, carried in a jam jar."]
+   ]
+ },
+ { n:12, title:"The Mirror of Erised", addr:"An Unused Classroom", fx:"mirror", cast:"Look into the mirror",
+   recap:[
+    "Christmas comes, and Harry stays at school; so does Ron, whose parents are visiting Charlie in Romania. The trio search the library for Nicolas Flamel without luck, and Hermione goes home for the holidays. On Christmas morning, for the first time in his life, Harry has presents. Hagrid has carved him a wooden flute. The Dursleys send a fifty-pence coin. Mrs Weasley knits him an emerald jumper and sends home-made fudge. Hermione sends Chocolate Frogs. The last parcel holds something fluid and silvery: an Invisibility Cloak. An unsigned note in narrow, loopy writing says it belonged to his father, and to use it well.",
+    "That night Harry goes out under the Cloak to search the Restricted Section of the library. A book screams when he opens it, and he flees from Filch into an unused classroom. Against the wall stands a magnificent mirror with an inscription carved around its gold frame. In it, Harry sees himself, and behind him a crowd of people: a woman with his eyes, a man with his untidy hair, and a family that looks like his. His parents. He stays for hours.",
+    "He brings Ron the next night. Ron sees himself older, as Head Boy and Quidditch captain, holding the House Cup. On the third night Dumbledore is waiting. He explains: this is the Mirror of Erised. It shows not your face but the deepest desire of your heart. The happiest man in the world would see himself exactly as he is. Men have wasted away in front of it. It's being moved tomorrow, and he asks Harry not to look for it again. Harry asks what Dumbledore sees. A pair of thick woollen socks, he says. Later, Harry realises that may not have been quite true."
+   ],
+   breakdown:[
+    { h:"The first Christmas", p:"A boy who's been given a coat hanger and old socks gets a pile of presents, each from someone who cares in their own way. The jumper from a woman he met once is the one that matters." },
+    { h:"Desire as a trap", p:"The mirror gives Harry exactly what he wants most and nothing he can use. Dumbledore's warning is one of the book's central ideas: it does not do to dwell on dreams and forget to live." },
+    { h:"Ron's mirror", p:"Ron doesn't see his family. He sees himself standing out from it. For the sixth son, that's the most honest thing in the chapter." },
+    { h:"Dumbledore's lie", p:"Harry suspects the socks were a joke and a deflection. A headmaster who has everything still has something he can't say. It's the first sign that Dumbledore has his own griefs." },
+    { h:"Inherited things", p:"A cloak from his father, a face from his parents in a mirror, his mother's eyes. Harry's inheritance in this book is mostly invisible." }
+   ],
+   secrets:[
+    { h:"Read it backwards", p:"Erised is desire spelled backwards. The inscription on the frame is a sentence written backwards too. Reverse it and it explains exactly what the mirror does." },
+    { h:"Hagrid's flute", p:"Harry's present from Hagrid is a rough wooden flute that sounds a bit like an owl. Hold on to it; it's in his pocket when he needs it." },
+    { h:"Who sent the Cloak?", p:"The note is unsigned, in narrow, loopy handwriting. That handwriting turns up once more before the book ends, and then you can work out whose it is." },
+    { h:"Fifty pence", p:"The Dursleys' gift is a fifty-pence piece. Ron is fascinated by it: Muggle money is exotic to him." },
+    { h:"The mirror moves", p:"Dumbledore says the mirror is going to a new home and asks Harry not to look for it. He doesn't say where it's going. Remember the mirror." }
+   ],
+   series:[
+    { h:"The Cloak is a Hallow", p:"Book seven reveals it's no ordinary invisibility cloak but one of the three Deathly Hallows, passed down from Ignotus Peverell to the Potters. Dumbledore had borrowed it from James before he died." },
+    { h:"What Dumbledore really sees", p:"Rowling has said Dumbledore sees his family alive and whole again: his mother, his father and his sister Ariana, whose death book seven finally explains." },
+    { h:"Ron's wish", p:"Ron becomes a prefect in book five and Gryffindor's Keeper. He never becomes Head Boy, and it never matters." }
+   ],
+   film:{
+    rows:[
+     ["Harry gets Hagrid's flute and a fifty-pence piece from the Dursleys.", "Cut. In the film, the enchanted harp left playing beside Fluffy does the job the flute does in the book."],
+     ["The screaming book in the Restricted Section, then the escape from Filch.", "Kept, almost exactly."],
+     ["Dumbledore explains the mirror on Harry's third night.", "Kept, with some of the book's best lines nearly intact."],
+    ],
+    notes:[
+     "The Hogwarts library was Duke Humfrey's Library, the oldest reading room of the Bodleian Library in Oxford.",
+     "The snowy cloister where Harry lets Hedwig fly is at Durham Cathedral."
+    ]
+   },
+   history:[
+    { h:"Narcissus", p:"In Greek myth Narcissus fell in love with his own reflection and wasted away beside the pool. The Mirror of Erised is the same trap, with longing in place of vanity." },
+    { h:"Cloaks of invisibility", p:"Perseus borrowed Hades's cap of invisibility to kill Medusa, and Siegfried won the Tarnkappe in the Nibelungenlied. Rowling's version comes, appropriately, from a dead father." },
+    { h:"Grief on the page", p:"Rowling's mother died in December 1990, six months into the writing, and she has said this chapter carries that loss. A boy staring for hours at the family he can't have is one of the most personal scenes in the series." }
+   ],
+   words:[
+    ["Mirror of Erised","A mirror that shows the deepest desire of your heart. Erised is desire, backwards."],
+    ["Invisibility Cloak","A silvery, fluid cloak that makes the wearer invisible. Harry's came from his father."],
+    ["Restricted Section","The part of the library holding dangerous books, open only with a teacher's signed note."],
+    ["Weasley jumper","Mrs Weasley's hand-knitted Christmas sweater. Harry's is emerald, Ron's is maroon, and he hates it."],
+    ["Wizard crackers","Christmas crackers that go off like cannons and are full of real prizes, including live mice."]
+   ]
+ },
+ { n:13, title:"Nicolas Flamel", addr:"The Library", fx:"alchemy", cast:"Distil the elixir",
+   recap:[
+    "Harry dreams every night of his parents vanishing in a flash of green light. Term restarts, and Wood announces that Snape will referee the next match against Hufflepuff. Harry decides to play anyway, rather than let the Slytherins think he's scared. Neville hops into the common room, his legs stuck together by Malfoy's Leg-Locker Curse. Harry gives him a Chocolate Frog to cheer him up, and tells him he's worth twelve Malfoys. Neville gives the card back.",
+    "It's Dumbledore again. Harry reads the back and gasps: it mentions Dumbledore's work on alchemy with his partner, Nicolas Flamel. Hermione runs to fetch an enormous old book she borrowed weeks ago for light reading. Flamel is the only known maker of the Philosopher's Stone, a substance that turns metal into gold and makes the Elixir of Life, which makes the drinker immortal. Flamel is six hundred and sixty-five years old and lives in Devon with his wife, Perenelle. So that's what the dog is guarding, and what Snape wants.",
+    "At the match, with Dumbledore watching, Harry catches the Snitch in less than five minutes, a record. Ron and Hermione are fighting Malfoy and his friends in the stands at the time. That evening Harry sees a hooded figure creep into the Forbidden Forest and follows on his broom. Hidden in a tree, he hears Snape threatening a frightened Quirrell: has he found out how to get past the beast yet? And Quirrell's bit of hocus pocus? Quirrell stammers. Snape tells him to decide where his loyalties lie. The trio conclude that the Stone is safe only as long as Quirrell holds out."
+   ],
+   breakdown:[
+    { h:"The puzzle clicks", p:"Weeks of library searching are solved by a sweet. The book rewards readers who remembered the Chocolate Frog card from chapter six, and gives the moment to Neville's kindness." },
+    { h:"Immortality as the prize", p:"The Stone offers gold and endless life. The book's villain wants the second, and the whole series turns on what people will do to escape death." },
+    { h:"Neville's worth", p:"Harry's comfort to Neville, that he's worth twelve Malfoys, is throwaway, but Neville remembers it. Kindness in this book always pays out later." },
+    { h:"The overheard conversation", p:"Harry hears Snape threatening Quirrell and fits it neatly into his theory. Read the scene again knowing the ending: every word is true, and every conclusion Harry draws from it is wrong." },
+    { h:"Courage as defiance", p:"Harry plays a match refereed by a man he thinks wants him dead, because not playing would let them win. It's the bravest thing he's done so far, and the shortest match in a century." }
+   ],
+   secrets:[
+    { h:"Read the forest scene backwards", p:"Snape asks Quirrell whether he's found out how to get past the beast, and tells him to decide where his loyalties lie. Who's threatening whom, and why?" },
+    { h:"Hocus pocus", p:"Snape refers to Quirrell's bit of hocus pocus. It's never explained. Quirrell's lessons have been a joke all year. What has his real magic been doing?" },
+    { h:"Six hundred and sixty-five", p:"Flamel's age, as Hermione's book gives it, is one short of 666, which fans have not failed to notice." },
+    { h:"Twelve Malfoys", p:"Neville keeps that compliment. Watch what he does with his courage at the end of the book." }
+   ],
+   series:[
+    { h:"Other ways to live forever", p:"The Stone is the honest route to immortality. Book six reveals Voldemort's other route: Horcruxes, pieces of his soul hidden in objects, made by murder." },
+    { h:"Snape was the protector", p:"Snape was trying to stop Quirrell all year, and refereed the second match specifically to protect Harry. The man Harry suspects of everything is the one keeping him alive." },
+    { h:"Neville and the Leg-Locker", p:"The boy who couldn't break a leg-lock leads the resistance at Hogwarts in book seven." }
+   ],
+   film:{
+    rows:[
+     ["The second match, against Hufflepuff, refereed by Snape.", "Cut. The film has only one Quidditch match."],
+     ["The answer comes from Neville's Chocolate Frog card and Hermione's light reading.", "Hermione's enormous library book is kept, and so is her line about light reading."]
+    ],
+    notes:[
+     "The hospital wing in the first film was the Divinity School of the Bodleian Library, Oxford, a fifteenth-century hall with a famous vaulted ceiling."
+    ]
+   },
+   history:[
+    { h:"The real Flamel", p:"Nicolas Flamel was a wealthy Parisian scribe and bookseller who died in 1418. Nearly two centuries later, legends sprang up that he'd made the Stone and never really died." },
+    { h:"His house still stands", p:"A house Flamel built in 1407, at 51 rue de Montmorency, is among the oldest stone houses in Paris. His carved tombstone is in the Musée de Cluny." },
+    { h:"The Elixir of Life", p:"Alchemists in China, the Islamic world and Europe all sought a drinkable cure for death. The Stone and the Elixir go together in alchemical tradition: one substance for gold and eternity." },
+   ],
+   words:[
+    ["Philosopher's Stone","The legendary red stone that turns metal into gold and makes the Elixir of Life. Sorcerer's Stone in the US edition."],
+    ["Elixir of Life","A drink, made from the Stone, that stops the drinker from dying."],
+    ["Alchemy","The old art of transforming substances, and the search for the Stone. Dumbledore's field, with Flamel."],
+    ["Leg-Locker Curse","A curse that sticks the victim's legs together. The counter-curse is easy, if you know it."],
+    ["Hocus pocus","Snape's sneer for Quirrell's magic. An old stage magician's phrase."]
+   ]
+ },
+ { n:14, title:"Norbert the Norwegian Ridgeback", addr:"Hagrid's Hut", fx:"dragon", cast:"Hatch the egg",
+   recap:[
+    "Exams approach. Quirrell grows paler and thinner, but seems to be holding out. In the library, the trio spot Hagrid hiding books about dragons. At his sweltering hut, they learn that he won a dragon's egg in a card game at the pub from a stranger who seemed glad to be rid of it. It sits in the heart of the fire. He also lets slip that the Stone is guarded by several teachers' spells, and that he is the only one besides Dumbledore who knows how to get past Fluffy.",
+    "The egg hatches: a scrawny, wrinkled black dragon that sneezes sparks. Hagrid calls it Norbert and treats it like a baby. It's a Norwegian Ridgeback, and owning one is illegal. Worse, Malfoy has seen it hatch through the window. Norbert grows fast and bites Ron, whose hand swells up and turns green. Ron goes to the hospital wing, where Malfoy borrows a book from him with a letter tucked inside, which reveals the plan.",
+    "The plan comes from Ron's brother Charlie, who works with dragons in Romania. His friends will collect Norbert from the top of the tallest tower at midnight on Saturday. Harry and Hermione carry Norbert's crate up under the Invisibility Cloak, pass a caught-out Malfoy being given detention by McGonagall, and hand the dragon over. They're so happy that they come down the stairs without the Cloak. Filch is waiting."
+   ],
+   breakdown:[
+    { h:"Hagrid's weakness", p:"Hagrid wants a dragon more than he wants to be safe or sensible, and someone knew it. The egg isn't luck; it's a key to Hagrid." },
+    { h:"Comedy with a body count", p:"A baby dragon in a wooden hut is a farce: fire, bites, chicken brandy, a crate of rats. Underneath it, the trio are breaking every rule to protect a friend who keeps making their lives worse." },
+    { h:"The cost of a happy ending", p:"They pull the whole plan off, then lose it all because they were happy. The book is very good at punishing triumph." },
+    { h:"Malfoy's surveillance", p:"Malfoy watches, steals a letter and waits. He's no longer just a snob; he's an enemy with a plan." }
+   ],
+   secrets:[
+    { h:"Who sold Hagrid the egg?", p:"A hooded stranger in a pub happened to have a dragon's egg and happened to be playing cards with the one man at Hogwarts who would trade anything for it. Next question: what did they talk about?" },
+    { h:"The protections", p:"Hagrid lists the teachers who've helped guard the Stone: Sprout, Flitwick, McGonagall, Quirrell, Dumbledore, and Snape. Keep that list; the final chapters go through it one by one." },
+    { h:"Illegal since 1709", p:"Ron says dragon breeding was outlawed by the Warlocks' Convention of 1709. Wizarding law is old, and Hagrid ignores most of it." },
+   ],
+   series:[
+    { h:"Norbert is a girl", p:"Rowling has said Norbert turned out to be female, and the keepers in Romania renamed her Norberta." },
+    { h:"Dragons come back", p:"Harry faces a Hungarian Horntail in book four's first task, with Charlie among the handlers. In book seven the trio escape Gringotts on a dragon." },
+    { h:"Hagrid's monsters", p:"Norbert is the start of a long line: Aragog the giant spider in book two, Buckbeak in book three, Blast-Ended Skrewts in book four and his half-brother Grawp in book five." }
+   ],
+   film:{
+    rows:[
+     ["Harry and Hermione smuggle Norbert to the top of the tallest tower at midnight for Charlie's friends.", "Cut. Norbert is caught, and Dumbledore sends him to Romania off screen."],
+     ["Norbert bites Ron, whose hand swells up and turns green.", "Cut."],
+     ["Malfoy is caught out of bed too and given detention.", "Malfoy tells McGonagall, and the trio are caught going to warn Hagrid."]
+    ],
+    notes:[
+     "Norbert was computer-generated.",
+     "Hagrid's hut in the first two films was a set at Leavesden. A full-scale hut was built in the Scottish Highlands for the third film."
+    ]
+   },
+   history:[
+    { h:"British dragons", p:"From St George's dragon to the red dragon of Wales, dragons are deep in British symbolism. Rowling turned them into animals: dangerous, illegal and adored by Hagrid." },
+    { h:"Pub stranger", p:"A dangerous object won from a stranger in a tavern is an old folk-tale trope, as in Jack and the Beanstalk's magic beans. It always comes at a price." }
+   ],
+   words:[
+    ["Norwegian Ridgeback","Norbert's breed: black, ridged and venomous in the fangs."],
+    ["Dragon-keeper","Charlie Weasley's job, at a dragon reserve in Romania."],
+    ["Warlocks' Convention of 1709","The meeting that outlawed dragon breeding in Britain."],
+    ["Chicken blood and brandy","What Hagrid feeds a newborn dragon, every half hour."],
+    ["Astronomy Tower","The tallest tower at Hogwarts, where Norbert is handed over."]
+   ]
+ },
+ { n:15, title:"The Forbidden Forest", addr:"The Forbidden Forest", fx:"forest", cast:"Send up red sparks",
+   recap:[
+    "Filch hands Harry and Hermione to McGonagall, who already has Neville, who came to warn them about Malfoy. She takes fifty points from each of them. Gryffindor drops from first to last overnight. The whole school, even Gryffindor, turns on Harry. A week later, he overhears Quirrell giving in to someone in an empty classroom. Hermione says to go to Dumbledore, but Harry knows he has no proof.",
+    "Detention is at eleven at night, in the Forbidden Forest, with Hagrid. Something has been attacking unicorns; one is badly hurt, and they have to find it. Along the way Hagrid meets two centaurs, Ronan and Bane, who say only that Mars is bright tonight. Then they split up: Harry and Hermione stay with Hagrid, while Malfoy and Neville take Fang. Malfoy sneaks up and grabs Neville as a joke, Neville panics and sends up red sparks, and Hagrid swaps the groups round, sending Harry off with Malfoy and Fang.",
+    "Harry and Malfoy find the unicorn dead in a clearing, its blood silver. A hooded figure crawls out of the shadows and drinks from the wound. Malfoy screams and runs. Harry's scar burns, and the figure glides towards him. A young centaur, Firenze, leaps over him and drives it away. Firenze carries Harry to safety, angering Bane, who says centaurs shouldn't interfere with what the stars foretell. Firenze explains that drinking unicorn blood will keep you alive even on the brink of death, but the life is cursed. Who would accept that? Someone waiting to drink the Elixir of Life. Harry understands: Voldemort. Back in the tower, they find the Invisibility Cloak folded on Harry's bed, with a note: just in case."
+   ],
+   breakdown:[
+    { h:"The fall", p:"Harry goes from hero to most hated boy in school overnight. He learns that fame and blame are the same thing turned round." },
+    { h:"Neville's courage", p:"Neville got into trouble trying to warn them. He's the only one punished entirely for doing the right thing, and he doesn't complain." },
+    { h:"The forest as a fairy tale", p:"Night, a dead unicorn, a hooded thing drinking blood, a centaur to the rescue. It's the darkest scene in the book and deliberately closest to old folk tale." },
+    { h:"Fate and choice again", p:"Bane says the centaurs must accept what the stars say. Firenze refuses to stand by. It's the Sorting Hat's question all over again, asked by a horse." },
+    { h:"The villain gets a shape", p:"For fifteen chapters Voldemort is a story. Now he's a hooded figure, alive, desperate and in the forest. The book's stakes change completely." }
+   ],
+   secrets:[
+    { h:"Mars is bright", p:"The centaurs keep repeating it. Mars is the planet of war in astrology. They're saying, as plainly as they ever will, that something is coming." },
+    { h:"The overheard surrender", p:"Harry hears Quirrell saying all right, all right, to someone. He assumes it's Snape. There's nobody else in the room." },
+    { h:"Just in case", p:"Who returned the Cloak, with a note that knows exactly what's coming? Same handwriting as the Christmas note." },
+    { h:"Malfoy runs", p:"Malfoy screams and flees, taking Fang with him. The boy with all the swagger is the first to bolt, and the coward dog goes with him." }
+   ],
+   series:[
+    { h:"Firenze teaches", p:"In book five, Dumbledore hires Firenze to teach Divination, and the herd banishes him for it." },
+    { h:"Bane's herd", p:"In book five, Bane's centaurs carry Dolores Umbridge into the forest after she insults them." },
+    { h:"A cursed life", p:"Voldemort survives on unicorn blood here. In book four he lives on Nagini's venom until he can rebuild a body." },
+    { h:"Malfoy in the forest", p:"The scene shows Malfoy's fear for the first time. Book six shows how frightened he really is." }
+   ],
+   film:{
+    rows:[
+     ["Fifty points each from Harry, Hermione and Neville; the school turns on Harry.", "Kept, more briefly."],
+     ["Bane and Ronan argue about the stars, and Firenze rescues Harry.", "Only Firenze appears. Bane and Ronan are cut."],
+     ["The Cloak returns with a note.", "Cut."]
+    ],
+    notes:[
+     "The Forbidden Forest was a mix of studio sets and Black Park in Buckinghamshire.",
+     "Firenze was computer-generated and voiced by Ray Fearon."
+    ]
+   },
+   history:[
+    { h:"Unicorns", p:"Medieval Europe believed the unicorn's horn neutralised poison, and only the pure could approach one. Killing a unicorn was the ultimate defilement. The unicorn is also Scotland's national animal." },
+    { h:"Wise centaurs", p:"Most centaurs in Greek myth were wild, but Chiron was a wise teacher of heroes and an astronomer. Firenze descends from him; Bane from the rest." },
+    { h:"The forest", p:"In folk tales the forest is where the rules of the village stop. The Forbidden Forest is that idea with a sign on it." }
+   ],
+   words:[
+    ["Detention","Punishment for breaking rules. At Hogwarts that can mean the Forbidden Forest at midnight."],
+    ["Unicorn blood","Silver blood that keeps you alive at the edge of death, at the price of a cursed life."],
+    ["Centaur","Half human, half horse. Proud, star-reading and mistrustful of wizards."],
+    ["Red sparks","The signal to send up from your wand if you're in trouble in the forest."],
+    ["Forbidden Forest","The ancient woods on the school grounds, out of bounds to students."]
+   ]
+ },
+ { n:16, title:"Through the Trapdoor", addr:"The Third-Floor Corridor", fx:"keys", cast:"Catch the key",
+   recap:[
+    "Exams come in sweltering heat, with Harry's scar prickling constantly. Then Harry realises something: how convenient that a stranger with a dragon's egg turned up just when Hagrid wanted one most. They rush to Hagrid, who admits the hooded stranger asked about his animals, and he told him that Fluffy falls asleep at a bit of music. McGonagall tells them Dumbledore has been called to the Ministry in London by an urgent owl. Snape warns them to keep out of trouble. The Stone will be stolen tonight.",
+    "Neville tries to stop them leaving the common room, and Hermione freezes him with a full Body-Bind. Under the Cloak, they find Fluffy's door open and a harp beside him. Harry plays Hagrid's flute to keep him asleep, and they drop through the trapdoor onto a plant that tightens around them: Devil's Snare. Hermione panics, unable to find wood for a fire, until Ron yells at her to remember she's a witch, and she drives it back with bluebell flames. Next, a room full of flying keys: Harry, the Seeker, catches the old one with a bent wing.",
+    "Then a giant chessboard. Ron plays them across it, and sacrifices himself so Harry can checkmate the king. He's smashed off the board, unconscious. They pass a mountain troll that someone has already knocked out, and reach a table of seven bottles and a riddle in verse, blocked by fire. Hermione solves it, the only one who could: just enough potion for one person to go on, and one to go back. She returns to help Ron and send for Dumbledore. Harry drinks and walks through the black flames alone."
+   ],
+   breakdown:[
+    { h:"Each of them is needed", p:"The obstacles are built to need every member of the trio: Harry's flying, Ron's chess, Hermione's logic and memory. It's the book's argument for friendship turned into a dungeon." },
+    { h:"Neville's stand", p:"Neville stands up to his three friends, which is harder than standing up to enemies. Hermione apologises as she freezes him. The ending repays him." },
+    { h:"Ron's sacrifice", p:"Ron's moment is a chess sacrifice: a calm decision to lose so someone else can win. It's the bravest thing in the book, and he does it at eleven." },
+    { h:"Hermione's choice", p:"She solves the riddle and could go on. She chooses to go back for Ron and leave the glory to Harry. She also tells Harry he's a great wizard, which is quite a thing from her." },
+    { h:"The tour of the teachers", p:"Each room is a teacher's protection: Hagrid's dog, Sprout's plant, Flitwick's keys, McGonagall's chessboard, Quirrell's troll, Snape's logic. The trapdoor is a school report." }
+   ],
+   secrets:[
+    { h:"The flute", p:"Hagrid's Christmas present is the instrument that gets them past Fluffy. Gifts in this book have jobs." },
+    { h:"Someone played the harp", p:"Fluffy is already asleep, with a harp beside him. Someone came through before them and knew exactly what to do. Who learned that from Hagrid?" },
+    { h:"Snape's riddle", p:"The last protection is logic, not magic. Hermione points out that most great wizards haven't an ounce of logic. Snape designed a test of cleverness, not power." },
+    { h:"Petrificus Totalus", p:"The full Body-Bind is Hermione's second piece of rescue magic, after Alohomora. She casts the most important spells of the book." },
+    { h:"The troll", p:"The troll is already knocked out. Quirrell's protection was the one with a troll in it. Remember who announced the troll at Hallowe'en." }
+   ],
+   series:[
+    { h:"Devil's Snare in hospital", p:"In book five a cutting of Devil's Snare, disguised as a Christmas present, strangles Broderick Bode in St Mungo's Hospital." },
+    { h:"Fluffy goes home", p:"Rowling has said that Hagrid released Fluffy back to Greece after this." },
+    { h:"Neville leads", p:"The boy who stood up to his friends leads the resistance at Hogwarts in book seven, and pulls Gryffindor's sword from the Sorting Hat." }
+   ],
+   film:{
+    rows:[
+     ["Hermione drives off the Devil's Snare with bluebell flames, once Ron reminds her she's a witch.", "Hermione relaxes and slips through, then uses a light spell to free Ron."],
+     ["Quirrell's troll lies knocked out in a chamber.", "Cut."],
+     ["Snape's potion riddle: seven bottles, and Hermione's logic.", "Cut. Director Chris Columbus has said he regrets losing Hermione's big moment."],
+     ["Harry plays Hagrid's flute to Fluffy.", "The enchanted harp stops and they have to jump down quickly."]
+    ],
+    notes:[
+     "The life-size chess pieces were practical props, some rigged to explode, built for the giant chess set at Leavesden.",
+     "The flying keys were digital; the broom Harry rides is a prop on a rig."
+    ]
+   },
+   history:[
+    { h:"Orpheus and Cerberus", p:"In Greek myth Orpheus got past Cerberus by playing music until all three heads fell asleep. That's the trick promised back in chapter nine." },
+    { h:"Through the Looking-Glass", p:"Lewis Carroll's Alice crosses a life-size chessboard as a pawn. Rowling's version makes the pieces violent and Ron the master." },
+    { h:"Logic puzzles", p:"Puzzles of truth-telling doors and liars go back to riddles in folk tales and to Victorian logicians like Carroll. Snape's verse riddle is in that tradition, and solvable." }
+   ],
+   words:[
+    ["Petrificus Totalus","The full Body-Bind Curse. The victim goes stiff as a board."],
+    ["Devil's Snare","A plant that strangles those who struggle and shrinks from light and heat."],
+    ["Bluebell flames","Hermione's blue fire, which saves them from the Snare."],
+    ["Flying keys","Hundreds of winged keys. Only one opens the door."],
+    ["Wizard chess","Chess with pieces that move by themselves and smash each other."]
+   ]
+ },
+ { n:17, title:"The Man with Two Faces", addr:"The Last Chamber", fx:"feast", cast:"Award the points",
+   recap:[
+    "It's Quirrell. Snape was never the one. Quirrell jinxed Harry's broom at the match. Snape was muttering a counter-curse, and refereed the next match to protect Harry. Quirrell let the troll in on Hallowe'en. Snape went to the third floor to head him off, which is how Fluffy bit his leg. Quirrell binds Harry with ropes and studies the Mirror of Erised, which stands in the last chamber. He can see himself presenting the Stone to his master, but can't get it out. Then a high voice tells him to use the boy.",
+    "Harry looks in the mirror and sees his reflection put a blood-red stone into its pocket, and feels it drop into his own. He lies. The voice knows. Quirrell unwinds his turban, and on the back of his head is a second face, chalk-white, with red eyes and slits for nostrils: Voldemort, sharing Quirrell's body. He offers Harry his parents back, if Harry gives him the Stone. Harry refuses. When Quirrell seizes him, Quirrell's hands blister and burn at the touch of Harry's skin. Harry grabs his face and holds on through the agony of his scar until he blacks out.",
+    "He wakes in the hospital wing. Dumbledore explains: the Stone has been destroyed, and the Flamels will die. Lily died to save Harry, and love that powerful leaves its mark; Quirrell, full of hatred and sharing his soul with Voldemort, couldn't bear to touch it. Dumbledore sent the Cloak. Snape hates Harry because James once saved Snape's life. The mirror would only give the Stone to someone who wanted to find it, not use it. Dumbledore eats an earwax-flavoured bean. Hagrid gives Harry an album of photographs of his parents. At the end-of-year feast, Slytherin has won the House Cup, until Dumbledore adds last-minute points: fifty to Ron for chess, fifty to Hermione for logic under fire, sixty to Harry for nerve and outstanding courage, and ten to Neville, for standing up to his friends. Gryffindor wins by ten. Harry goes home for the summer, knowing something the Dursleys don't: he isn't allowed to use magic at home."
+   ],
+   breakdown:[
+    { h:"The fair-play twist", p:"The book hid its villain in plain sight: a stammer, a turban, a fainting fit and a garlic smell. Every clue was given. It's a classic detective-story trick, played with a red herring called Snape." },
+    { h:"Two faces", p:"The pitiable man and the monster are the same person, literally back to back. The book's final idea about evil is that it doesn't look like Snape. It looks like someone you feel sorry for." },
+    { h:"Love as magic", p:"The deepest protection in the book isn't a spell; it's a mother's sacrifice, carried in the skin. Everything in the series follows from that idea." },
+    { h:"Wanting the right thing", p:"The mirror gives the Stone only to someone who wants to find it and not use it. The book ends by rewarding the right kind of desire." },
+    { h:"Points for courage", p:"Dumbledore's last ten points go to Neville, for standing up to his friends. The feast tells you what the book values: not just bravery against enemies, but integrity among friends." }
+   ],
+   secrets:[
+    { h:"Every clue was Quirrell", p:"The stammer, the garlic, the turban that smelled odd, the fainting at the troll alarm, the burning scar when Harry looked past the turban at the feast, and the overheard surrender. Go back and count them." },
+    { h:"Snape was saving him", p:"The counter-curse, the refereeing, the bitten leg: every suspicious thing Snape did was protection." },
+    { h:"The hooded stranger", p:"The man who gave Hagrid the dragon's egg and learned how to get past Fluffy was Quirrell." },
+    { h:"The Cloak's handwriting", p:"Dumbledore sent the Cloak, and left it on Harry's bed after the forest, with a note meant for exactly this night." },
+    { h:"Ten points", p:"Gryffindor wins by exactly the points Dumbledore gave Neville. The book's final margin is the courage of its most overlooked character." }
+   ],
+   series:[
+    { h:"James saved Snape", p:"Book three reveals the rest: Sirius tricked Snape into following Lupin, a werewolf, and James pulled him back. It was a cruel prank, then a rescue." },
+    { h:"The protection is broken", p:"In book four, Voldemort uses Harry's blood to rebuild his body, taking Lily's protection into himself. In book seven Dumbledore explains that this is part of why Harry survives." },
+    { h:"Why Voldemort wanted Harry", p:"Dumbledore won't say. Book five reveals the prophecy: a boy born at the end of July who would have the power to defeat the Dark Lord." },
+    { h:"Harry's sacrifice", p:"In book seven Harry walks to his death to protect everyone at Hogwarts, repeating his mother's sacrifice. It protects them the way hers protected him." },
+    { h:"Voldemort returns", p:"Without Quirrell, Voldemort is a shade again. He comes back in body at the end of book four." }
+   ],
+   film:{
+    rows:[
+     ["Quirrell's hands blister at Harry's touch, and Harry passes out holding on.", "Quirrell crumbles to dust when Harry grabs his face."],
+     ["Hagrid gives Harry the photo album in the hospital wing.", "Hagrid gives it to him at the end, as everyone leaves."],
+     ["Dumbledore explains: the Stone, Lily's protection, Snape and James, and eats an earwax bean.", "Kept, including the earwax bean."],
+     ["The final feast: fifty, fifty, sixty, ten.", "Kept, and Neville's ten points are the winning margin on screen too."]
+    ],
+    notes:[
+     "Quirrell was played by Ian Hart, who also voiced the face on the back of his head. Richard Bremmer played Voldemort's body in the Godric's Hollow flashback.",
+     "The House Points Counters, the giant hourglasses in the Great Hall, were filled with tens of thousands of glass beads."
+    ]
+   },
+   history:[
+    { h:"Janus", p:"Janus, the Roman god of doorways, has two faces, looking forward and back. Quirrell is the book's last doorway, and its most literal two-faced man." },
+    { h:"The red herring", p:"Classic detective fiction, from Agatha Christie onwards, plants an obvious suspect to hide a sympathetic one. Rowling, who later wrote crime novels as Robert Galbraith, built book one as a whodunnit." },
+    { h:"Speech day", p:"The House Cup is a magical version of the English school prize-giving and its last-minute house points, with the headmaster shamelessly changing the result." },
+    { h:"Five hundred copies", p:"Bloomsbury's first printing, on 26 June 1997, was 500 hardbacks, most of them sent to libraries. They are now among the most valuable modern books in the world." }
+   ],
+   words:[
+    ["The man with two faces","Quirrell, with Voldemort on the back of his head."],
+    ["Old magic","Lily's protection: love that leaves a mark on the skin."],
+    ["House Cup","Awarded at the end-of-year feast to the house with the most points. Gryffindor, by ten."],
+    ["Earwax bean","Dumbledore's unlucky Bertie Bott's bean in the last chapter."],
+    ["Underage magic","The rule the Dursleys don't know about: Harry isn't allowed to use magic at home."]
+   ]
+ }
+]);
+PROMPTS_DEEP = PROMPTS_DEEP.concat([
+ { unlock:11, q:"Snape stares, mutters and gets set on fire. Quirrell gets knocked over. Did you suspect Quirrell at this point, and if not, how did the book stop you?",
+   a:"It gives Snape every visual cue of a villain, and gives Quirrell only comedy: a stammer, a turban, a faint, a fall. Readers are trained to read nastiness as guilt and nervousness as innocence. The match is the fairest clue in the book, since only one teacher had his concentration broken and Harry's broom stopped then, but it's played as slapstick." },
+ { unlock:13, q:"The Stone could give endless life. Dumbledore and Flamel decide to destroy it. Why does the book treat that as wisdom rather than loss?",
+   a:"Because the alternative is Voldemort: someone so afraid of death he'll drink unicorn blood and share a body to avoid it. Flamel, after six centuries, chooses to stop. The book's quiet argument is that a well-lived life can end; refusing to die at any cost is the real monstrosity." },
+ { unlock:14, q:"Hagrid causes almost every problem in the book through good-hearted carelessness. Is he a good friend to Harry?",
+   a:"He's the first adult to love Harry, and he's careless with every secret he's given. Both are true. The book lets you hold him responsible and keep loving him, which is how most people treat their most generous and least careful friends." },
+ { unlock:15, q:"Bane says the centaurs must not interfere with what the stars foretell; Firenze rescues Harry anyway. Who's right?",
+   a:"The book clearly sides with Firenze, but it doesn't make Bane a fool. If the future is written, interfering is pointless or arrogant. Firenze's answer is that knowing what's coming doesn't excuse you from acting. It's the Sorting Hat's question again: fate versus choice." },
+ { unlock:16, q:"Neville gets ten points for standing up to his friends. Why does Dumbledore treat that as harder than facing enemies?",
+   a:"Because it risks the one thing Neville has just started to have: belonging. Facing an enemy makes you a hero to your friends. Facing your friends makes you, for a while, alone. Neville does it anyway, and the book makes that the winning margin." }
+]);
+
 /* ===================== MAGIC: particles, wand trail, chapter spells ===================== */
 var REDUCED = !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
 var fxc = document.getElementById("fx"), fx = fxc.getContext("2d"), FW = 0, FH = 0, FD = 1;
@@ -1357,7 +1738,7 @@ var SPELLS = {
 var OPENED_KEY = "cr_hp1_seals";
 function getOpened(){ try { return JSON.parse(localStorage.getItem(OPENED_KEY) || "[]"); } catch(e){ return []; } }
 function addOpened(n){ var o = getOpened(); if (o.indexOf(n) < 0){ o.push(n); try { localStorage.setItem(OPENED_KEY, JSON.stringify(o)); } catch(e){} } }
-var WORDS = ["One","Two","Three","Four","Five","Six","Seven","Eight","Nine","Ten"];
+var WORDS = ["One","Two","Three","Four","Five","Six","Seven","Eight","Nine","Ten","Eleven","Twelve","Thirteen","Fourteen","Fifteen","Sixteen","Seventeen"];
 var STAGES = {
   lamps: function(){
     var h = '<svg viewBox="0 0 600 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true">' +
@@ -1408,7 +1789,7 @@ function renderDeep(){
   var opened = getOpened();
   envsEl.innerHTML = "";
   DEEP.forEach(function(D){
-    if (D.n === 1 || D.n === 5){ var pt = document.createElement("div"); pt.className = "part"; pt.textContent = D.n === 1 ? "Part one · Privet Drive" : "Part two · Hogwarts"; envsEl.appendChild(pt); }
+    if (D.n === 1 || D.n === 5 || D.n === 11){ var pt = document.createElement("div"); pt.className = "part"; pt.textContent = { 1:"Part one · Privet Drive", 5:"Part two · Hogwarts", 11:"Part three · The Stone" }[D.n]; envsEl.appendChild(pt); }
     var b = document.createElement("button"); b.type = "button"; b.className = "env"; b.setAttribute("data-n", D.n);
     var locked = D.n > upto;
     b.innerHTML = '<span class="paper"></span><span class="flap"></span>' +
@@ -1705,6 +2086,184 @@ SPELLS.troll = function(stage, done){
     if (T > 3.4 && !this.b){ this.b = 1; knock(); greenFlash(.3); var r = stage.getBoundingClientRect(); burst(r.left + r.width * .72, r.top + r.height * .45, 60, { speed:150, g:80, life:1, pal:"gold" }); stage.querySelector(".trollg").animate([{ transform:"none" }, { transform:"translate(30px,40px) rotate(8deg)" }], { duration:600, fill:"forwards", easing:"ease-in" }); }
     if (T > 5){ stage.querySelector(".trollg").getAnimations().forEach(function(a){ a.cancel(); }); done && done(); return false; }
   });
+};
+
+
+/* ===================== MAGIC: chapters 11–17 ===================== */
+PAL.silver = ["#FFFFFF","#E4ECF8","#C8D4E8"]; PAL.blueflame = ["#E0F0FF","#7EC8FF","#3A8AFF"];
+function svgPt(svg, node, x, y){ var p = svg.createSVGPoint(); p.x = x || 0; p.y = y || 0; return p.matrixTransform(node.getScreenCTM()); }
+
+STAGES.quidditch = function(){
+  return '<svg viewBox="0 0 600 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true">' +
+    '<path d="M0,160 Q300,146 600,160 V170 H0 Z" fill="#2E5A2A"/>' +
+    [40,90,510,560].map(function(x, i){ return '<path d="M' + (x - 14) + ',170 L' + (x - 10) + ',' + (110 + i % 2 * 8) + ' L' + (x + 10) + ',' + (110 + i % 2 * 8) + ' L' + (x + 14) + ',170 Z" fill="' + (i < 2 ? '#7A2A2A' : '#1E4A30') + '"/><path d="M' + (x - 10) + ',' + (110 + i % 2 * 8) + ' l10,-12 l10,12 z" fill="#C8A060"/>'; }).join("") +
+    [[150,60],[300,46],[450,60]].map(function(p){ return '<path d="M' + p[0] + ',170 V' + (p[1] + 18) + '" stroke="#C8A060" stroke-width="2"/><circle cx="' + p[0] + '" cy="' + p[1] + '" r="16" fill="none" stroke="#E8C070" stroke-width="3"/>'; }).join("") +
+    '<g class="snitch"><circle r="4" fill="#FFD040"/><path class="wl" d="M-3,-1 q-9,-8 -14,-2 q6,3 14,3z" fill="#E8ECF2"/><path class="wr" d="M3,-1 q9,-8 14,-2 q-6,3 -14,3z" fill="#E8ECF2"/></g>' +
+    '<g class="rider"><path d="M-30,0 L22,-2" stroke="#8A5A2A" stroke-width="3" stroke-linecap="round"/><path d="M-30,0 l-12,-6 l2,6 l-2,6 z" fill="#C8A060"/><circle cx="4" cy="-14" r="5" fill="#1A1A22"/><path d="M0,-10 L8,-2 L-6,-2 Z" fill="#8A1A1A"/></g>' +
+    '<g class="stand"><rect x="250" y="118" width="100" height="40" fill="#3A2A20"/><circle cx="276" cy="112" r="5" fill="#1A1A22"/><path d="M270,118 h12 v12 h-12z" fill="#111"/></g>' +
+    '</svg>';
+};
+SPELLS.quidditch = function(stage, done){
+  var sn = stage.querySelector(".snitch"), rd = stage.querySelector(".rider"), svg = stage.querySelector("svg"), wl = sn.querySelector(".wl"), wr = sn.querySelector(".wr");
+  if (REDUCED){ sn.setAttribute("transform", "translate(300,40)"); rd.setAttribute("transform", "translate(260,70)"); done && done(); return; }
+  var fire = false;
+  hook(function(T){
+    var flap = Math.sin(T * 60) > 0 ? 1 : .3; wl.setAttribute("transform", "scale(1," + flap + ")"); wr.setAttribute("transform", "scale(1," + flap + ")");
+    var sx = 300 + Math.sin(T * 2.3) * 200 + Math.sin(T * 7.1) * 30, sy = 60 + Math.sin(T * 3.7) * 34 + Math.cos(T * 5.3) * 10;
+    var rx, ry, rot = 0;
+    if (T < 1.6){ rx = -60 + T * 160; ry = 90 + Math.sin(T * 24) * 10 * Math.min(1, T); rot = Math.sin(T * 20) * 22; }
+    else { var k = Math.min(1, (T - 1.6) / 2.2); rx = 196 + (sx - 196) * k; ry = 90 + (sy - 90) * k; rot = (sy - ry) * .3; }
+    if (T > 1.2 && !fire){ fire = true; var q = svgPt(svg, stage.querySelector(".stand"), 30, 0); burst(q.x, q.y, 40, { angle:-Math.PI / 2, spread:1.2, speed:90, g:-30, life:1.1, size:2.2, pal:"blueflame" }); }
+    if (T > 3.8){ sx = rx + 22; sy = ry - 10; }
+    sn.setAttribute("transform", "translate(" + sx.toFixed(1) + "," + sy.toFixed(1) + ")");
+    rd.setAttribute("transform", "translate(" + rx.toFixed(1) + "," + ry.toFixed(1) + ") rotate(" + rot.toFixed(1) + ")");
+    var p = svgPt(svg, sn); if (Math.random() < .6) spark(p.x, p.y, { speed:16, g:0, life:.5, size:1.1 });
+    if (T > 3.8 && !this.c){ this.c = 1; burst(p.x, p.y, 60, { speed:150, life:1, size:1.8 }); }
+    if (T > 4.8){ done && done(); return false; }
+  });
+};
+
+STAGES.mirror = function(){
+  return '<div class="mroom"></div><svg viewBox="0 0 600 170" preserveAspectRatio="xMidYMid meet" aria-hidden="true">' +
+    '<defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBE2C0"/><stop offset=".5" stop-color="#C98A4B"/><stop offset="1" stop-color="#6A4020"/></linearGradient>' +
+    '<radialGradient id="glass" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#2A3A5A"/><stop offset="1" stop-color="#0A1020"/></radialGradient><clipPath id="mc"><path d="M250,150 V54 Q300,10 350,54 V150 Z"/></clipPath></defs>' +
+    '<path d="M238,160 V52 Q300,-2 362,52 V160 Z" fill="url(#mg)"/><path d="M250,150 V54 Q300,10 350,54 V150 Z" fill="url(#glass)"/>' +
+    '<g clip-path="url(#mc)" class="fam">' +
+      [[272,1,.9],[288,0,1],[312,0,1],[328,1,.9],[262,2,.75],[338,2,.75],[300,3,.6]].map(function(f, i){ var s = f[2]; return '<g class="ghost" style="--i:' + i + '" transform="translate(' + f[0] + ',' + (150 - f[1] * 4) + ') scale(' + s + ')"><circle cx="0" cy="-58" r="9" fill="#E8D8C0"/><path d="M-13,0 V-36 Q0,-50 13,-36 V0 Z" fill="' + ['#3A4A80','#7A2A2A','#2A5A40','#5A3A70','#4A4A4A','#6A5030','#304060'][i] + '"/></g>'; }).join("") +
+      '<g class="me" transform="translate(300,152)"><circle cx="0" cy="-48" r="8" fill="#E8D0B0"/><path d="M-6,-55 q6,-8 12,0 q-2,-3 -6,-2z" fill="#111"/><circle cx="-3" cy="-48" r="2.4" fill="none" stroke="#222"/><circle cx="3" cy="-48" r="2.4" fill="none" stroke="#222"/><path d="M-11,0 V-30 Q0,-42 11,-30 V0 Z" fill="#111"/></g>' +
+    '</g>' +
+    '<text x="300" y="166" text-anchor="middle" font-size="8" fill="#F2D6A8" letter-spacing="5" font-family="serif">&#183; E R I S E D &#183;</text>' +
+    '</svg>';
+};
+SPELLS.mirror = function(stage, done){
+  var gh = [].slice.call(stage.querySelectorAll(".ghost"));
+  gh.forEach(function(g){ g.style.opacity = 0; });
+  gh.forEach(function(g, i){ setTimeout(function(){ g.style.transition = "opacity 1.4s"; g.style.opacity = .92; }, REDUCED ? 0 : 500 + i * 380); });
+  if (!REDUCED) hook(function(T){
+    var r = stage.getBoundingClientRect(), cx = r.left + r.width / 2;
+    if (Math.random() < .35) spark(cx + (Math.random() - .5) * r.width * .16, r.top + r.height * (.3 + Math.random() * .6), { speed:10, g:-12, life:1.2, size:1.3, pal:"silver" });
+    if (T > 5){ done && done(); return false; }
+  }); else done && done();
+};
+
+STAGES.alchemy = function(){
+  return '<svg viewBox="0 0 600 170" preserveAspectRatio="xMidYMid meet" aria-hidden="true">' +
+    '<g class="circ" fill="none" stroke="#E8B98A" stroke-width="1.6">' +
+    '<circle cx="300" cy="85" r="70" pathLength="1"/><rect x="252" y="37" width="96" height="96" pathLength="1"/><path d="M300,37 L348,121 L252,121 Z" pathLength="1"/><circle cx="300" cy="94" r="27" pathLength="1"/>' +
+    '<path d="M300,10 V160 M225,85 H375" pathLength="1" stroke-width=".8" opacity=".6"/></g>' +
+    '<g font-family="serif" font-size="13" fill="#E8B98A" class="glyphs" opacity="0"><text x="300" y="8" text-anchor="middle">&#9737;</text><text x="216" y="89" text-anchor="middle">&#9790;</text><text x="384" y="89" text-anchor="middle">&#9791;</text><text x="300" y="170" text-anchor="middle">&#9796;</text></g>' +
+    '<g class="stone" opacity="0"><path d="M300,80 l10,8 l-4,14 h-12 l-4,-14 z" fill="#E8343A"/><path d="M300,80 l10,8 l-10,3 l-10,-3z" fill="#FF8A80"/></g>' +
+    '</svg>';
+};
+SPELLS.alchemy = function(stage, done){
+  var parts = [].slice.call(stage.querySelectorAll(".circ > *")), st = stage.querySelector(".stone"), gl = stage.querySelector(".glyphs");
+  parts.forEach(function(p){ p.style.strokeDasharray = 1; p.style.strokeDashoffset = 1; p.style.transition = "none"; });
+  st.style.opacity = 0; gl.style.opacity = 0; void stage.offsetWidth;
+  parts.forEach(function(p, i){ p.style.transition = "stroke-dashoffset " + (REDUCED ? 0 : 1.1) + "s ease " + (REDUCED ? 0 : i * .45) + "s"; p.style.strokeDashoffset = 0; });
+  setTimeout(function(){ gl.style.transition = "opacity 1s"; gl.style.opacity = 1; }, REDUCED ? 0 : 2400);
+  setTimeout(function(){ st.style.transition = "opacity .5s"; st.style.opacity = 1; burstAt(st, 70, { speed:130, life:1.2, size:1.8 }); burstAt(st, 30, { speed:70, life:1, pal:"red" }); }, REDUCED ? 0 : 3100);
+  setTimeout(function(){ done && done(); }, REDUCED ? 0 : 4200);
+};
+
+STAGES.dragon = function(){
+  return '<div class="hut-in"></div><svg viewBox="0 0 600 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true">' +
+    '<path d="M220,170 V110 Q300,70 380,110 V170 Z" fill="#3A2A20"/><path d="M240,170 V122 Q300,92 360,122 V170 Z" fill="#120A06"/>' +
+    '<ellipse class="fireg" cx="300" cy="160" rx="54" ry="10" fill="#FF8A3A" opacity=".8"/>' +
+    '<g class="egg"><ellipse cx="300" cy="134" rx="17" ry="22" fill="#4A3A2A"/><ellipse cx="294" cy="128" rx="5" ry="8" fill="#6A5A40" opacity=".6"/><path class="crack" d="M286,130 l6,-4 l4,6 l6,-6 l5,5 l5,-3" stroke="#FFD08A" stroke-width="1.6" fill="none" opacity="0"/></g>' +
+    '<g class="baby" opacity="0"><path d="M300,150 q-18,-6 -14,-26 q2,-12 14,-14 q10,0 12,8 l10,-2 l-6,8 q4,14 -4,22 q12,4 18,-6 q-2,16 -16,12 z" fill="#1A1A1A"/><path d="M296,118 l-10,-10 l14,4 z M300,124 l-22,-12 l2,14 z" fill="#2A2A2A"/><circle cx="306" cy="116" r="1.8" fill="#FFB040"/></g>' +
+    '</svg>';
+};
+SPELLS.dragon = function(stage, done){
+  var egg = stage.querySelector(".egg"), crack = stage.querySelector(".crack"), baby = stage.querySelector(".baby"), svg = stage.querySelector("svg");
+  egg.style.opacity = 1; baby.setAttribute("opacity", 0); crack.setAttribute("opacity", 0);
+  if (REDUCED){ egg.style.opacity = 0; baby.setAttribute("opacity", 1); done && done(); return; }
+  hook(function(T){
+    var w = T < 2.4 ? Math.sin(T * (8 + T * 6)) * Math.min(10, T * 5) : 0;
+    egg.setAttribute("transform", "rotate(" + w.toFixed(1) + " 300 156)");
+    if (Math.random() < .5){ var f = svgPt(svg, stage.querySelector(".fireg")); spark(f.x + (Math.random() - .5) * 60, f.y, { angle:-Math.PI / 2, spread:.6, speed:50, g:-20, life:.7, size:1.6, pal:"ember" }); }
+    if (T > 1.3) crack.setAttribute("opacity", Math.min(1, (T - 1.3) * 2).toFixed(2));
+    if (T > 2.4 && !this.h){ this.h = 1; egg.style.transition = "opacity .2s"; egg.style.opacity = 0; baby.setAttribute("opacity", 1); var p = svgPt(svg, baby, 300, 130); burst(p.x, p.y, 40, { speed:100, life:.8, pal:"ember" }); knock(); }
+    if (T > 3.3 && !this.s){ this.s = 1; var m = svgPt(svg, baby, 322, 112); burst(m.x, m.y, 36, { angle:-.2, spread:.6, speed:240, g:30, life:.7, size:2, pal:"ember" }); }
+    if (T > 4.4){ done && done(); return false; }
+  });
+};
+
+STAGES.forest = function(){
+  var t = ''; for (var i = 0; i < 11; i++){ var x = i * 58 + (i % 2) * 12, h = 90 + (i * 31) % 50; t += '<path d="M' + x + ',170 L' + (x + 4) + ',' + (170 - h) + ' L' + (x + 10) + ',170 Z M' + (x + 6) + ',' + (170 - h + 20) + ' l-24,-16 M' + (x + 6) + ',' + (170 - h + 34) + ' l22,-20" stroke="#0A120C" stroke-width="4" fill="#0A120C"/>'; }
+  return '<svg viewBox="0 0 600 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true">' +
+    '<circle cx="520" cy="26" r="3" fill="#FF7A5A"/><circle cx="520" cy="26" r="9" fill="#FF7A5A" opacity=".2"/>' + t +
+    '<path class="trail" d="M40,158 Q160,150 240,156 T380,152" stroke="#E4ECF8" stroke-width="2.4" stroke-dasharray="2 7" fill="none" opacity="0"/>' +
+    '<g class="hood" opacity="0"><path d="M0,0 C-6,-30 -4,-56 8,-64 C20,-58 22,-30 18,0 Z" fill="#050505"/><path d="M4,-52 q4,-2 8,0" stroke="#1A1A1A"/></g>' +
+    '<g class="cent" opacity="0"><path d="M0,0 v-26 h-34 v26 M-30,-26 q-20,-8 -24,10 M-34,-12 h-6 M0,-26 v-24" stroke="#C8B088" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M-36,-30 h40 v8 h-40z" fill="#C8B088"/><circle cx="2" cy="-56" r="6" fill="#E8D8B0"/><path d="M-4,-60 q6,-8 14,0" stroke="#F2E8C8" stroke-width="3" fill="none"/></g>' +
+    '</svg>';
+};
+SPELLS.forest = function(stage, done){
+  var trail = stage.querySelector(".trail"), hood = stage.querySelector(".hood"), cent = stage.querySelector(".cent"), svg = stage.querySelector("svg");
+  trail.setAttribute("opacity", 0); hood.setAttribute("opacity", 0); cent.setAttribute("opacity", 0);
+  if (REDUCED){ trail.setAttribute("opacity", 1); cent.setAttribute("opacity", 1); cent.setAttribute("transform", "translate(330,160)"); done && done(); return; }
+  hook(function(T){
+    trail.setAttribute("opacity", Math.min(1, T).toFixed(2));
+    if (Math.random() < .4){ var len = trail.getTotalLength(), q = trail.getPointAtLength(Math.random() * len), m = trail.getScreenCTM(); var pp = svg.createSVGPoint(); pp.x = q.x; pp.y = q.y; pp = pp.matrixTransform(m); spark(pp.x, pp.y, { speed:8, g:-6, life:.9, size:1.2, pal:"silver" }); }
+    var hx = T < 1.2 ? 460 : T < 2.6 ? 460 - (T - 1.2) * 70 : 362 + (T - 2.6) * 220;
+    hood.setAttribute("opacity", T < 1.2 ? 0 : T < 1.8 ? ((T - 1.2) / .6).toFixed(2) : T > 3.2 ? Math.max(0, 1 - (T - 3.2) * 2).toFixed(2) : 1);
+    hood.setAttribute("transform", "translate(" + hx.toFixed(1) + ",160)");
+    if (T > 2.2 && !this.g){ this.g = 1; greenFlash(.25); }
+    if (T > 2.5){ var cx = Math.min(330, -60 + (T - 2.5) * 900); cent.setAttribute("opacity", 1); cent.setAttribute("transform", "translate(" + cx.toFixed(1) + "," + (160 - Math.abs(Math.sin((T - 2.5) * 6)) * (cx < 330 ? 22 : 0)).toFixed(1) + ")"); if (cx >= 330 && !this.k){ this.k = 1; bump(stage, 2); var r = svgPt(svg, cent, -20, -20); burst(r.x, r.y, 40, { speed:120, life:.9, pal:"silver" }); } }
+    if (T > 5){ done && done(); return false; }
+  });
+};
+
+STAGES.keys = function(){
+  return '<svg viewBox="0 0 600 170" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="170" fill="#1A1628"/>' +
+    '<path d="M300,0 V170" stroke="#2A2440" stroke-width="80" opacity=".4"/><rect x="560" y="70" width="26" height="60" fill="#3A2A20" stroke="#6A4A30"/><circle cx="566" cy="100" r="2.4" fill="#C8A060"/>' +
+    '</svg>';
+};
+SPELLS.keys = function(stage, done){
+  if (REDUCED){ done && done(); return; }
+  var K = [], gold = null, r0 = stage.getBoundingClientRect();
+  for (var i = 0; i < 46; i++) K.push({ x:Math.random(), y:Math.random() * .8 + .05, vx:(Math.random() - .5) * .5, vy:(Math.random() - .5) * .4, p:Math.random() * 6, old:i === 0 });
+  hook(function(T, dt){
+    var r = stage.getBoundingClientRect();
+    if (r.bottom < 0 || r.top > FH) return T < 6;
+    fx.save(); fx.beginPath(); fx.rect(r.left, r.top, r.width, r.height); fx.clip();
+    K.forEach(function(k){
+      if (k.old && T > 2.4){ var tx = .94, ty = .55, u = Math.min(1, (T - 2.4) / 1.2); k.x += (tx - k.x) * u * .12; k.y += (ty - k.y) * u * .12; }
+      else { k.vx += (Math.random() - .5) * dt * 2; k.vy += (Math.random() - .5) * dt * 2; k.vx *= .98; k.vy *= .98; k.x += k.vx * dt; k.y += k.vy * dt; if (k.x < 0 || k.x > 1) k.vx *= -1; if (k.y < .02 || k.y > .95) k.vy *= -1; k.x = Math.max(0, Math.min(1, k.x)); k.y = Math.max(.02, Math.min(.95, k.y)); }
+      k.p += dt * 30;
+      var x = r.left + k.x * r.width, y = r.top + k.y * r.height, w = Math.sin(k.p) * (k.old ? 3 : 5);
+      fx.save(); fx.translate(x, y); fx.rotate(k.vx * .6);
+      fx.fillStyle = k.old ? "#7EA2E8" : "rgba(240,240,255,.85)"; fx.beginPath(); fx.ellipse(-2, -3, 5, 2 + w * .4, -.6, 0, 6.28); fx.ellipse(2, -3, 5, 2 + w * .4, .6, 0, 6.28); fx.fill();
+      fx.strokeStyle = k.old ? "#C8A060" : "#D8C07A"; fx.lineWidth = k.old ? 2.2 : 1.6; fx.beginPath(); fx.arc(-6, 0, k.old ? 3.4 : 2.6, 0, 6.28); fx.moveTo(-3, 0); fx.lineTo(8, 0); fx.moveTo(6, 0); fx.lineTo(6, 3); fx.moveTo(3, 0); fx.lineTo(3, 2.5); fx.stroke();
+      if (k.old && T > 1.2){ fx.globalCompositeOperation = "lighter"; fx.fillStyle = "rgba(126,162,232,.35)"; fx.beginPath(); fx.arc(0, 0, 12, 0, 6.28); fx.fill(); fx.globalCompositeOperation = "source-over"; }
+      fx.restore();
+    });
+    fx.restore();
+    if (T > 3.7 && !this.c){ this.c = 1; var o = K[0]; burst(r.left + o.x * r.width, r.top + o.y * r.height, 50, { speed:120, life:.9 }); }
+    if (T > 4.6){ done && done(); return false; }
+  });
+};
+
+STAGES.feast = function(){
+  var h = '<div class="ceiling"></div><div class="banners">';
+  for (var i = 0; i < 5; i++) h += '<span class="ban" style="--d:' + (i * .12) + 's"></span>';
+  h += '</div><div class="hglass"><i class="g"></i><i class="r"></i></div><div class="tables"><span></span><span></span><span></span><span></span></div>';
+  return h;
+};
+SPELLS.feast = function(stage, done){
+  var bans = [].slice.call(stage.querySelectorAll(".ban")), hg = stage.querySelector(".hglass");
+  stage.classList.remove("won"); stage.classList.add("starry");
+  if (REDUCED){ stage.classList.add("won"); done && done(); return; }
+  greenFlash(.35);
+  [50, 50, 60, 10].forEach(function(pts, i){
+    setTimeout(function(){ hg.style.setProperty("--r", [36, 58, 86, 100][i] + "%"); var r = hg.querySelector(".r").getBoundingClientRect(); burst(r.left + r.width / 2, r.top, 18 + pts / 3, { angle:-Math.PI / 2, spread:1.4, speed:90, life:.9, pal:i === 3 ? "gold" : "ember" }); }, 800 + i * 700);
+  });
+  setTimeout(function(){
+    stage.classList.add("won");
+    bans.forEach(function(b){ burstAt(b, 16, { speed:80, life:.9, pal:"gold" }); });
+    var r = stage.getBoundingClientRect();
+    [0, 350, 700].forEach(function(d, j){ setTimeout(function(){ burst(r.left + r.width * (.25 + j * .25), r.top + r.height * .3, 60, { speed:170, g:60, life:1.3, size:1.8, pal:j === 1 ? "gold" : "ember" }); }, d); });
+  }, 3800);
+  setTimeout(function(){ done && done(); }, 5400);
 };
 
 PROMPTS = PROMPTS.concat(PROMPTS_DEEP).sort(function(a, b){ return a.unlock - b.unlock; });
