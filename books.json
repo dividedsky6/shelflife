@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T01:45:30Z",
+ "generated": "2026-12-23T13:42:26Z",
  "count": 208,
  "checks": {
   "audible": true,
@@ -2336,9 +2336,14 @@
    "year": 2021,
    "added": "2026-06-08",
    "on": [
-    "goodreads"
+    "goodreads",
+    "spotify"
    ],
-   "audio": false,
+   "audio": true,
+   "spotify": {
+    "url": "https://open.spotify.com/show/2lk0hIR8Dncggt9yGVfuV8",
+    "saved": true
+   },
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1703943861l/57522883.jpg",
    "sections": [
     "Mystery & Crime",
@@ -2349,9 +2354,6 @@
     "mins": 630,
     "narrator": "Edoardo Ballerini",
     "url": "https://www.audible.com/pd/B0B1LK5HZS"
-   },
-   "spotify": {
-    "url": "https://open.spotify.com/show/2lk0hIR8Dncggt9yGVfuV8"
    }
   },
   {
@@ -2638,9 +2640,14 @@
    "year": 2008,
    "added": "2026-07-02",
    "on": [
-    "goodreads"
+    "goodreads",
+    "spotify"
    ],
-   "audio": false,
+   "audio": true,
+   "spotify": {
+    "url": "https://open.spotify.com/show/08lC5HlPr3x3tmhPK3a2Je",
+    "saved": true
+   },
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1392015757l/1971304.jpg",
    "sections": [
     "Fiction"
@@ -2650,9 +2657,6 @@
     "mins": 508,
     "narrator": "Ron Perlman",
     "url": "https://www.audible.com/pd/B002V8KN0G"
-   },
-   "spotify": {
-    "url": "https://open.spotify.com/show/08lC5HlPr3x3tmhPK3a2Je"
    }
   },
   {
@@ -3646,20 +3650,24 @@
    "year": null,
    "added": "2026-12-22",
    "on": [
-    "goodreads"
+    "goodreads",
+    "spotify"
    ],
-   "audio": false,
+   "audio": true,
+   "spotify": {
+    "url": "https://open.spotify.com/show/3xcatOOwoMuNN9neUlKzBK",
+    "saved": true
+   },
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1761796486l/231126957.jpg",
    "sections": [
-    "Miscellany"
+    "History & Politics",
+    "Art & Ideas"
    ],
+   "jacket": "Barbara Kruger once defined art as \"the ability to show and tell, through a kind of eloquent shorthand, how it feels to be alive.\" Testing that claim, How It Feels to Be Alive braids criticism with personal narrative to consider art's…",
    "audible": {
     "mins": 475,
     "narrator": "Megan O'Grady",
     "url": "https://www.audible.com/pd/B0GP89BWLV"
-   },
-   "spotify": {
-    "url": "https://open.spotify.com/show/3xcatOOwoMuNN9neUlKzBK"
    }
   },
   {
