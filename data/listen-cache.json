@@ -138,7 +138,7 @@
  },
  "balkans": {
   "audible": null,
-  "checked": "2026-12-10T04:46:34Z",
+  "checked": "2026-12-24T19:15:52Z",
   "spotify": null
  },
  "beware-of-pity": {
@@ -163,7 +163,7 @@
    "narrator": "Craig Wasson",
    "url": "https://www.audible.com/pd/B0F8R5LN5K"
   },
-  "checked": "2026-12-10T04:46:19Z",
+  "checked": "2026-12-24T19:15:38Z",
   "spotify": {
    "url": "https://open.spotify.com/show/4iWG8A9wMfZF46WvSGbGy7"
   }
@@ -196,7 +196,7 @@
    "narrator": "Daniel Passer",
    "url": "https://www.audible.com/pd/B002V9ZAUI"
   },
-  "checked": "2026-12-10T04:46:20Z",
+  "checked": "2026-12-24T19:15:39Z",
   "spotify": {
    "url": "https://open.spotify.com/show/0TwamNWHCJFaaUSDnFZpum"
   }
@@ -223,7 +223,7 @@
    "narrator": "Nicole Krauss",
    "url": "https://www.audible.com/pd/B0FKHP3Y9X"
   },
-  "checked": "2026-12-10T04:46:08Z",
+  "checked": "2026-12-24T19:15:27Z",
   "spotify": {
    "url": "https://open.spotify.com/show/3gsYt4h4riyXngH6x0cp1d"
   }
@@ -252,7 +252,7 @@
   "audible": {
    "url": "https://www.audible.com/pd/B0HKPY9W2T"
   },
-  "checked": "2026-12-10T04:46:30Z",
+  "checked": "2026-12-24T19:15:48Z",
   "spotify": null
  },
  "checkpoint-charlie": {
@@ -327,7 +327,7 @@
    "narrator": "Gerard Doyle",
    "url": "https://www.audible.com/pd/B006VY36EQ"
   },
-  "checked": "2026-12-10T04:46:24Z",
+  "checked": "2026-12-24T19:15:42Z",
   "spotify": {
    "url": "https://open.spotify.com/show/3lVcxzcgBYXOBnwwn72iMZ"
   }
@@ -385,6 +385,17 @@
    "url": "https://open.spotify.com/show/10YbE3E65UXiXa07z6S240"
   }
  },
+ "dead-dharma": {
+  "audible": {
+   "mins": 699,
+   "narrator": "Shawn K. Jain",
+   "url": "https://www.audible.com/pd/B0HKTLPNXW"
+  },
+  "checked": "2026-12-24T19:15:13Z",
+  "spotify": {
+   "url": "https://open.spotify.com/show/26mlmqCbxYHRCAxFqM3h1G"
+  }
+ },
  "desolation-angels": {
   "audible": {
    "mins": 845,
@@ -416,6 +427,17 @@
   "checked": "2026-12-10T04:48:08Z",
   "spotify": {
    "url": "https://open.spotify.com/show/1b3vMIpxo3gEfBz0fVS8ch"
+  }
+ },
+ "eiger-sanction": {
+  "audible": {
+   "mins": 660,
+   "narrator": "Joe Barrett",
+   "url": "https://www.audible.com/pd/B002V1BFK0"
+  },
+  "checked": "2026-12-24T19:15:12Z",
+  "spotify": {
+   "url": "https://open.spotify.com/show/29QNEftoeduaYqTMOlbTaa"
   }
  },
  "electric-koolaid-acid-test": {
@@ -456,7 +478,7 @@
  },
  "enshittification": {
   "audible": null,
-  "checked": "2026-12-10T04:46:18Z",
+  "checked": "2026-12-24T19:15:37Z",
   "spotify": {
    "url": "https://open.spotify.com/show/2qKIyXIhP9RnENcWZ1NIWJ"
   }
@@ -500,7 +522,7 @@
    "narrator": "Kirsten Potter",
    "url": "https://www.audible.com/pd/B0G79HNG5Q"
   },
-  "checked": "2026-12-10T04:46:04Z",
+  "checked": "2026-12-24T19:15:23Z",
   "spotify": {
    "url": "https://open.spotify.com/show/6i2DKOmNtjKnfXi0Sm3oG6"
   }
@@ -567,7 +589,7 @@
  },
  "fever-pitch": {
   "audible": null,
-  "checked": "2026-12-10T04:46:02Z",
+  "checked": "2026-12-24T19:15:21Z",
   "spotify": {
    "url": "https://open.spotify.com/show/39OHYs4FaWmI0Q14o1WcWV"
   }
@@ -578,7 +600,7 @@
    "narrator": "Edoardo Ballerini",
    "url": "https://www.audible.com/pd/B0B1LK5HZS"
   },
-  "checked": "2026-12-10T04:46:03Z",
+  "checked": "2026-12-24T19:15:22Z",
   "spotify": {
    "url": "https://open.spotify.com/show/2lk0hIR8Dncggt9yGVfuV8"
   }
@@ -633,7 +655,7 @@
    "narrator": "Jamie Parker",
    "url": "https://www.audible.com/pd/B0CFCDHS2L"
   },
-  "checked": "2026-12-10T04:46:21Z",
+  "checked": "2026-12-24T19:15:40Z",
   "spotify": {
    "url": "https://open.spotify.com/show/16K4MQcgBuZHpoLoMVidzs"
   }
@@ -774,7 +796,7 @@
    "narrator": "Zachary Chastain",
    "url": "https://www.audible.com/pd/B0GSTGFNLM"
   },
-  "checked": "2026-12-10T04:46:05Z",
+  "checked": "2026-12-24T19:15:24Z",
   "spotify": {
    "url": "https://open.spotify.com/show/67T31pgiO83B7LZrrIMis8"
   }
@@ -823,7 +845,7 @@
    "narrator": "Simon Cole",
    "url": "https://www.audible.com/pd/B0GQD1NDSJ"
   },
-  "checked": "2026-12-10T04:46:11Z",
+  "checked": "2026-12-24T19:15:31Z",
   "spotify": {
    "url": "https://open.spotify.com/show/0xtrq1W44H4B3vCDoa4AUM"
   }
@@ -938,7 +960,7 @@
    "narrator": "Craig Wasson",
    "url": "https://www.audible.com/pd/B00ZAUMFR6"
   },
-  "checked": "2026-12-10T04:45:58Z",
+  "checked": "2026-12-24T19:15:17Z",
   "spotify": {
    "url": "https://open.spotify.com/show/7izUWQ2HR4SeGeT5sxhnOu"
   }
@@ -993,14 +1015,14 @@
    "narrator": "George Saunders",
    "url": "https://www.audible.com/pd/B01MYV9WSI"
   },
-  "checked": "2026-12-10T04:46:15Z",
+  "checked": "2026-12-24T19:15:34Z",
   "spotify": {
    "url": "https://open.spotify.com/show/61724zflMMfdPUkCBZn5h0"
   }
  },
  "live-at-mccabes-guitar-shop": {
   "audible": null,
-  "checked": "2026-12-10T04:46:13Z",
+  "checked": "2026-12-24T19:15:32Z",
   "spotify": null
  },
  "live-from-new-york": {
@@ -1020,7 +1042,7 @@
    "narrator": "Patrick Radden Keefe",
    "url": "https://www.audible.com/pd/B0FKVQTQJK"
   },
-  "checked": "2026-12-10T04:46:06Z",
+  "checked": "2026-12-24T19:15:25Z",
   "spotify": {
    "url": "https://open.spotify.com/show/0iljQqZkpY9W3tyG51kI5N"
   }
@@ -1031,7 +1053,7 @@
    "narrator": "Tilda Swinton",
    "url": "https://www.audible.com/pd/B0FML5YSMF"
   },
-  "checked": "2026-12-10T04:46:10Z",
+  "checked": "2026-12-24T19:15:29Z",
   "spotify": {
    "url": "https://open.spotify.com/show/0feuEgnzoAOIIrfEsfVyXf"
   }
@@ -1086,7 +1108,7 @@
    "narrator": "Daniel Henning",
    "url": "https://www.audible.com/pd/B0FP5SLTZT"
   },
-  "checked": "2026-12-10T04:45:57Z",
+  "checked": "2026-12-24T19:15:16Z",
   "spotify": {
    "url": "https://open.spotify.com/show/5LQKzidtKCjGpUBywAmAQU"
   }
@@ -1115,7 +1137,7 @@
  },
  "making-sense-of-the-troubles": {
   "audible": null,
-  "checked": "2026-12-10T04:46:25Z",
+  "checked": "2026-12-24T19:15:43Z",
   "spotify": null
  },
  "maltese-falcon": {
@@ -1250,7 +1272,7 @@
    "narrator": "Hugh Fraser",
    "url": "https://www.audible.com/pd/B008DF9K32"
   },
-  "checked": "2026-12-10T04:46:32Z",
+  "checked": "2026-12-24T19:15:50Z",
   "spotify": {
    "url": "https://open.spotify.com/show/5C0PqRKziUJ6p79RijkIHs"
   }
@@ -1305,7 +1327,7 @@
    "narrator": "Mark Ronson",
    "url": "https://www.audible.com/pd/B0DTRQPXCF"
   },
-  "checked": "2026-12-10T04:46:36Z",
+  "checked": "2026-12-24T19:15:54Z",
   "spotify": {
    "url": "https://open.spotify.com/show/0HwUnHuuoyTvDYpprdYNkk"
   }
@@ -1339,7 +1361,7 @@
  },
  "oh-mary": {
   "audible": null,
-  "checked": "2026-12-10T04:46:23Z",
+  "checked": "2026-12-24T19:15:41Z",
   "spotify": null
  },
  "on-the-hippie-trail": {
@@ -1348,7 +1370,7 @@
    "narrator": "Rick Steves",
    "url": "https://www.audible.com/pd/B0D7NHWCG8"
   },
-  "checked": "2026-12-10T04:46:17Z",
+  "checked": "2026-12-24T19:15:36Z",
   "spotify": {
    "url": "https://open.spotify.com/show/3sECPNHla1cFYVkCM6f54m"
   }
@@ -1381,7 +1403,7 @@
    "narrator": "Harold N. Cropp",
    "url": "https://www.audible.com/pd/B0096PAIN4"
   },
-  "checked": "2026-12-10T04:46:14Z",
+  "checked": "2026-12-24T19:15:33Z",
   "spotify": {
    "url": "https://open.spotify.com/show/5O3yAFeShmm9DZoSvohPEQ"
   }
@@ -1392,7 +1414,7 @@
    "narrator": "Genevieve Gaunt",
    "url": "https://www.audible.com/pd/B0CKLZBNZ9"
   },
-  "checked": "2026-12-10T04:46:00Z",
+  "checked": "2026-12-24T19:15:19Z",
   "spotify": {
    "url": "https://open.spotify.com/show/1q6k0LLLrekfZWUNSwglB3"
   }
@@ -1414,7 +1436,7 @@
    "narrator": "Sophie Roberts",
    "url": "https://www.audible.com/pd/B0FC8PBBJD"
   },
-  "checked": "2026-12-10T04:46:29Z",
+  "checked": "2026-12-24T19:15:47Z",
   "spotify": {
    "url": "https://open.spotify.com/show/5k9rF4OKGGqrSEX5KKJMRZ"
   }
@@ -1425,7 +1447,7 @@
    "narrator": "Josh Kaufman",
    "url": "https://www.audible.com/pd/B008XM83T2"
   },
-  "checked": "2026-12-10T04:46:27Z",
+  "checked": "2026-12-24T19:15:45Z",
   "spotify": {
    "url": "https://open.spotify.com/show/78bKKgiIzzbuYe25bO8IQg"
   }
@@ -1617,7 +1639,7 @@
  },
  "season-ticket": {
   "audible": null,
-  "checked": "2026-12-10T04:46:31Z",
+  "checked": "2026-12-24T19:15:49Z",
   "spotify": null
  },
  "shadow-of-the-sun": {
@@ -1675,19 +1697,19 @@
    "narrator": "Mia Barron",
    "url": "https://www.audible.com/pd/B01JK3V9P2"
   },
-  "checked": "2026-12-10T04:46:26Z",
+  "checked": "2026-12-24T19:15:44Z",
   "spotify": {
    "url": "https://open.spotify.com/show/73H2LLRdVF3LZVfmCp1R37"
   }
  },
  "soccer-in-sun-and-shadow": {
   "audible": null,
-  "checked": "2026-12-10T04:46:01Z",
+  "checked": "2026-12-24T19:15:20Z",
   "spotify": null
  },
  "soccer-war": {
   "audible": null,
-  "checked": "2026-12-10T04:46:07Z",
+  "checked": "2026-12-24T19:15:26Z",
   "spotify": null
  },
  "society-of-the-crossed-keys": {
@@ -1728,7 +1750,7 @@
    "narrator": "Kirsten Potter",
    "url": "https://www.audible.com/pd/B00M27L7TC"
   },
-  "checked": "2026-12-10T04:46:09Z",
+  "checked": "2026-12-24T19:15:28Z",
   "spotify": {
    "url": "https://open.spotify.com/show/76iyoLYTXXuGF0XvFZdtlF"
   }
@@ -1793,7 +1815,7 @@
    "narrator": "Grover Gardner",
    "url": "https://www.audible.com/pd/B002V8H156"
   },
-  "checked": "2026-12-10T04:45:56Z",
+  "checked": "2026-12-24T19:15:15Z",
   "spotify": {
    "url": "https://open.spotify.com/show/6EIl4UJO7D77jFBF9cwUsi"
   }
@@ -1825,7 +1847,7 @@
    "narrator": "Jim Norton",
    "url": "https://www.audible.com/pd/B002V1BJE2"
   },
-  "checked": "2026-12-10T04:46:28Z",
+  "checked": "2026-12-24T19:15:46Z",
   "spotify": {
    "url": "https://open.spotify.com/show/2ZOYls4lW3ZpbebdEfI6qH"
   }
@@ -1984,7 +2006,7 @@
    "narrator": "Judy Greer",
    "url": "https://www.audible.com/pd/B0FHWZ6QV3"
   },
-  "checked": "2026-12-10T04:46:16Z",
+  "checked": "2026-12-24T19:15:35Z",
   "spotify": {
    "url": "https://open.spotify.com/show/4lXzbFzhm4KDxG3Q94o5aF"
   }
@@ -1995,7 +2017,7 @@
    "narrator": "Peter Giles",
    "url": "https://www.audible.com/pd/B0FMKPB1YN"
   },
-  "checked": "2026-12-10T04:45:59Z",
+  "checked": "2026-12-24T19:15:18Z",
   "spotify": {
    "url": "https://open.spotify.com/show/3n3jwsaMue7d5ecrJtx6jQ"
   }
@@ -2006,7 +2028,7 @@
    "narrator": "Connor Donne",
    "url": "https://www.audible.com/pd/B0GS6NKZZ3"
   },
-  "checked": "2026-12-10T04:46:33Z",
+  "checked": "2026-12-24T19:15:51Z",
   "spotify": {
    "url": "https://open.spotify.com/show/1Qe86hkH9HgcCzkB1RRJVG"
   }
@@ -2028,7 +2050,7 @@
    "narrator": "Dion Graham",
    "url": "https://www.audible.com/pd/B0B9T9GJ5H"
   },
-  "checked": "2026-12-10T04:46:35Z",
+  "checked": "2026-12-24T19:15:53Z",
   "spotify": {
    "url": "https://open.spotify.com/show/1MNCNSS9l1DaOadTXRmkZ6"
   }
@@ -2069,7 +2091,7 @@
    "narrator": "Avi Roque",
    "url": "https://www.audible.com/pd/B09VVRD3RN"
   },
-  "checked": "2026-12-10T04:45:55Z",
+  "checked": "2026-12-24T19:15:14Z",
   "spotify": {
    "url": "https://open.spotify.com/show/7pTudhztPb0wzytoe06kAT"
   }

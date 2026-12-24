@@ -390,6 +390,10 @@
   "work": "/works/OL3352321W",
   "year": 1939
  },
+ "dead-dharma": {
+  "checked": "2026-12-24T19:15:10Z",
+  "v": 2
+ },
  "desolation-angels": {
   "checked": "2026-12-10T04:43:23Z",
   "cover_i": 9253487,
@@ -474,6 +478,30 @@
   "v": 2,
   "work": "/works/OL23166W",
   "year": 1952
+ },
+ "eiger-sanction": {
+  "checked": "2026-12-24T19:15:08Z",
+  "cover_i": 747516,
+  "desc": "College professor, art collector, mountaineer, and freelance assassin Jonathan Hemlock takes on an assignment that means a perilous climb up the Eiger Mountain with a climbing party that includes his quarry.",
+  "pages": 294,
+  "subjects": [
+   "Assassins",
+   "Art teachers",
+   "Fiction",
+   "Mountaineers",
+   "Americans",
+   "Fiction, suspense",
+   "Teachers, fiction",
+   "Switzerland, fiction",
+   "Long island (n.y.), fiction",
+   "Fiction, thrillers, espionage",
+   "Fiction in English",
+   "Criminals, fiction",
+   "Fiction, thrillers, suspense"
+  ],
+  "v": 2,
+  "work": "/works/OL1882136W",
+  "year": 1972
  },
  "everyone-on-this-train-is-a-suspect": {
   "checked": "2026-12-10T04:44:06Z",
