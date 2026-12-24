@@ -60,7 +60,7 @@
    "narrator": "Conor Dunne",
    "url": "https://www.audible.com/pd/B0FPZ1FCDR"
   },
-  "checked": "2026-12-10T04:45:23Z",
+  "checked": "2026-12-24T06:45:05Z",
   "spotify": {
    "url": "https://open.spotify.com/show/1sSdvaPCMa4qZWEUbjS6cJ"
   }
@@ -120,7 +120,7 @@
    "narrator": "Roger Wayne",
    "url": "https://www.audible.com/pd/B0FSF9YTZX"
   },
-  "checked": "2026-12-10T04:45:18Z",
+  "checked": "2026-12-24T06:45:00Z",
   "spotify": {
    "url": "https://open.spotify.com/show/3ZEdu6yScxMhK4mSMCv6qm"
   }
@@ -174,7 +174,7 @@
    "narrator": "Steve Martin",
    "url": "https://www.audible.com/pd/B002V8HDCW"
   },
-  "checked": "2026-12-10T04:45:41Z",
+  "checked": "2026-12-24T06:45:22Z",
   "spotify": {
    "url": "https://open.spotify.com/show/1kPmfXrinzxd65Ca0cWedL"
   }
@@ -241,10 +241,11 @@
  },
  "cash-out": {
   "audible": {
-   "mins": 540,
+   "mins": 435,
+   "narrator": "Carey Mulligan",
    "url": "https://www.audible.com/pd/B0HJ76LTB7"
   },
-  "checked": "2026-12-10T04:45:21Z",
+  "checked": "2026-12-24T06:45:03Z",
   "spotify": null
  },
  "catcher-in-the-rye": {
@@ -304,7 +305,7 @@
    "narrator": "Ron Perlman",
    "url": "https://www.audible.com/pd/B002V8KN0G"
   },
-  "checked": "2026-12-10T04:45:50Z",
+  "checked": "2026-12-24T06:45:31Z",
   "spotify": {
    "url": "https://open.spotify.com/show/08lC5HlPr3x3tmhPK3a2Je"
   }
@@ -337,7 +338,7 @@
    "narrator": "Tara Lynne Barr",
    "url": "https://www.audible.com/pd/B00ISAEZTG"
   },
-  "checked": "2026-12-10T04:45:15Z",
+  "checked": "2026-12-24T06:44:57Z",
   "spotify": {
    "url": "https://open.spotify.com/show/6LhYUjgVADRZJNeauVhhg8"
   }
@@ -428,7 +429,7 @@
  },
  "emperor": {
   "audible": null,
-  "checked": "2026-12-10T04:45:46Z",
+  "checked": "2026-12-24T06:45:27Z",
   "spotify": null
  },
  "end-of-everything": {
@@ -448,7 +449,7 @@
    "narrator": "Larissa Thompson",
    "url": "https://www.audible.com/pd/B0G1XQXK8F"
   },
-  "checked": "2026-12-10T04:45:33Z",
+  "checked": "2026-12-24T06:45:14Z",
   "spotify": {
    "url": "https://open.spotify.com/show/6WcPi7WJy9d1a4rMX1Nxfr"
   }
@@ -521,7 +522,7 @@
    "narrator": "Christian Baskous",
    "url": "https://www.audible.com/pd/B00E63UCQO"
   },
-  "checked": "2026-12-10T04:45:19Z",
+  "checked": "2026-12-24T06:45:01Z",
   "spotify": {
    "url": "https://open.spotify.com/show/3aTJSCVUyxH4W6csSs5CKY"
   }
@@ -561,7 +562,7 @@
  },
  "feast-of-snakes": {
   "audible": null,
-  "checked": "2026-12-10T04:45:13Z",
+  "checked": "2026-12-24T06:44:56Z",
   "spotify": null
  },
  "fever-pitch": {
@@ -599,7 +600,7 @@
    "narrator": "Chuck Klosterman",
    "url": "https://www.audible.com/pd/B0FLKFR81B"
   },
-  "checked": "2026-12-10T04:45:51Z",
+  "checked": "2026-12-24T06:45:32Z",
   "spotify": {
    "url": "https://open.spotify.com/show/2R8q0w9C6ksqA9jwU758VX"
   }
@@ -643,7 +644,7 @@
    "narrator": "Michael Manuel",
    "url": "https://www.audible.com/pd/1665039019"
   },
-  "checked": "2026-12-10T04:45:34Z",
+  "checked": "2026-12-24T06:45:15Z",
   "spotify": {
    "url": "https://open.spotify.com/show/5AyoXnjKBXEcJCK26CzFzx"
   }
@@ -672,11 +673,11 @@
  },
  "good-to-great": {
   "audible": {
-   "mins": 601,
+   "mins": 599,
    "narrator": "Jim Collins",
    "url": "https://www.audible.com/pd/B003UDDK7O"
   },
-  "checked": "2026-12-10T04:45:31Z",
+  "checked": "2026-12-24T06:45:12Z",
   "spotify": {
    "url": "https://open.spotify.com/show/3exxpelqccP8Wps0WSPM0j"
   }
@@ -731,7 +732,7 @@
    "narrator": "Jim Newton",
    "url": "https://www.audible.com/pd/B0DWC87VSV"
   },
-  "checked": "2026-12-10T04:45:38Z",
+  "checked": "2026-12-24T06:45:19Z",
   "spotify": {
    "url": "https://open.spotify.com/show/4bjgDqu9FNAdTrhlaCl2Ri"
   }
@@ -1041,7 +1042,7 @@
    "narrator": "Will Patton",
    "url": "https://www.audible.com/pd/B0FL8719VQ"
   },
-  "checked": "2026-12-10T04:45:25Z",
+  "checked": "2026-12-24T06:45:07Z",
   "spotify": {
    "url": "https://open.spotify.com/show/32nS86ZCJP9VWJ9YxndtxB"
   }
@@ -1123,7 +1124,7 @@
    "narrator": "Robertson Dean",
    "url": "https://www.audible.com/pd/1982525428"
   },
-  "checked": "2026-12-10T04:45:30Z",
+  "checked": "2026-12-24T06:45:11Z",
   "spotify": {
    "url": "https://open.spotify.com/show/1oPFFaFnUNDX3lilMT3SO8"
   }
@@ -1152,7 +1153,7 @@
  },
  "memo-from-david-o-selznick": {
   "audible": null,
-  "checked": "2026-12-10T04:45:17Z",
+  "checked": "2026-12-24T06:44:59Z",
   "spotify": null
  },
  "men-in-love": {
@@ -1182,7 +1183,7 @@
    "mins": 420,
    "url": "https://www.audible.com/pd/B0H4PRSFSR"
   },
-  "checked": "2026-12-10T04:45:49Z",
+  "checked": "2026-12-24T06:45:30Z",
   "spotify": null
  },
  "mission": {
@@ -1229,7 +1230,7 @@
    "narrator": "Jason Manuel Olazabal",
    "url": "https://www.audible.com/pd/B09R51RG9P"
   },
-  "checked": "2026-12-10T04:45:29Z",
+  "checked": "2026-12-24T06:45:10Z",
   "spotify": null
  },
  "moveable-feast": {
@@ -1282,7 +1283,7 @@
    "narrator": "Robertson Dean",
    "url": "https://www.audible.com/pd/B0057HR4E6"
   },
-  "checked": "2026-12-10T04:45:39Z",
+  "checked": "2026-12-24T06:45:20Z",
   "spotify": {
    "url": "https://open.spotify.com/show/50GBkwd85MH9yxmPiQfwNK"
   }
@@ -1293,7 +1294,7 @@
    "narrator": "Christopher Salazar",
    "url": "https://www.audible.com/pd/1665039418"
   },
-  "checked": "2026-12-10T04:45:45Z",
+  "checked": "2026-12-24T06:45:26Z",
   "spotify": {
    "url": "https://open.spotify.com/show/3Rde3NwTx9KVvSE5QWfLmD"
   }
@@ -1453,7 +1454,7 @@
  },
  "points-and-lines": {
   "audible": null,
-  "checked": "2026-12-10T04:45:54Z",
+  "checked": "2026-12-24T06:45:34Z",
   "spotify": null
  },
  "portrait-of-the-artist-as-a-young-man": {
@@ -1511,7 +1512,7 @@
    "narrator": "Richard Ferrone",
    "url": "https://www.audible.com/pd/B005CB1SMG"
   },
-  "checked": "2026-12-10T04:45:37Z",
+  "checked": "2026-12-24T06:45:18Z",
   "spotify": {
    "url": "https://open.spotify.com/show/4A29Z1BjTqeRzN1JPMwx6J"
   }
@@ -1555,9 +1556,9 @@
    "narrator": "Anton Lesser",
    "url": "https://www.audible.com/pd/B002V0KPYI"
   },
-  "checked": "2026-12-10T04:45:35Z",
+  "checked": "2026-12-24T06:45:16Z",
   "spotify": {
-   "url": "https://open.spotify.com/show/0Ioa3hjflnfie1xJj7USf4"
+   "url": "https://open.spotify.com/show/6IUHt4ABgthAWiT8QXG418"
   }
  },
  "roone": {
@@ -1582,14 +1583,14 @@
    "narrator": "Tom Holland",
    "url": "https://www.audible.com/pd/B0D4MPZLCL"
   },
-  "checked": "2026-12-10T04:45:40Z",
+  "checked": "2026-12-24T06:45:21Z",
   "spotify": {
    "url": "https://open.spotify.com/show/2bsL275kDFuJzHy4OtvSkr"
   }
  },
  "sahara-unveiled": {
   "audible": null,
-  "checked": "2026-12-10T04:45:43Z",
+  "checked": "2026-12-24T06:45:24Z",
   "spotify": null
  },
  "screenplay": {
@@ -1609,7 +1610,7 @@
    "narrator": "Roger Clark",
    "url": "https://www.audible.com/pd/1984838032"
   },
-  "checked": "2026-12-10T04:45:36Z",
+  "checked": "2026-12-24T06:45:17Z",
   "spotify": {
    "url": "https://open.spotify.com/show/24o1JThfdfDRlkNwKIEMu4"
   }
@@ -1625,7 +1626,7 @@
    "narrator": "Donald Corren",
    "url": "https://www.audible.com/pd/B0GD2JRL9G"
   },
-  "checked": "2026-12-10T04:45:48Z",
+  "checked": "2026-12-24T06:45:29Z",
   "spotify": {
    "url": "https://open.spotify.com/show/61scuv1sho5Ot25U53FYtE"
   }
@@ -1643,7 +1644,7 @@
  },
  "slaughterhousefive": {
   "audible": null,
-  "checked": "2026-12-10T04:45:26Z",
+  "checked": "2026-12-24T06:45:08Z",
   "spotify": null
  },
  "sleeping-beauties": {
@@ -1652,7 +1653,7 @@
    "narrator": "David Byrne",
    "url": "https://www.audible.com/pd/B0GXCXZ5PB"
   },
-  "checked": "2026-12-10T04:45:28Z",
+  "checked": "2026-12-24T06:45:09Z",
   "spotify": {
    "url": "https://open.spotify.com/show/1YOK002EfuzL9OKz8Sjfh2"
   }
@@ -1783,7 +1784,7 @@
  },
  "tell-them-of-battles-kings-and-elephants": {
   "audible": null,
-  "checked": "2026-12-10T04:45:53Z",
+  "checked": "2026-12-24T06:45:33Z",
   "spotify": null
  },
  "terracotta-dog": {
@@ -1810,12 +1811,12 @@
  },
  "thief-and-the-dogs": {
   "audible": null,
-  "checked": "2026-12-10T04:45:44Z",
+  "checked": "2026-12-24T06:45:25Z",
   "spotify": null
  },
  "things": {
   "audible": null,
-  "checked": "2026-12-10T04:45:24Z",
+  "checked": "2026-12-24T06:45:06Z",
   "spotify": null
  },
  "third-policeman": {
@@ -1857,7 +1858,7 @@
    "narrator": "Christopher Chung",
    "url": "https://www.audible.com/pd/B0HGRN5GS9"
   },
-  "checked": "2026-12-10T04:45:42Z",
+  "checked": "2026-12-24T06:45:23Z",
   "spotify": {
    "url": "https://open.spotify.com/show/1IE2DbW21a2waMpc2h5YWj"
   }
@@ -1912,7 +1913,7 @@
    "narrator": "Paul Brion",
    "url": "https://www.audible.com/pd/B09XY5Y9FC"
   },
-  "checked": "2026-12-10T04:45:22Z",
+  "checked": "2026-12-24T06:45:04Z",
   "spotify": {
    "url": "https://open.spotify.com/show/5K6mAIshjWEnEVFAMg8UtV"
   }
@@ -1923,7 +1924,7 @@
    "narrator": "Seth Numrich",
    "url": "https://www.audible.com/pd/B0F6G3Y19K"
   },
-  "checked": "2026-12-10T04:47:59Z",
+  "checked": "2026-12-24T06:44:55Z",
   "spotify": {
    "url": "https://open.spotify.com/show/2vwW9xpBXx40vGURqTcxr6"
   }
@@ -1934,7 +1935,7 @@
    "narrator": "Nicolas Coster",
    "url": "https://www.audible.com/pd/B09WX3TLJY"
   },
-  "checked": "2026-12-10T04:45:47Z",
+  "checked": "2026-12-24T06:45:28Z",
   "spotify": {
    "url": "https://open.spotify.com/show/29fevNAItjNu2j5nNnG7CP"
   }
@@ -1974,7 +1975,7 @@
  },
  "venice-west": {
   "audible": null,
-  "checked": "2026-12-10T04:45:32Z",
+  "checked": "2026-12-24T06:45:13Z",
   "spotify": null
  },
  "vigil": {
@@ -2038,13 +2039,17 @@
   "spotify": null
  },
  "welcome-to-the-age-of-feudal-media": {
-  "audible": null,
-  "checked": "2026-12-10T04:45:20Z",
+  "audible": {
+   "mins": 193,
+   "narrator": "Alan Wolk",
+   "url": "https://www.audible.com/pd/B0HX4WRMGP"
+  },
+  "checked": "2026-12-24T06:45:02Z",
   "spotify": null
  },
  "were-live": {
   "audible": null,
-  "checked": "2026-12-10T04:45:16Z",
+  "checked": "2026-12-24T06:44:58Z",
   "spotify": null
  },
  "what-it-takes": {
