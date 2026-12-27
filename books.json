@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T19:01:19Z",
- "count": 210,
+ "generated": "2026-12-27T06:35:14Z",
+ "count": 212,
  "checks": {
   "audible": true,
   "spotify": true,
@@ -663,7 +663,6 @@
     "storygraph"
    ],
    "audio": false,
-   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1347284581l/411907.jpg",
    "sections": [
     "History & Politics",
     "Reportage & Travel"
@@ -686,7 +685,6 @@
     "storygraph"
    ],
    "audio": false,
-   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1655478371l/2054.jpg",
    "sections": [
     "Mystery & Crime",
     "Los Angeles"
@@ -860,9 +858,9 @@
    ],
    "note": "The Pulitzer-winning bio of Louisiana's Kingfish. Old-fashioned, massive, gripping.",
    "audible": {
-    "url": "https://www.audible.com/pd/B002V1CHCA",
     "mins": 1908,
-    "narrator": "Tom Weiner"
+    "narrator": "Tom Weiner",
+    "url": "https://www.audible.com/pd/B002V1CHCA"
    },
    "spotify": {
     "url": "https://open.spotify.com/show/6HMwHtQTzsX359g8NsnxpZ"
@@ -916,9 +914,9 @@
    ],
    "note": "Sorkin's account of the great crash, the bankers and the panic. Reads like a thriller.",
    "audible": {
-    "url": "https://www.audible.com/pd/B0DXQH752D",
     "mins": 810,
-    "narrator": "Andrew Ross Sorkin"
+    "narrator": "Andrew Ross Sorkin",
+    "url": "https://www.audible.com/pd/B0DXQH752D"
    }
   },
   {
@@ -1056,9 +1054,9 @@
    ],
    "note": "Talking Heads and the CBGB-era New York scene. Byrne fans, start here.",
    "audible": {
-    "url": "https://www.audible.com/pd/B0DG13FLC4",
     "mins": 1064,
-    "narrator": "Jason Culp"
+    "narrator": "Jason Culp",
+    "url": "https://www.audible.com/pd/B0DG13FLC4"
    },
    "spotify": {
     "url": "https://open.spotify.com/show/7GuZy0oSHlwCbuEPWTu1Sv"
@@ -1117,9 +1115,9 @@
    ],
    "note": "Alan McGee on discovering Oasis and running Creation Records. Britpop chaos, like Kill Your Friends but true.",
    "audible": {
-    "url": "https://www.audible.com/pd/B082QWNNF7",
     "mins": 444,
-    "narrator": "Phil McKee"
+    "narrator": "Phil McKee",
+    "url": "https://www.audible.com/pd/B082QWNNF7"
    },
    "spotify": false
   },
@@ -1166,9 +1164,9 @@
    ],
    "note": "Letterman vs. Leno for The Tonight Show. Network backstabbing at its finest.",
    "audible": {
-    "url": "https://www.audible.com/pd/1705217664",
     "mins": 823,
-    "narrator": "Michael Butler Murray"
+    "narrator": "Michael Butler Murray",
+    "url": "https://www.audible.com/pd/1705217664"
    },
    "spotify": {
     "url": "https://open.spotify.com/show/3kMX2g3viuzR6s9dkYxqoC"
@@ -1439,9 +1437,9 @@
    ],
    "note": "Lewis and Clark, told as an adventure story. Ambrose at his most readable.",
    "audible": {
-    "url": "https://www.audible.com/pd/B002V0QS0I",
     "mins": 1300,
-    "narrator": "Barrett Whitener"
+    "narrator": "Barrett Whitener",
+    "url": "https://www.audible.com/pd/B002V0QS0I"
    },
    "spotify": {
     "url": "https://open.spotify.com/show/1GaCDU8JXPhfPSHA5dUsK7"
@@ -1522,9 +1520,9 @@
    "note": "A murder mystery in a medieval monastery, with a monk Sherlock. Hound of the Baskervilles fans, take note.",
    "translated": true,
    "audible": {
-    "url": "https://www.audible.com/pd/B00HCQCGJ8",
     "mins": 1265,
-    "narrator": "Sean Barrett"
+    "narrator": "Sean Barrett",
+    "url": "https://www.audible.com/pd/B00HCQCGJ8"
    },
    "spotify": {
     "url": "https://open.spotify.com/show/1QCBhtsqPiN0EgTaOvcZny"
@@ -1847,9 +1845,9 @@
    ],
    "note": "Joyce's coming-of-age novel. The Joyce you can actually finish.",
    "audible": {
-    "url": "https://www.audible.com/pd/B07JPFY29K",
     "mins": 497,
-    "narrator": "Colin Farrell"
+    "narrator": "Colin Farrell",
+    "url": "https://www.audible.com/pd/B07JPFY29K"
    },
    "spotify": {
     "url": "https://open.spotify.com/show/3FAbkY9ExSamL8qTwJ3zIO"
@@ -3729,6 +3727,49 @@
    }
   },
   {
+   "key": "visions-of-the-southland",
+   "title": "Visions of the Southland: A Year in Los Angeles County",
+   "author": "Wade Graham",
+   "isbn": "",
+   "gr": "249193603",
+   "pages": null,
+   "year": null,
+   "added": "2026-12-27",
+   "on": [
+    "goodreads"
+   ],
+   "audio": false,
+   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1788182862l/249193603.jpg",
+   "sections": [
+    "Miscellany"
+   ],
+   "audible": false,
+   "spotify": false
+  },
+  {
+   "key": "house-of-leaves",
+   "title": "House of Leaves",
+   "author": "Mark Z. Danielewski",
+   "isbn": "",
+   "gr": "24800",
+   "pages": 736,
+   "year": 1998,
+   "added": "2026-12-27",
+   "on": [
+    "goodreads"
+   ],
+   "audio": false,
+   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1403889034l/24800.jpg",
+   "ol": 6450442,
+   "sections": [
+    "Mystery & Crime",
+    "Film & TV"
+   ],
+   "jacket": "A young family moves into a small home on Ash Tree Lane where they discover something is terribly wrong: their house is bigger on the inside than it is on the outside.",
+   "audible": false,
+   "spotify": false
+  },
+  {
    "key": "leaves-of-grass-the-original-1855-edition",
    "title": "Leaves of Grass, The Original 1855 Edition",
    "author": "Walt Whitman",
@@ -3811,9 +3852,9 @@
    ],
    "jacket": "“Surprising and provocative…this book is so well-timed. And so valuable.” —The Spectator (UK) From “possibly the most engaged mainstream journalist of our age” (The New Statesman, UK) comes a new global history of communism—ranging from…",
    "audible": {
-    "url": "https://www.audible.com/pd/B0GVNTYLGS",
     "mins": 1123,
-    "narrator": "Paul Mason"
+    "narrator": "Paul Mason",
+    "url": "https://www.audible.com/pd/B0GVNTYLGS"
    }
   },
   {
@@ -3841,9 +3882,9 @@
    ],
    "jacket": "Winner of the 2025 Ellen Meiksins Wood Prize In the vein of The Shock Doctrine and Evil Geniuses, this timely and “galvanizing” (Naomi Klein, New York Times bestselling author) manifesto illustrates how corporate and political power…",
    "audible": {
-    "url": "https://www.audible.com/pd/B0CF6CXD9X",
     "mins": 705,
-    "narrator": "Grace Blakeley"
+    "narrator": "Grace Blakeley",
+    "url": "https://www.audible.com/pd/B0CF6CXD9X"
    }
   },
   {
@@ -3871,9 +3912,9 @@
    "jacket": "This Penguin Classic is performed by Richard Armitage, star of Peter Jackson'sThe Hobbit trilogy and also known for his roles in Ocean's 8 and Spooks.",
    "translated": true,
    "audible": {
-    "url": "https://www.audible.com/pd/B004IBRMZS",
     "mins": 309,
-    "narrator": "Duncan Steen"
+    "narrator": "Duncan Steen",
+    "url": "https://www.audible.com/pd/B004IBRMZS"
    }
   },
   {
@@ -3900,9 +3941,9 @@
    ],
    "jacket": "The New York Times bestseller, praised as \"hilariously funny . . . the only way to understand why so many Americans have decided to vote against their own economic and political interests\" (Molly Ivins).**Unabridged for the first time with…",
    "audible": {
-    "url": "https://www.audible.com/pd/1250850525",
     "mins": 537,
-    "narrator": "Thomas Frank"
+    "narrator": "Thomas Frank",
+    "url": "https://www.audible.com/pd/1250850525"
    }
   },
   {
@@ -3931,9 +3972,9 @@
    "jacket": "\"You are about to begin reading Italo Calvino's new novel … Relax. Concentrate. Dispel every other thought.",
    "translated": true,
    "audible": {
-    "url": "https://www.audible.com/pd/B074CHKVFT",
     "mins": 599,
-    "narrator": "Jefferson Mays"
+    "narrator": "Jefferson Mays",
+    "url": "https://www.audible.com/pd/B074CHKVFT"
    }
   },
   {
@@ -3960,9 +4001,9 @@
    ],
    "jacket": "This comprehensive study of class struggle in America asks: Why has there never been a mass working class party in the United States?\"One of the most uncompromising books about American political economy ever written—brilliant,…",
    "audible": {
-    "url": "https://www.audible.com/pd/B0FTBSY5Y5",
     "mins": 849,
-    "narrator": "David Sadzin"
+    "narrator": "David Sadzin",
+    "url": "https://www.audible.com/pd/B0FTBSY5Y5"
    }
   },
   {
@@ -3991,9 +4032,9 @@
    "jacket": "What if you could sway hearts and minds with the power of your words?Aristotle’s classic work on persuasion stands as the cornerstone of Western rhetoric.",
    "translated": true,
    "audible": {
-    "url": "https://www.audible.com/pd/B08SHZZZV9",
     "mins": 413,
-    "narrator": "Matthew Coles"
+    "narrator": "Matthew Coles",
+    "url": "https://www.audible.com/pd/B08SHZZZV9"
    }
   },
   {
@@ -4022,9 +4063,9 @@
    "jacket": "Brought to you by Penguin. This Penguin Classic is performed by Simon Callow, actor and director, known for his roles in Four Weddings and a Funeral, Shakespeare in Love, and the BBC adaptation of A Christmas Carol.",
    "translated": true,
    "audible": {
-    "url": "https://www.audible.com/pd/B00FDUJBUC",
     "mins": 287,
-    "narrator": "Grover Gardner"
+    "narrator": "Grover Gardner",
+    "url": "https://www.audible.com/pd/B00FDUJBUC"
    }
   },
   {
@@ -4051,9 +4092,9 @@
    ],
    "jacket": "From the co-host of NPR’s All Things Considered and NPR’s Senior Editor of Religion and Spirituality, a deeply reported, revelatory biography of Robert Prevost, now known as Pope Leo XIV, that offers rare and exciting new insight into the…",
    "audible": {
-    "url": "https://www.audible.com/pd/B0GHZF9B27",
     "mins": 647,
-    "narrator": "Scott Detrow"
+    "narrator": "Scott Detrow",
+    "url": "https://www.audible.com/pd/B0GHZF9B27"
    }
   },
   {
@@ -4081,9 +4122,9 @@
    ],
    "jacket": "These never-before-published interviews with Jerry Garcia reveal his thoughts on religion, politics, his personal life, and his creative process.",
    "audible": {
-    "url": "https://www.audible.com/pd/B010I33EFG",
     "mins": 330,
-    "narrator": "Jerry Garcia"
+    "narrator": "Jerry Garcia",
+    "url": "https://www.audible.com/pd/B010I33EFG"
    }
   },
   {
@@ -4111,9 +4152,9 @@
    ],
    "jacket": "Brought to you by Penguin. This Penguin Classic is performed by Adrian Schiller. In Paradise Lost Milton produced poem of epic scale, conjuring up a vast, awe-inspiring cosmos and ranging across huge tracts of space and time.",
    "audible": {
-    "url": "https://www.audible.com/pd/B002V9Z6GG",
     "mins": 551,
-    "narrator": "Simon Vance"
+    "narrator": "Simon Vance",
+    "url": "https://www.audible.com/pd/B002V9Z6GG"
    }
   },
   {
@@ -4140,9 +4181,9 @@
    ],
    "jacket": "Originally published in 1965, this autobiographical novel covers a key year in Jack Kerouac’s life—the period that led up to the publication of On the Road in September of 1957.After spending two months in the summer of 1956 as a fire…",
    "audible": {
-    "url": "https://www.audible.com/pd/B0BYGRZ8ZH",
     "mins": 845,
-    "narrator": "Andrew Eiden"
+    "narrator": "Andrew Eiden",
+    "url": "https://www.audible.com/pd/B0BYGRZ8ZH"
    }
   },
   {
@@ -4169,9 +4210,9 @@
    ],
    "jacket": "Jack Kerouac's follow up to On the Road read by his fellow Beat Generation icon Allen Ginsberg. Ray Smith is a young man seeking a life of simplicity and truth.",
    "audible": {
-    "url": "https://www.audible.com/pd/0593165276",
     "mins": 436,
-    "narrator": "Ethan Hawke"
+    "narrator": "Ethan Hawke",
+    "url": "https://www.audible.com/pd/0593165276"
    }
   },
   {
@@ -4199,9 +4240,9 @@
    ],
    "jacket": "A special twenty-fifth anniversary audio edition of Celtic spirituality and mysticism by beloved poet and philosopher John O’Donohue includes a new introduction by the President of Ireland, Michael D.",
    "audible": {
-    "url": "https://www.audible.com/pd/B0BMK345QM",
     "mins": 522,
-    "narrator": "Pat O'Donohue"
+    "narrator": "Pat O'Donohue",
+    "url": "https://www.audible.com/pd/B0BMK345QM"
    }
   },
   {
@@ -4228,9 +4269,9 @@
    ],
    "jacket": "narrative masterwork. Bird vividly creates the sinister web of charm and deceit that Cohn was able to spin through his decades at the very center of power.” —Marie Brenner, award-winning writer-at-large for Vanity Fair and coproducer of…",
    "audible": {
-    "url": "https://www.audible.com/pd/B0GPJ7X9Z3",
     "mins": 942,
-    "narrator": "Ari Fliakos"
+    "narrator": "Ari Fliakos",
+    "url": "https://www.audible.com/pd/B0GPJ7X9Z3"
    }
   },
   {
@@ -4259,9 +4300,9 @@
    "jacket": "\"What is at stake is far from insignificant: it is how one should live one's life.\"Plato's The Republic is widely acknowledged as the cornerstone of Western philosophy.",
    "translated": true,
    "audible": {
-    "url": "https://www.audible.com/pd/B0F24ZXT63",
     "mins": 688,
-    "narrator": "Jeffrey Ito"
+    "narrator": "Jeffrey Ito",
+    "url": "https://www.audible.com/pd/B0F24ZXT63"
    }
   },
   {
@@ -4287,9 +4328,9 @@
    ],
    "jacket": "The “so clever and fresh” (Lisa Jewell, #1 New York Times bestselling author) author of The Wasp Trap returns with a novel best described as Succession set in the Scottish Highlands where a plot to murder the patriarch’s younger fiancée…",
    "audible": {
-    "url": "https://www.audible.com/pd/B0GP1KLCMR",
     "mins": 560,
-    "narrator": "Anna Burnett"
+    "narrator": "Anna Burnett",
+    "url": "https://www.audible.com/pd/B0GP1KLCMR"
    }
   },
   {
@@ -4317,9 +4358,9 @@
    ],
    "jacket": "Music legend Bob Dylan's only work of fiction—a combination of stream of consciousness prose, lyrics, and poetry that gives fans insight into one of the most influential singer-songwriters of our time.Written in 1966, Tarantula is a…",
    "audible": {
-    "url": "https://www.audible.com/pd/1508229015",
     "mins": 190,
-    "narrator": "Will Patton"
+    "narrator": "Will Patton",
+    "url": "https://www.audible.com/pd/1508229015"
    }
   },
   {
@@ -4348,9 +4389,9 @@
    ],
    "jacket": "novel of sensational literary and psychological suspense from the best-selling author of Less Than Zero and American Psycho that tracks a group of privileged high school friends in a vibrantly fictionalized 1980s Los Angeles as a serial…",
    "audible": {
-    "url": "https://www.audible.com/pd/B09YL39D1G",
     "mins": 1384,
-    "narrator": "Bret Easton Ellis"
+    "narrator": "Bret Easton Ellis",
+    "url": "https://www.audible.com/pd/B09YL39D1G"
    }
   },
   {
@@ -4380,9 +4421,9 @@
    "jacket": "In the twilight of the Austro-Hungarian Empire, a young cavalry officer is invited to a dance at the home of a rich landowner.There - with a small act of attempted charity - he commits a simple faux pas.",
    "translated": true,
    "audible": {
-    "url": "https://www.audible.com/pd/B072N3M2F5",
     "mins": 883,
-    "narrator": "Nicholas Boulton"
+    "narrator": "Nicholas Boulton",
+    "url": "https://www.audible.com/pd/B072N3M2F5"
    }
   },
   {
@@ -4409,9 +4450,9 @@
    ],
    "jacket": "Sunshine State trivia buff Serge A. Storms loves eliminating jerks and pests. His drug-addled partner Coleman loves cartoons. Hot stripper Sharon Rhodes loves cocaine, especially when purchased with rich dead men's money.",
    "audible": {
-    "url": "https://www.audible.com/pd/B005CQ4H7Y",
     "mins": 621,
-    "narrator": "George K. Wilson"
+    "narrator": "George K. Wilson",
+    "url": "https://www.audible.com/pd/B005CQ4H7Y"
    }
   },
   {
@@ -4437,9 +4478,9 @@
    ],
    "jacket": "In this sequel to the iconic Trainspotting, Renton, Sick Boy, Spud, and Begbie are back, as they search for love, self, and meaning in this brilliantly comic new novel by Irvine Welsh. Choose life. Choose love?",
    "audible": {
-    "url": "https://www.audible.com/pd/B0GV5CZS3R",
     "mins": 1205,
-    "narrator": "Tam Dean Burn"
+    "narrator": "Tam Dean Burn",
+    "url": "https://www.audible.com/pd/B0GV5CZS3R"
    }
   },
   {
@@ -4467,9 +4508,9 @@
    ],
    "jacket": "'GREAT' Independent'TERRIFIC' Guardian'WONDERFUL' Time Out'QUALITY' Mail on Sunday'DEFINITIVE' FourFourTwoWinner of the William Hill Sports Book AwardFeatured in FourFourTwo's list of 'The 10 Best Football Books Ever'Featured in Esquire's…",
    "audible": {
-    "url": "https://www.audible.com/pd/B0FL2CMMNK",
     "mins": 709,
-    "narrator": "Mark Meadows"
+    "narrator": "Mark Meadows",
+    "url": "https://www.audible.com/pd/B0FL2CMMNK"
    }
   },
   {
@@ -4496,9 +4537,9 @@
    ],
    "jacket": "The book Jon Stewart (The Daily Show) hailed as “essential reading” for anyone who wants to “make informed decisions” and “have a basic understanding of the economy”: an illustrated guide to economics from one of the internet’s favorite…",
    "audible": {
-    "url": "https://www.audible.com/pd/B0CDF4C97H",
     "mins": 578,
-    "narrator": "Kyla Scanlon"
+    "narrator": "Kyla Scanlon",
+    "url": "https://www.audible.com/pd/B0CDF4C97H"
    }
   },
   {
@@ -4524,9 +4565,9 @@
    ],
    "jacket": "Shortlisted for the William Hill Sports Book of the Year Award 2022 Football has always measured success by what you win, but only in the last twenty years have clubs started to think about how you win.",
    "audible": {
-    "url": "https://www.audible.com/pd/B0B1VYFQMY",
     "mins": 586,
-    "narrator": "Simon Darwen"
+    "narrator": "Simon Darwen",
+    "url": "https://www.audible.com/pd/B0B1VYFQMY"
    }
   },
   {
@@ -4553,9 +4594,9 @@
    ],
    "jacket": "\"The balance the authors found between personal storytelling and motivational, inspirational business success is fantastic to see come to life on the pages.",
    "audible": {
-    "url": "https://www.audible.com/pd/B0G7LQ9TTD",
     "mins": 429,
-    "narrator": "Chris Berman"
+    "narrator": "Chris Berman",
+    "url": "https://www.audible.com/pd/B0G7LQ9TTD"
    }
   },
   {
@@ -4582,9 +4623,9 @@
    ],
    "jacket": "Brought to you by Penguin.Read the seminal bestselling novel that changed the face of British fiction and inspired Danny Boyle's film.'The best book ever written by man or woman...",
    "audible": {
-    "url": "https://www.audible.com/pd/B008Z2NTO4",
     "mins": 721,
-    "narrator": "Tam Dean Burn Burn"
+    "narrator": "Tam Dean Burn Burn",
+    "url": "https://www.audible.com/pd/B008Z2NTO4"
    }
   },
   {
@@ -4611,9 +4652,9 @@
    ],
    "jacket": "Four of Thornton Wilder's most acclaimed works, adapted for BBC Radio - plus bonus material exploring his life and careerThornton Wilder is one of America's most important literary figures.",
    "audible": {
-    "url": "https://www.audible.com/pd/B0CSRMPR1F",
     "mins": 272,
-    "narrator": "Full Cast"
+    "narrator": "Full Cast",
+    "url": "https://www.audible.com/pd/B0CSRMPR1F"
    }
   },
   {
