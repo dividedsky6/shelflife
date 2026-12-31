@@ -363,6 +363,17 @@
   "checked": "2026-12-25T19:00:48Z",
   "spotify": null
  },
+ "cuba": {
+  "audible": {
+   "mins": 1393,
+   "narrator": "Alma Cuervo",
+   "url": "https://www.audible.com/pd/1797124188"
+  },
+  "checked": "2026-12-31T07:22:52Z",
+  "spotify": {
+   "url": "https://open.spotify.com/show/4NQpDIXuhjwLGqB0l0F0gW"
+  }
+ },
  "dancing-in-the-glory-of-monsters": {
   "audible": {
    "mins": 938,

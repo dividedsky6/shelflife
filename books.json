@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T06:35:14Z",
- "count": 212,
+ "generated": "2026-12-31T07:22:52Z",
+ "count": 213,
  "checks": {
   "audible": true,
   "spotify": true,
@@ -637,7 +637,7 @@
     "url": "https://open.spotify.com/show/6GXNwPK7gxWiw08TsnNZNX",
     "saved": true
    },
-   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1728331961l/216818681.jpg",
+   "cover": "https://i.scdn.co/image/ab676663000022a8e02ac0afdd6f49412e90ab97",
    "sections": [
     "Film & TV",
     "Memoir & Lives"
@@ -3768,6 +3768,34 @@
    "jacket": "A young family moves into a small home on Ash Tree Lane where they discover something is terribly wrong: their house is bigger on the inside than it is on the outside.",
    "audible": false,
    "spotify": false
+  },
+  {
+   "key": "cuba",
+   "title": "Cuba: An American History",
+   "author": "Ada Ferrer",
+   "isbn": "",
+   "gr": "55710558",
+   "pages": 576,
+   "year": 2021,
+   "added": "2026-12-31",
+   "on": [
+    "goodreads"
+   ],
+   "audio": false,
+   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1628703500l/55710558.jpg",
+   "ol": 11966600,
+   "sections": [
+    "History & Politics"
+   ],
+   "jacket": "In 1961, at the height of the Cold War, the United States severed diplomatic relations with Cuba, where a momentous revolution had taken power three years earlier.",
+   "audible": {
+    "url": "https://www.audible.com/pd/1797124188",
+    "mins": 1393,
+    "narrator": "Alma Cuervo"
+   },
+   "spotify": {
+    "url": "https://open.spotify.com/show/4NQpDIXuhjwLGqB0l0F0gW"
+   }
   },
   {
    "key": "leaves-of-grass-the-original-1855-edition",

@@ -354,6 +354,19 @@
   "work": "/works/OL19984935W",
   "year": 2013
  },
+ "cuba": {
+  "checked": "2026-12-31T07:22:50Z",
+  "cover_i": 11966600,
+  "desc": "In 1961, at the height of the Cold War, the United States severed diplomatic relations with Cuba, where a momentous revolution had taken power three years earlier. For more than half a century, the stand-off continued—through the tenure of ten American presidents and the fifty-year rule of Fidel Castro. His death in 2016, and the retirement of his brother and successor Raúl Castro in 2021, have spurred questions about the country’s future.",
+  "pages": 576,
+  "subjects": [
+   "History",
+   "Foreign relations"
+  ],
+  "v": 2,
+  "work": "/works/OL25080102W",
+  "year": 2021
+ },
  "dancing-in-the-glory-of-monsters": {
   "checked": "2026-12-10T04:44:24Z",
   "cover_i": null,
