@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T07:22:52Z",
+ "generated": "2027-01-01T20:30:45Z",
  "count": 213,
  "checks": {
   "audible": true,
@@ -3710,20 +3710,24 @@
    "year": null,
    "added": "2026-12-24",
    "on": [
-    "goodreads"
+    "goodreads",
+    "spotify"
    ],
-   "audio": false,
+   "audio": true,
+   "spotify": {
+    "url": "https://open.spotify.com/show/26mlmqCbxYHRCAxFqM3h1G",
+    "saved": true
+   },
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1774624420l/247545654.jpg",
    "sections": [
-    "Miscellany"
+    "Music",
+    "History & Politics"
    ],
+   "jacket": "What can the Grateful Dead teach us about impermanence, interconnection, and the quest for meaning?Dead Dharma: The Grateful Dead and the American Quest for Transcendence explores how the Grateful Dead and their cultural orbit became…",
    "audible": {
     "mins": 699,
     "narrator": "Shawn K. Jain",
     "url": "https://www.audible.com/pd/B0HKTLPNXW"
-   },
-   "spotify": {
-    "url": "https://open.spotify.com/show/26mlmqCbxYHRCAxFqM3h1G"
    }
   },
   {
@@ -3789,9 +3793,9 @@
    ],
    "jacket": "In 1961, at the height of the Cold War, the United States severed diplomatic relations with Cuba, where a momentous revolution had taken power three years earlier.",
    "audible": {
-    "url": "https://www.audible.com/pd/1797124188",
     "mins": 1393,
-    "narrator": "Alma Cuervo"
+    "narrator": "Alma Cuervo",
+    "url": "https://www.audible.com/pd/1797124188"
    },
    "spotify": {
     "url": "https://open.spotify.com/show/4NQpDIXuhjwLGqB0l0F0gW"
@@ -3821,9 +3825,9 @@
    ],
    "jacket": "Leaves of Grass is a poetry collection by the American poet Walt Whitman (1819–1892).The poems of Leaves of Grass are loosely connected, with each representing Whitman's celebration of his philosophy of life and humanity.",
    "audible": {
+    "url": "https://www.audible.com/pd/B0727YTYJ1",
     "mins": 280,
-    "narrator": "Sam Torode",
-    "url": "https://www.audible.com/pd/B0727YTYJ1"
+    "narrator": "Sam Torode"
    }
   },
   {
